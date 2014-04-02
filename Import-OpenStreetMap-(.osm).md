@@ -4,7 +4,7 @@ The plugin imports all objects with the tag _building_ from a file in the OpenSt
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
 
 ## Installation
-Download the latest version of the plugin [io_import_scene_osm.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/io_import_scene_osm.py) and intall it via the usual Blender way:
+Download the latest version of the plugin [io_import_scene_osm.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/io_import_scene_osm.py) and install it via the usual Blender way:
 * _File → User Preferences... → Addons → Install from File..._
 * Find the file in your file system and press _Install from File..._ button
 * Enable the plugin by checking the _Enable an addon_
