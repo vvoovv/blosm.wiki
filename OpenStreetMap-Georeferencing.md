@@ -24,7 +24,12 @@ It is recommended to center your model around the origin of the Blender global c
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/georeferencing_02.png)
 
-The model will be brought to the original position set by pressing the _Set original position_ button.
-Finally, _latitude_, _longitude_ and _heading_ will be set as custom properties of the active Blender scene:
+The model is brought to the original position set by pressing the _Set original position_ button.
+
+Finally, the following custom properties are set for the active Blender scene:
+* _latitude_ and _longitude_, that correspond to the the origin of the Blender global coordinate system
+* _heading_ (rotation angle)
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/georeferencing_03.png)
+
+If you would like to move your model after georeferencing, you will need to perform georeferencing again. 
