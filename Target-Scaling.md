@@ -13,7 +13,11 @@ Download the latest version of the plugin [target_scaling.py](https://raw.github
 
 ## Usage
 * Mark the target edge by pressing the _Select a target edge_ button at the _Target Scaling_ panel on the _Tool_ shelf. The target edge should correspond to a specific edge of your model. This step is performed in the Blender _Edit mode_
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/target_scaling_01.png)
 * Set appropiate pivot center for scaling
 * Mark the corresponding edge on your model by pressing the _Perform mesh scaling_ button at the _Target Scaling_ panel on the _Tool_ shelf. This step is performed in the Blender _Edit mode_
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/target_scaling_02.png)
 
 Scaling will be applied to your entire model in the _Edit mode_, so length of the marked edge of your model will be equal to the length of the marked OSM edge 
