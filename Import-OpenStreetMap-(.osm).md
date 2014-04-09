@@ -39,7 +39,7 @@ The empty Blender object used as the parent for the imported OSM objects, is ass
 
 Objects from a subsequent OSM file import will be parented to a separate empty Blender object with the corresponding OSM file name.
 
-The plugin checks before each import if there is an empty Blender object with custom properties _latitude_ and _longitude_. If that empty object is found, its _latitude_ and _longitude_ will be used as the center for the import. In other words, the newly imported OSM objects will be placed correctly with respect to previously imported OSM objects.
+The plugin checks before each import if there is a Blender object with custom properties _latitude_ and _longitude_. If such an object is found, its _latitude_ and _longitude_ will be used as the center for the import. In other words, the newly imported OSM objects will be placed correctly with respect to previously imported OSM objects.
 
 To delete all OSM objects from a specific import:
 * find and select their parent object in the _Outliner_,
