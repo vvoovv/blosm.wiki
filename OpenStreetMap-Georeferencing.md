@@ -1,5 +1,5 @@
 ## Introduction
-The plugin provides functionality to assign latitude, longitude and rotation angle to a Blender model. This is achieved by moving and rotating the Blender model over OpenStreetMap data imported with the [[Import OpenStreetMap (.osm)]] plugin.
+The plugin provides functionality to assign latitude, longitude and rotation angle to a Blender model, in other words to georeference the Blender model. This is achieved by moving and rotating the Blender model over OpenStreetMap data imported with the [[Import OpenStreetMap (.osm)]] plugin.
 
 ## Installation
 Download the latest version of the plugin [osm_georeferencing.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/osm_georeferencing.py) and install it via the usual Blender way:
