@@ -17,7 +17,23 @@ Download the latest version of the plugin [io_import_scene_srtm.py](https://raw.
 * _File → Import → SRTM (.hgt)_
 * Find the directory with the _.hgt_ files in your file system
 * If necessary change import options described below
-* Depending on the import options, select the _.hgt_ file
+* Depending on the import options, select a _.hgt_ file
 * Press _Import SRTM_ button
 
 ## Import options
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_srtm_01.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_srtm_02.png)
+
+If the active scene does not have custom properties _latitude_ and _longitude_ or if _Ignore existing georeferencing_ checkbox is checked, custom properties _latitude_ and _longitude_ are set for the active scene. They correspond to the center of the imported terrain area.
+
+If the active scene does have custom properties _latitude_ and _longitude_ and _Ignore existing georeferencing_ checkbox is unchecked, the custom properties _latitude_ and _longitude_ are used as the center for the import. In other words, the newly imported terrain area will be placed correctly with respect to previously imported terrain areas.
+
+If the active scene does have custom properties _latitude_ and _longitude_ and _Use selected objects as extent_ checkbox is checked, the bounding box of the selected Blender objects is calculated. The coordinates of the bounding box are converted from the Blender global coordinate system to the geographical coordinates. The resulting extent is used for the import. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
+
+By default a quad is used as the mesh primitive for the imported terrain. Alternatively a triangle can be set as the mesh primitive in the _Mesh primitive type_ option.
+
+If _Use manually set extent_ checkbox is checked, the manually set extent is used for the import. The coordinates of the extent are entered in the special panel as shown on the image above. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
+
+## Details
+The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
+

@@ -39,9 +39,9 @@ All OSM tags of each imported OSM object are set as Blender custom properties fo
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_osm_02.png)
 
-If the active scene does not have custom properties _latitude_ and _longitude_ or if _Ignore existing georeferencing_ checkbox was checked, custom properties _latitude_ and _longitude_ are set for the active scene. They correspond to the center of the imported OSM area.
+If the active scene does not have custom properties _latitude_ and _longitude_ or if _Ignore existing georeferencing_ checkbox is checked, custom properties _latitude_ and _longitude_ are set for the active scene. They correspond to the center of the imported OSM area.
 
-If the active scene does have custom properties _latitude_ and _longitude_ and _Ignore existing georeferencing_ checkbox was unchecked, the custom properties _latitude_ and _longitude_ are used as the center for the import. In other words, the newly imported OSM objects will be placed correctly with respect to previously imported OSM objects.
+If the active scene does have custom properties _latitude_ and _longitude_ and _Ignore existing georeferencing_ checkbox is unchecked, the custom properties _latitude_ and _longitude_ are used as the center for the import. In other words, the newly imported OSM objects will be placed correctly with respect to previously imported OSM objects.
 
 To delete all OSM objects from a specific import:
 * find and select their parent object in the _Outliner_,
