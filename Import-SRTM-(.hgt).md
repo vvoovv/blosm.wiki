@@ -39,3 +39,4 @@ If _Use manually set extent_ checkbox is checked, the manually set extent is use
 ## Details
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
 
+SRTM data may contain occassional voids. Any void is replaced with zero by the plugin.
