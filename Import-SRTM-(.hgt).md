@@ -17,7 +17,7 @@ Download the latest version of the plugin [io_import_scene_srtm.py](https://raw.
 * _File → Import → SRTM (.hgt)_
 * Find the directory with the _.hgt_ files in your file system
 * If necessary change import options described below
-* Depending on the import options, select the _.hgt_ file
+* Depending on the import options, select a _.hgt_ file
 * Press _Import SRTM_ button
 
 ## Import options
