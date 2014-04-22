@@ -30,6 +30,8 @@ If the active scene does have custom properties _latitude_ and _longitude_ and _
 
 If the active scene does have custom properties _latitude_ and _longitude_ and _Use selected objects as extent_ checkbox is checked, the bounding box of the selected Blender objects is calculated. The coordinates of the bounding box are converted from the Blender global coordinate system to the geographical coordinates. The resulting coordinates of the area of interest are used for the import. A specific _.hgt_ file can be omitted for this options. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 
+By default a quad is used as the mesh primitive for the imported terrain. Alternatively a triangle can be set as the mesh primitive in the _Mesh primitive type_ option.
+
 ## Details
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
 
