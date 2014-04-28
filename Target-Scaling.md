@@ -3,7 +3,7 @@ The plugin helps to get the right dimensions for your model in Blender. The way 
 * [[Import | Import OpenStreetMap (.osm)]] an OpenStreetMap file that covers the area relevant to your model
 * Mark the target edge on the imported OSM object that corresponds to a specific edge of your model
 * Mark the corresponding edge on your model
-* Scaling will be applied to your entire model, so length of the marked edge of your model will be equal to the length of the marked OSM edge  
+* Scaling will be applied to your entire model, so the length of the marked edge of your model will be equal to the length of the marked OSM edge  
 
 ## Installation
 Download the latest version of the plugin [target_scaling.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/target_scaling.py) and install it via the usual Blender way:
