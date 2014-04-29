@@ -1,11 +1,11 @@
 ## Introduction
-The plugin imports all objects with the tag _building_ from a file in the OpenStreetMap format (_.osm_). OSM objects can be imported as flat Blender objects or as extruded ones with the specified thickness. Either new custom properties _latitude_ and _longitude_ are set for the active Blender scene or previous values of the custom properties _latitude_ and _longitude_ are kept. In either case the Blender scene is said to be [[georeferenced | Georeferenced-Blender-Scene]].
+The addon imports all objects with the tag _building_ from a file in the OpenStreetMap format (_.osm_). OSM objects can be imported as flat Blender objects or as extruded ones with the specified thickness. Either new custom properties _latitude_ and _longitude_ are set for the active Blender scene or previous values of the custom properties _latitude_ and _longitude_ are kept. In either case the Blender scene is said to be [[georeferenced | Georeferenced-Blender-Scene]].
 
 ## Installation
-Download the latest version of the plugin [io_import_scene_osm.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/io_import_scene_osm.py) and install it via the usual Blender way:
+Download the latest version of the addon [io_import_scene_osm.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/io_import_scene_osm.py) and install it via the usual Blender way:
 * _File → User Preferences... → Addons → Install from File..._
 * Find the file in your file system and press _Install from File..._ button
-* Enable the plugin by checking the _Enable an addon_
+* Enable the addon by checking the _Enable an addon_
 
 ## Preparation
 Prepare a file in the OpenStreetMap format (.osm) limiting its extent to a small area of interest. You can use the [JOSM](https://josm.openstreetmap.de) editor to download OSM data, edit and save it to the _.osm_ file.
