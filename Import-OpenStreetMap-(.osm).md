@@ -17,6 +17,8 @@ It's recommended to import OSM data to a Blender layer different from the layer 
 * Find the file in your file system
 * If _Ignore existing georeferencing_ checkbox is checked, existing [[georeferencing | Georeferenced-Blender-Scene]] is ignored and a new one is maked
 * If _Import as a single mesh_ checkbox is checked, OSM objects are imported as a single mesh instead of separate Blender objects. This option makes sense if you are going to import a file with thousands of OSM buildings
+* Check the _Import buildings_ checkbox to import building outlines
+* Check the _Import roads and paths_ checkbox to import roads and paths as edges
 * Optionally set a non-zero thickness to get extruded objects instead of flat ones
 * Press _Import OpenStreetMap_ button
 
