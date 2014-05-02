@@ -1,5 +1,7 @@
 ## Introduction
-The addon imports all objects with the tag _building_ from a file in the OpenStreetMap format (_.osm_). OSM objects can be imported as flat Blender objects or as extruded ones with the specified thickness. Either new custom properties _latitude_ and _longitude_ are set for the active Blender scene or previous values of the custom properties _latitude_ and _longitude_ are kept. In either case the Blender scene is said to be [[georeferenced | Georeferenced-Blender-Scene]].
+The addon imports building outlines, roads and paths from a file in the OpenStreetMap format (_.osm_). OSM objects can be imported as flat Blender objects or as extruded ones with the specified thickness. Either new custom properties _latitude_ and _longitude_ are set for the active Blender scene or previous values of the custom properties _latitude_ and _longitude_ are kept. In either case the Blender scene is said to be [[georeferenced | Georeferenced-Blender-Scene]].
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_osm.png)
 
 ## Installation
 Download the latest version of the addon [io_import_scene_osm.py](https://raw.githubusercontent.com/vvoovv/blender-geo/master/io_import_scene_osm.py) and install it via the usual Blender way:
