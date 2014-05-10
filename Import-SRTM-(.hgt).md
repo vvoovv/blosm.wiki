@@ -37,7 +37,7 @@ By default a quad is used as the mesh primitive for the imported terrain. Altern
 
 If _Use manually set extent_ checkbox is checked, the manually set extent is used for the import. The coordinates of the extent are entered in the special panel as shown on the image above. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 
-Use _Operator Presets_ to save import settings for future use and later to load them.
+Use _Operator Presets_ to save import settings for future use and to load them later.
 
 ## Details
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
