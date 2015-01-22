@@ -12,7 +12,7 @@ Python module [transverse_mercator](https://github.com/vvoovv/blender-geo/blob/m
 	projection = TransverseMercator(lat=scene["latitude"], lon=scene["longitude"])
 	
 	# converting from the Blender global coordinate system to the geographical coordinates:
-	(lat, lan) = projection.toGeographic(x, y)
+	(lat, lon) = projection.toGeographic(x, y)
 	
 	# converting from the geographical coordinates to the Blender global coordinate system:
 	(x, y) = projection.fromGeographic(lat, lon)
