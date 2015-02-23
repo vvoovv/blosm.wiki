@@ -23,6 +23,13 @@ Download the latest version of the plugin [io_import_scene_srtm.py](https://raw.
 * Depending on the import options, select a _.hgt_ file
 * Press _Import SRTM_ button
 
+
+## Donations
+If you find the addon useful, please consider making a donation:
+
+[![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNQBWQ6TH2N7N)
+
+
 ## Import options
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_srtm_01.png)
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_srtm_02.png)
