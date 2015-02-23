@@ -14,6 +14,7 @@ Prepare a file in the OpenStreetMap format (.osm) limiting its extent to a small
 
 It's recommended to import OSM data to a Blender layer different from the layer where the model itself is located. Make the layer for the OSM data the only visible layer, by pressing the key with the layer number.
 
+
 ## Usage
 * _File → Import → OpenStreetMap (.osm)_
 * Find the file in your file system
@@ -26,6 +27,11 @@ It's recommended to import OSM data to a Blender layer different from the layer 
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_osm_03.png)
 
+
+## Donations
+If you find the addon useful, please consider making a donation:
+
+[![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNQBWQ6TH2N7N)
 ## Details
 
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
