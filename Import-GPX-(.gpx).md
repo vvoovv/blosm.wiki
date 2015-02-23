@@ -16,6 +16,12 @@ Download the latest version of the addon [io_import_scene_gpx.py](https://raw.gi
 * Uncheck _Use elevation for z-coordinate_ to ignore elevation from the track and make the imported track flat
 
 
+## Donations
+If you find the addon useful, please consider making a donation:
+
+[![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNQBWQ6TH2N7N)
+
+
 ## Details
 
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
