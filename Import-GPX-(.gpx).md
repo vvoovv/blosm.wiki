@@ -12,7 +12,7 @@ Download the latest version of the addon [io_import_scene_gpx.py](https://raw.gi
 ## Usage
 * _File → Import → GPX (.gpx)_
 * Find a GPX file in your file system
-* If _Ignore existing georeferencing_ checkbox is checked, existing [[georeferencing | Georeferenced-Blender-Scene]] is ignored and a new one is maked
+* If _Ignore existing georeferencing_ checkbox is checked, existing [[georeferencing | Georeferenced-Blender-Scene]] is ignored and a new one is made
 * Uncheck _Use elevation for z-coordinate_ to ignore elevation from the track and make the imported track flat
 
 
