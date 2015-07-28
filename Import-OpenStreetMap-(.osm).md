@@ -9,6 +9,13 @@ Download the latest version of the addon [io_import_scene_osm.py](https://raw.gi
 * Find the file in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable an addon_
 
+
+## Donations
+If you find the addon useful, please consider making a donation:
+
+[![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNQBWQ6TH2N7N)
+
+
 ## Preparation
 Prepare a file in the OpenStreetMap format (.osm) limiting its extent to a small area of interest. You can use the [JOSM](https://josm.openstreetmap.de) editor to download OSM data, edit and save it to the _.osm_ file.
 
@@ -26,12 +33,6 @@ It's recommended to import OSM data to a Blender layer different from the layer 
 * Press _Import OpenStreetMap_ button
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_osm_03.png)
-
-
-## Donations
-If you find the addon useful, please consider making a donation:
-
-[![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNQBWQ6TH2N7N)
 
 
 ## Details
