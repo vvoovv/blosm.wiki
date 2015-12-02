@@ -10,16 +10,18 @@ Download the latest version of the plugin [osm_georeferencing.py](https://raw.gi
 ## Preparation
 Install the [[Import OpenStreetMap (.osm)]] plugin and read how to use it.
 
+Place all Blender objects related to your model under a parent Blender object.
+
 It is recommended to center your model around the origin of the Blender global coordinate system.
 
 ## Usage
 * Import a _.osm_ file that covers the area relevant to your model
 * Set the ortographic top camera view by pressing _7_ and _5_ keys on the _numpad_
-* Select your model only
+* Select the top parent object for your model
 * Press the _Set original position_ button at the _Georeferencing_ panel on the _Tool_ shelf:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/georeferencing_01.png)
-* Move and rotate the model **keeping the selection** over the imported OSM objects until the model is placed at the appropriate location. When rotating the model it makes sense to set cursor location as the pivot center
+* Move and rotate the top parent object for your model over the imported OSM objects until the model is placed at the appropriate location.
 * Press _Perform georeferencing_ button at the _Georeferencing_ panel on the _Tool_ shelf:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/georeferencing_02.png)
