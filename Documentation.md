@@ -30,9 +30,12 @@ Polygons with holes are supported!
 * If you have the free version, a popup window shows up after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
 * The [paid](https://gumroad.com/l/blender-osm) version doesn't show you the popup and brings you directly to the imported scene.
 
-For detailed instructions, limitations, tips and tricks see the [Documentation](https://github.com/vvoovv/blender-osm/wiki/Documentation).
+## Tips and Tricks
+Set far clipping distance of the 3D View and your render cameras at least to 10 thousands! The imported scene can be dozens of kilometers wide!
 
 ## Limitations
+* The work is underway to support roof shapes!
+* Only simple diffuse material are applied to the imported objects at the moment.
 
 ## Links
 * [Paid version](https://gumroad.com/l/blender-osm)
