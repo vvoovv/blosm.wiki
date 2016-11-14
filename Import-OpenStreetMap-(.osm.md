@@ -1,3 +1,6 @@
-The page you are looking for is [[Import-OpenStreetMap-(.osm)]]
+The documentation has been moved! Please update your bookmarks!
 
-Just add a closing round bracket to the end of the URL.
+* Installation and short usage instructions are [here](https://github.com/vvoovv/blender-osm#openstreetmap-importer-for-blender).
+* Detailed documentation is [here](https://github.com/vvoovv/blender-osm/wiki/Documentation).
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-geo/images/import_osm.png)
