@@ -1,5 +1,3 @@
-# OpenStreetMap Importer for Blender
-
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm.png)
 
 ## Introduction
