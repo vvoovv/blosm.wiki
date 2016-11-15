@@ -44,7 +44,7 @@ Take care with large _.osm_ files (hundreds of megabytes and more)! For example,
 
 ## Limitations
 * The work is underway to support roof shapes!
-* Only simple diffuse material are applied to the imported objects at the moment.
+* Only simple diffuse materials are applied to the imported objects at the moment.
 
 ## Links
 * [Paid version](https://gumroad.com/l/blender-osm)
