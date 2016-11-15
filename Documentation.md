@@ -38,7 +38,9 @@ Polygons with holes are supported!
 Watch this [video](https://www.youtube.com/watch?v=i4ySFm4ey9U) by _CG Geek_ to learn how to use the addon in a creative way.
 
 ## Tips and Tricks
-Set far clipping distance of the 3D View and your render cameras at least to 10 thousands! The imported scene can be dozens of kilometers wide!
+Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
+***
+Take care with large _.osm_ files (hundreds of megabytes and more)! For example, an OSM file used to create the scene of New York center shown on the very top image had the size of 350 Mb. It contained more than 100.000 buildings. It took around 1 hour to import the file. Even larger _.osm_ files may hang up your computer completely.
 
 ## Limitations
 * The work is underway to support roof shapes!
