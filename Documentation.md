@@ -16,6 +16,9 @@ The following items can be imported by the addon:
 
 Polygons with holes are supported!
 
+## OpenStreetMap files
+Small OSM files (several megabytes) for an area of interest can be downloaded from the main OpenStreetMap [website](https://www.openstreetmap.org/export). Press _Manually select a different area_ to select the area of interest interactively or enter coordinates of the area in the input fields. The same [page](https://www.openstreetmap.org/export) lists additional services to download larger extracts from the OSM database.
+
 ## Installation
 [Buy](https://gumroad.com/l/blender-osm) the addon for just 2.85$ or download a free version from [here](https://github.com/vvoovv/blender-osm/archive/master.zip). In either case you will get a zip archive. Do not unpack it! Install it via the usual Blender way:
 [Buy](https://gumroad.com/l/blender-osm) the addon for just 2.85$ or download a free version from [here](https://github.com/vvoovv/blender-osm/archive/master.zip). In either case you will get a zip archive. Do not unpack it! Install it via the usual Blender way:
@@ -27,6 +30,9 @@ Polygons with holes are supported!
 * Find the zip archive in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable an addon_
 * Press _Save User Settings_ in the _Blender User Preferences_ window
+
+## OpenStreetMap files
+Small OSM files (several megabytes) for an area of interest can be downloaded from the main OSM [website](https://www.openstreetmap.org/export). Press _Manually select a different area_ to select the area of interest interactively or enter its coordinates in the input fields. The same [webpage](https://www.openstreetmap.org/export) lists additional services to download larger extracts from the OSM database.
 
 ## Usage
 * _File → Import → OpenStreetMap (.osm)_
