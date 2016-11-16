@@ -70,6 +70,12 @@ If checked import forests and woods as polygons.
 **Import other vegetation**<br>
 If checked import other vegetation (grass, meadow, scrub) as polygons
 
+***
+
+The setting _defaultBuildingHeight_ defines the default building height in meters. It is assigned to an imported building if the building height (either in meters or in the number of levels) wasn't set for the building in the OSM file.
+
+The setting _levelHeight_  defines the level height in meters. It is used by the addon if the building height is defined be the number of levels (i.e. not by the total height in meters).
+
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
 ***
