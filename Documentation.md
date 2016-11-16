@@ -78,6 +78,20 @@ The setting defines the default building height in meters. It is assigned to an 
 **Level height**<br>
 The setting defines the level height in meters. It is used by the addon if the building height is defined by the number of levels (i.e. not by the total height in meters).
 
+***
+**Import as a single object**<br>
+**Arrange into layers**<br>
+These two settings influence the import result together.
+
+Layers (further referred to as _addon layers_) meant in the setting _Arrange into layers_ are not to be confused with Blender layers! The addon layers are defined by the settings mentioned above: buildings, roads and paths, railways, water, forests, vegetation.
+
+_Import as a single object_ checked, _Arrange into layers_ checked
+
+This is the default state of the settings.
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_03.png)
+
+
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
 ***
