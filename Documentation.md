@@ -49,6 +49,11 @@ Watch this [video](https://www.youtube.com/watch?v=i4ySFm4ey9U) by _CG Geek_ to 
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
 ***
 Take care with large _.osm_ files (hundreds of megabytes and more)! For example, an OSM file used to create the scene of New York center shown on the very top image had the size of 350 Mb. It contained more than 100.000 buildings. It took around 1 hour to import the file. Even larger _.osm_ files may hang up your computer completely.
+***
+Color and material for the walls and the roof aren't set for each building in an OSM file. The they are missing, the addon applies the default Blender materials for the walls and the roof. The Blender materials have the names _wall_ and _roof_ respectively.
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_02.png)
+
+You can edit the Blender materials _wall_ and _roof_ or replace them with your own.
 
 ## Limitations
 * The work is underway to support roof shapes!
