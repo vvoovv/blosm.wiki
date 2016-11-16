@@ -116,7 +116,6 @@ You can edit the Blender materials _wall_ and _roof_ or replace them with your o
 
 ## Links
 * [Paid version](https://gumroad.com/l/blender-osm)
-* [Documentation](https://github.com/vvoovv/blender-osm/wiki/Documentation)
 * twitter: [@prokitektura](https://twitter.com/prokitektura)
 * blenderartists.org: [thread](http://blenderartists.org/forum/showthread.php?334508-Addon-Import-OpenStreetMap-(-osm))
 <br>post there questions, nice renderings created with the addon and your experience with the addon
