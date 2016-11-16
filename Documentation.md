@@ -98,6 +98,12 @@ This is the default state of the settings.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_03.png)
 
+_Import as a single object_ unchecked, _Arrange into layers_ checked
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_04.png)
+
+An OSM element is imported as a separate Blender object and parented to a Blender EMPTY object representing the related _addon layer_. A complex building composed of several parts is imported as a single Blender object in the _3D_ mode. Only the building outline is imported for that complex building in the _2D_ mode.
+
 
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
