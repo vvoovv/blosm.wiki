@@ -41,7 +41,7 @@ Small OSM files (several megabytes) for an area of interest can be downloaded fr
 * If you have the free version, a popup window shows up after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
 * The [paid](https://gumroad.com/l/blender-osm) version doesn't show you the popup and brings you directly to the imported scene.
 
-Since coastlines for seas and oceans are imported as edges, create one or more faces manually for the seas and oceans limited by the edges representing those coastlines. Obviously you can skip this step, if your OSM file doesn't contain any coastline. Besides coastlines the other water objects (rivers and lakes) are also imported as edges, if they were mapped as OpenStreetMap [multipolygon relations](http://wiki.openstreetmap.org/wiki/Relation:multipolygon) and lie partially beyond the bounds of the OSM file. In the latter case also create faces manually for the related water objects.
+Since coastlines for seas and oceans are imported as edges, create one or more faces manually for the seas and oceans limited by the edges representing those coastlines. Obviously you can skip this step, if your OSM file doesn't contain any coastline. Besides coastlines the other water objects (rivers and lakes) are also imported as edges, if they were mapped as OpenStreetMap [multipolygon relations](http://wiki.openstreetmap.org/wiki/Relation:multipolygon) and lie partially beyond the bounds of the OSM file. In that case create faces manually for the related water objects as well.
 
 Watch this [video](https://www.youtube.com/watch?v=i4ySFm4ey9U) by _CG Geek_ to learn how to use the addon in a creative way.
 
