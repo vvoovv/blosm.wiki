@@ -1,5 +1,15 @@
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm.png)
 
+## Contents
+* [Introduction](#introduction)
+* [OpenStreetMap files](#openstreetmap-files)
+* [Installation](#installation)
+* [Usage](#usage)
+* [Import Settings](#import-settings)
+* [Tips and Tricks](#tips-and-tricks)
+* [Limitations](#limitations)
+* [Links](#links)
+
 ## Introduction
 
 The addon imports a file in the OpenStreetMap format (.osm).
@@ -15,9 +25,6 @@ The following items can be imported by the addon:
 * Vegetation (forests, grass, scrubs). Imported as polygons.
 
 Polygons with holes are supported!
-
-## OpenStreetMap files
-Small OSM files (several megabytes) for an area of interest can be downloaded from the main OpenStreetMap [website](https://www.openstreetmap.org/export). Press _Manually select a different area_ to select the area of interest interactively or enter coordinates of the area in the input fields. The same [page](https://www.openstreetmap.org/export) lists additional services to download larger extracts from the OSM database.
 
 ## Installation
 [Buy](https://gumroad.com/l/blender-osm) the addon for just 2.85$ or download a free version from [here](https://github.com/vvoovv/blender-osm/archive/master.zip). In either case you will get a zip archive. Do not unpack it! Install it via the usual Blender way:
