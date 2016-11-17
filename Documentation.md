@@ -87,7 +87,8 @@ The setting defines the level height in meters. It is used by the addon if the b
 
 ***
 **Import as a single object**<br>
-**Arrange into layers**<br>
+**Arrange into layers**
+
 These two settings influence the import result together.
 
 Layers (further referred to as _addon layers_) meant in the setting _Arrange into layers_ are not to be confused with Blender layers! The addon layers are defined by the settings mentioned above: buildings, roads and paths, railways, water, forests, vegetation.
@@ -99,6 +100,9 @@ This is the default state of the settings.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_03.png)
 
+OSM elements belonging to a specific addon layer are imported as the single Blender object, so a separate Blender object is created only for each addon layer (not for each OSM element).
+
+_________________________________________________<br>
 &#9744; _Import as a single object_ unchecked<br>
 &#9745; _Arrange into layers_ checked
 
@@ -110,12 +114,21 @@ All OSM tags of each imported OSM element are set as Blender custom properties f
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_05.png)
 
+_________________________________________________<br>
 &#9745; _Import as a single object_ checked<br>
 &#9744; _Arrange into layers_ unchecked
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_06.png)
 
 All OSM elements are imported as the single Blender object.
+
+_________________________________________________<br>
+&#9744; _Import as a single object_ unchecked<br>
+&#9744; _Arrange into layers_ unchecked
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_07.png)
+
+An OSM element is imported as a separate Blender object. All created Blender objects are parented to the same Blender EMPTY object. A complex building composed of several parts is imported as a single Blender object in the _3D_ mode. Only the building outline is imported for that complex building in the _2D_ mode. All OSM tags of each imported OSM element are set as Blender custom properties for the related Blender object.
 
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
