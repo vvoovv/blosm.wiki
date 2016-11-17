@@ -92,13 +92,15 @@ These two settings influence the import result together.
 
 Layers (further referred to as _addon layers_) meant in the setting _Arrange into layers_ are not to be confused with Blender layers! The addon layers are defined by the settings mentioned above: buildings, roads and paths, railways, water, forests, vegetation.
 
-_Import as a single object_ checked, _Arrange into layers_ checked
+&#9745; _Import as a single object_ checked<br>
+&#9745; _Arrange into layers_ checked
 
 This is the default state of the settings.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_03.png)
 
-_Import as a single object_ unchecked, _Arrange into layers_ checked
+&#9744; _Import as a single object_ unchecked<br>
+&#9745; _Arrange into layers_ checked
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_04.png)
 
