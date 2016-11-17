@@ -110,6 +110,13 @@ All OSM tags of each imported OSM element are set as Blender custom properties f
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_05.png)
 
+&#9745; _Import as a single object_ checked<br>
+&#9744; _Arrange into layers_ unchecked
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_06.png)
+
+All OSM elements are imported as the single Blender object.
+
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
 ***
