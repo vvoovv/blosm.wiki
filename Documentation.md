@@ -16,6 +16,8 @@ The addon imports a file in the OpenStreetMap format (.osm).
 
 There are free and [paid](https://gumroad.com/l/blender-osm) (2.85$) versions of the addon.
 
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/paid_vs_free.png)
+
 The free version is 2D only. Also a popup window is shown after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
 
 The [paid](https://gumroad.com/l/blender-osm) version supports 3D buildings and doesn't show you an annoying popup window.
@@ -59,7 +61,7 @@ The addon comes with reasonable default settings. However you might want to twea
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_01.png)
 
-The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons.
+The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons. The [paid](https://gumroad.com/l/blender-osm) version supports both _3D_ and _2D_ modes. The free version supports _2D_ mode only.
 ***
 The next group of settings defines which items will be imported.
 
