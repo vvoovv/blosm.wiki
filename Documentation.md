@@ -54,7 +54,6 @@ Small OSM files (several megabytes) for an area of interest can be downloaded fr
 * If you have the free version, a popup window shows up after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
 * The [paid](https://gumroad.com/l/blender-osm) version doesn't show you the popup and brings you directly to the imported scene.
 
-Watch this [video](https://www.youtube.com/watch?v=i4ySFm4ey9U) by _CG Geek_ to learn how to use the addon in a creative way.
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them. The panel with the import settings is located on the left side of the dialog window for choosing an OSM file.
