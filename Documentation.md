@@ -46,8 +46,7 @@ Small OSM files (several megabytes) for an area of interest can be downloaded fr
 * _File → Import → OpenStreetMap (.osm)_
 * Find an OpenStreetMap file in your file system
 * Press _Import OpenStreetMap_ button
-* If you have the free version, a popup window shows up after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
-* The [paid](https://gumroad.com/l/blender-osm) version doesn't show you the popup and brings you directly to the imported scene.
+* Enjoy the imported scene!
 
 
 ## Import Settings
@@ -55,7 +54,7 @@ The addon comes with reasonable default settings. However you might want to twea
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_01.png)
 
-The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons. The [paid](https://gumroad.com/l/blender-osm) version supports both _3D_ and _2D_ modes. The free version supports _2D_ mode only.
+The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons. The [paid](https://gumroad.com/l/blender-osm) version supports both _3D_ and _2D_ modes.
 ***
 The next group of settings defines which items will be imported.
 
@@ -146,7 +145,7 @@ You can edit the Blender materials _wall_ and _roof_ or replace them with your o
 * Only simple diffuse materials are applied to the imported objects at the moment.
 
 ## Links
-* [Paid version](https://gumroad.com/l/blender-osm)
+* [Addon](https://gumroad.com/l/blender-osm)
 * twitter: [@prokitektura](https://twitter.com/prokitektura)
 * blenderartists.org: [thread](http://blenderartists.org/forum/showthread.php?334508-Addon-Import-OpenStreetMap-(-osm))
 <br>post there questions, nice renderings created with the addon and your experience with the addon
