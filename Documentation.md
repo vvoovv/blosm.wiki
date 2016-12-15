@@ -14,13 +14,7 @@
 
 The addon imports a file in the OpenStreetMap format (.osm).
 
-There are free and [paid](https://gumroad.com/l/blender-osm) (2.85$) versions of the addon.
-
-[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/paid_vs_free.png)](https://gumroad.com/l/blender-osm)
-
-The free version is 2D only. Also a popup window is shown after the import finished. A mouse click closes the popup window and brings you to the [webpage](https://gumroad.com/l/blender-osm) to buy the paid version for just 2.85$.
-
-The [paid](https://gumroad.com/l/blender-osm) version supports 3D buildings and doesn't show you an annoying popup window.
+The price of the addon is just [$2.85](https://gumroad.com/l/blender-osm)
 
 By [buying](https://gumroad.com/l/blender-osm) the paid version you support the addon development.
 
@@ -35,7 +29,7 @@ Polygons with holes are supported!
 ## Installation
 The addon requires at least Blender 2.76, but it makes sense to use the latest version of Blender.
 
-[Buy](https://gumroad.com/l/blender-osm) the addon for just 2.85$ or download a free version from [here](https://github.com/vvoovv/blender-osm/archive/master.zip). In either case you will get a zip archive. Do not unpack it! Install it via the usual Blender way:
+[Buy](https://gumroad.com/l/blender-osm) the addon for just $2.85. You will get a zip archive. Do not unpack it! Install it via the usual Blender way:
 [Buy](https://gumroad.com/l/blender-osm) the addon for just 2.85$ or download a free version from [here](https://github.com/vvoovv/blender-osm/archive/master.zip). In either case you will get a zip archive. Do not unpack it! Install it via the usual Blender way:
 * Delete the previous version of the addon if you have one:
     * _File → User Preferences... → Addons_
