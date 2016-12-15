@@ -54,7 +54,7 @@ The addon comes with reasonable default settings. However you might want to twea
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_01.png)
 
-The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons. The [paid](https://gumroad.com/l/blender-osm) version supports both _3D_ and _2D_ modes.
+The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons.
 ***
 The next group of settings defines which items will be imported.
 
