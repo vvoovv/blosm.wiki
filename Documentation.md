@@ -149,5 +149,5 @@ You can edit the Blender materials _wall_ and _roof_ or replace them with your o
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * twitter: [@prokitektura](https://twitter.com/prokitektura)
 * blenderartists.org: [thread](http://blenderartists.org/forum/showthread.php?334508-Addon-Import-OpenStreetMap-(-osm))
-<br>post there questions, nice renderings created with the addon and your experience with the addon
+<br>post questions, nice renderings created with the addon and your experience with the addon
 * bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
