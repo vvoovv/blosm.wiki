@@ -5,6 +5,12 @@ An example roof profile for a gambrel roof shape is shown on the image below:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_definition.png)
 
+And the resulting roof:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_roof_result.png)
+
 Any valid roof profile must have the following properties:
 * The profile is defined on the horintal axis _X_ between the coordinates _0.0_ and _1.0_. So the smallest X-coordinate must be _0.0_, the largest X-coordinate must be _1.0_.
 * The largest coordinate on the vertical axis _Z_ must be _1.0_.
+
+The X-axis of the roof profile coincides with the direction of the roof as defined by `self.direction`. The leftmost vertex of the building outline on the X-axis of the profile has X-coordinate _0.0_, the rightmost one has X-coordinate _1.0_ as shown on the image below:
