@@ -3,7 +3,7 @@ This document provides illustrations for the code in building/roof/profile.py
 
 An example roof profile for a gambrel roof shape is shown on the image below:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_definition.png)
+[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_definition.png)](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_definition.svg)
 
 And the resulting roof:
 
@@ -15,7 +15,7 @@ Any valid roof profile must have the following properties:
 
 The X-axis of the roof profile coincides with the direction of the roof as defined by `self.direction`. The leftmost vertex of the building outline on the X-axis of the profile has X-coordinate _0.0_, the rightmost one has X-coordinate _1.0_ as shown on the image below:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_slots.png)<br>
+[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_slots.png)](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_slots.svg)<br>
 Image _Main_.
 
 For each point of the profile an instance of the `Slot` class is created as shown on the image _Main_. The `Slot` class is used to form faces for the profiled roof. Each instance of the `Slot` class has a Python list `parts`. A _part_ is sequence of vertices that start at a slot and ends at the same slot or at a neighboring one. Y-coordinate of the first vertex of the _part_ in the coordinate system of the profile is stored for each _part_.
