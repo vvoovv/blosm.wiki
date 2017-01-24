@@ -18,5 +18,5 @@ The X-axis of the roof profile coincides with the direction of the roof as defin
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/roof-profile/profile_slots.png)<br>
 Image _Main_.
 
-For each point of the profile a `Slot` class is created as shown on the image _Main_. The `Slot` class is used to form faces for the profiled roof. Each instance of the `Slot` class has a Python list `parts`. A _part_ is sequence of vertices that start at a slot and ends at the same slot or at a neighboring one. Y-coordinate of the first vertex of the _part_ in the coordinate system of the profile is stored for each _part_.
+For each point of the profile an instance of the `Slot` class is created as shown on the image _Main_. The `Slot` class is used to form faces for the profiled roof. Each instance of the `Slot` class has a Python list `parts`. A _part_ is sequence of vertices that start at a slot and ends at the same slot or at a neighboring one. Y-coordinate of the first vertex of the _part_ in the coordinate system of the profile is stored for each _part_.
 
