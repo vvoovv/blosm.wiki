@@ -1,4 +1,3 @@
-## Introduction
 This document provides illustrations for the code in building/roof/profile.py
 
 An example roof profile for a gambrel roof shape is shown on the image below:
