@@ -61,12 +61,6 @@ The next group of settings defines which items will be imported.
 **Import buildings**<br>
 If checked import buildings. The addon follows OSM [Simple 3D buildings](https://wiki.openstreetmap.org/wiki/Simple_3D_buildings) specification in the _3D_ mode.
 
-**Import roads and paths**<br>
-If checked import roads and paths as edges.
-
-**Import railways**<br>
-If checked import railways as edges.
-
 **Import water objects**<br>
 If checked import water objects (rivers and lakes) as polygons and coastlines for seas and oceans as edges. You will need to create one or more faces manually for the seas and oceans limited by the edges representing those coastlines. Obviously you can skip this step, if your OSM file doesn't contain any coastline. Besides coastlines the other water objects (rivers and lakes) are also imported as edges, if they were mapped as OpenStreetMap [multipolygon relations](http://wiki.openstreetmap.org/wiki/Relation:multipolygon) and lie partially beyond the bounds of the OSM file. In that case create faces manually for the related water objects as well.
 
@@ -75,6 +69,12 @@ If checked import forests and woods as polygons.
 
 **Import other vegetation**<br>
 If checked import other vegetation (grass, meadow, scrub) as polygons
+
+**Import roads and paths**<br>
+If checked import roads and paths as edges.
+
+**Import railways**<br>
+If checked import railways as edges.
 
 ***
 
