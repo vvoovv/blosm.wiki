@@ -78,6 +78,9 @@ If checked import railways as edges.
 
 ***
 
+**Default roof shape**<br>
+The setting defines a roof shape to use if the roof shape wasn't set in the OSM file. The default roof shape is _flat_. It makes sense to set the default roof shape to _gabled_ for a village, which is a reasonable assumption for many villages in the world. 
+
 **Default building height**<br>
 The setting defines the default building height in meters. It is assigned to an imported building if the building height (either in meters or in the number of levels) wasn't set for the building in the OSM file.
 
