@@ -2,6 +2,7 @@
 * Threshold for a straight angle in the GUI
 * Default building height removed
 * Minor bug fix: calculation of default heights
+* Default roof height for a flat roof is zero
 
 ### 2.1.2
 Minor bug fix: calculation of default heights
