@@ -1,6 +1,7 @@
 ### 2.1.3
-Threshold for a straight angle in the GUI
-Minor bug fix: calculation of default heights
+* Threshold for a straight angle in the GUI
+* Default building height removed
+* Minor bug fix: calculation of default heights
 
 ### 2.1.2
 Minor bug fix: calculation of default heights
