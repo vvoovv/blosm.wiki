@@ -13,7 +13,7 @@
 
 ## Introduction
 
-**blender-osm** is an addon for Blender. It offers one click download and import of OpenStreetMap and terrain data with global coverage.
+**blender-osm** is an addon for Blender. It provides one click download and import of OpenStreetMap and terrain data with global coverage.
 
 [Get the addon for just $5.90!](https://gumroad.com/l/blender-osm)
 
