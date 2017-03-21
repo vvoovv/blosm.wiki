@@ -2,73 +2,115 @@
 
 ## Contents
 * [Introduction](#introduction)
-* [OpenStreetMap files](#openstreetmap-files)
 * [Installation](#installation)
-* [Usage](#usage)
+* [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
+* [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
+* [Terrain import](#terrain-import)
 * [Import Settings](#import-settings)
 * [Tips and Tricks](#tips-and-tricks)
 * [Limitations](#limitations)
-* [Links](#links)
+* [Links and Contacts](#links-and-contacts)
 
 ## Introduction
 
-The addon imports a file in the OpenStreetMap format (.osm).
+**blender-osm** is an addon for Blender. It offers one click download and import of OpenStreetMap and terrain data with global coverage.
 
-[Get the addon for just $3.85!](https://gumroad.com/l/blender-osm)
+[Get the addon for just $5.90!](https://gumroad.com/l/blender-osm)
 
 By [buying](https://gumroad.com/l/blender-osm) the addon you support the addon development. All customers will get the addon source code under GPL license!
 
 The following items can be imported by the addon:
-* **Buildings**. Building height, number of floors are used to create the final scene. Composition into 3D parts for a building with the complex structure is also processed. A large number of roof shapes is supported: [[flat|Supported-Roof-Shapes#flat]], [[gabled|Supported-Roof-Shapes#gabled]], [[hipped|Supported-Roof-Shapes#hipped]] (for a quadrangle outline only), [[mono-pitched|Supported-Roof-Shapes#mono-pitched]], [[half-hipped|Supported-Roof-Shapes#half-hipped]], [[round|Supported-Roof-Shapes#round]], [[pyramidal|Supported-Roof-Shapes#pyramidal]], [[gambrel|Supported-Roof-Shapes#gambrel]], [[dome|Supported-Roof-Shapes#dome]], [[onion|Supported-Roof-Shapes#onion]] and [[saltbox|Supported-Roof-Shapes#saltbox]].
-* **Water objects** (rivers and lakes). Imported as polygons. Coastlines for seas and oceans are importes as edges.
-* **Vegetation areas** (forests, grass, scrubs). Imported as polygons.
+* **Buildings**. Building height and number of floors are used to create the final scene. Composition into 3D parts for a building with the complex structure is also processed. A large number of roof shapes is supported: [[flat|Supported-Roof-Shapes#flat]], [[gabled|Supported-Roof-Shapes#gabled]], [[hipped|Supported-Roof-Shapes#hipped]] (for a quadrangle outline only), [[mono-pitched|Supported-Roof-Shapes#mono-pitched]], [[half-hipped|Supported-Roof-Shapes#half-hipped]], [[round|Supported-Roof-Shapes#round]], [[pyramidal|Supported-Roof-Shapes#pyramidal]], [[gambrel|Supported-Roof-Shapes#gambrel]], [[dome|Supported-Roof-Shapes#dome]], [[onion|Supported-Roof-Shapes#onion]] and [[saltbox|Supported-Roof-Shapes#saltbox]]. If a terrain is provided, buildings are placed on the terrain automatically.
+* **Water objects** (rivers and lakes). Imported as polygons. Coastlines for seas and oceans are importes as edges. If a terrain is provided, polygons for water objects are projected on the terrain.
+* **Vegetation areas** (forests, grass, scrubs). Imported as polygons. If a terrain is provided, polygons for vegetation areas are projected on the terrain.
 * Highways, paths and railways. Imported as edges.
+* **Terrain**. _blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [More information](#terrain-import).
 
 Polygons with holes are supported!
 
 ## Installation
 The addon requires at least Blender 2.76, but it makes sense to use the latest version of Blender.
 
-[Buy](https://gumroad.com/l/blender-osm) the addon for just $3.85. You will get a zip archive. Do not unpack it! Install it via the usual Blender way:
+[Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! Install it via the usual Blender way:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/installation.png)
 * Delete the previous version of the addon if you have one:
-    * _File → User Preferences... → Addons_
-    * Type _osm_ in the search box in the top left corner of the _Addons_ tab to find the addon
-    * Press _Remove_ button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
-* _File → User Preferences... → Addons → Install from File..._
-* Find the zip archive in your file system and press _Install from File..._ button
-* Enable the addon by checking the _Enable an addon_
-* Press _Save User Settings_ in the _Blender User Preferences_ window
+    * _File → User Preferences... → Addons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/a.png)
+    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/b.png) in the top left corner of the _Addons_ tab to find the addon
+    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/c.png) button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
+* _File → User Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/a.png) → Install from File..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/d.png)
+* Find the file _blender-osm.zip_ in your file system and press _Install from File..._ button
+* Enable the addon by checking the _Enable an addon_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/e.png)
+* Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/f.png). It makes sense to create a special directory for that.
+* Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/g.png) in the _Blender User Preferences_ window
+* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/h.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png). In a few seconds the Moscow Kremlin should appear in Blender. It is a good example of well mapped area in 3D.
 
-## OpenStreetMap files
-Small OSM files (several megabytes) for an area of interest can be downloaded from the main OSM [website](https://www.openstreetmap.org/export). Press _Manually select a different area_ to select the area of interest interactively or enter its coordinates in the input fields. The same [webpage](https://www.openstreetmap.org/export) lists additional services to download larger extracts from the OSM database.
 
-## Usage
-* _File → Import → OpenStreetMap (.osm)_
-* Find an OpenStreetMap file in your file system
-* Press _Import OpenStreetMap_ button
+## OpenStreetMap import from the server
+![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_osm_from_server.png)
+
+* Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
+* Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/k.png) to paste the coordinates of your area of interest.
+* If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/m.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/m.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
+* **blender-osm** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
+* Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png) to start download and import of OpenStreetMap data.
+* The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
 
 
+## OpenStreetMap import from a local file
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/o.png) as shown on the image below:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_osm_from_file.png)
+
+* The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
+
+
+## Terrain import
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_terrain.png)
+* Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
+* Optional: toggle Blender System Console to track the progress of download and import of the terrain (_Window → Toggle System Console_).
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png) to start download and import of the terrain.
+* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/editors/3dview/object/editing/transform/control/proportional_edit.html#edit-mode).
+* Now you can set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _OpenStreetMap_ and import OpenStreetMap from the server or from a local file.
+
+
 ## Import Settings
-The addon comes with reasonable default settings. However you might want to tweak some of them. The panel with the import settings is located on the left side of the dialog window for choosing an OSM file.
+The addon comes with reasonable default settings. However you might want to tweak some of them.
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_01.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/settings.png)
 
-The first setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons.
+**Import from**<br>
+The setting defines if OpenStreetMap data will be imported from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
 ***
+
+**Terrain**<br>
+Set a Blender object serving as a terrain to place OpenStreetMap buildings and other objects on the terrain. **blender-osm** can download and import terrain data with global coverage and the resolution about 30 meter ([more information](#terrain-import)). An arbitrary Blender MESH object can serve as a terrain. Leave the field blank to place all imported OpenStreetMap objects on the zero level.
+***
+
+The next setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons.
+***
+
 The next group of settings defines which items will be imported.
 
 **Import buildings**<br>
-If checked import buildings. The addon follows OSM [Simple 3D buildings](https://wiki.openstreetmap.org/wiki/Simple_3D_buildings) specification in the _3D_ mode.
+If checked import buildings. The addon follows OSM [Simple 3D buildings](https://wiki.openstreetmap.org/wiki/Simple_3D_buildings) specification in the _3D_ mode. If a Blender object for the terrain is set, buildings will be placed on the terrain.
+
+The settings _Import water objects_, _Import forests_, _Import other vegetation_, _Import roads and paths_, _Import railways_ share some common properties. The related OpenStreetMap objects are imported as flat polygons or edges. If a Blender object for the terrain is set, polygons and edges for the OSM objects are cut by means of the BOOLEAN modifier to be within the limits of the terrain. A special Blender object with the suffix __envelope_ in its name (e.g. _Terrain_envelope_) is created. The object serves as bounding envelope for the terrain. Also, if a Blender object for the terrain is set, polygons and edges for the OSM objects are projected on the terrain by means of the Blender SHRINKWRAP modifier. You may want to increase the parameter _Offset_ of the SHRINKWRAP modifier to prevent hiding of OSM polygons and edges by the terrain mesh. By default polygons and edges for the OSM objects are also sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. See also the description of the settings _Slice flat layers_ and _Slice size_ below.
 
 **Import water objects**<br>
-If checked import water objects (rivers and lakes) as polygons and coastlines for seas and oceans as edges. You will need to create one or more faces manually for the seas and oceans limited by the edges representing those coastlines. Obviously you can skip this step, if your OSM file doesn't contain any coastline. Besides coastlines the other water objects (rivers and lakes) are also imported as edges, if they were mapped as OpenStreetMap [multipolygon relations](http://wiki.openstreetmap.org/wiki/Relation:multipolygon) and lie partially beyond the bounds of the OSM file. In that case create faces manually for the related water objects as well.
+If checked import water objects (rivers and lakes) as polygons and coastlines for seas and oceans as edges. You will need to create one or more faces manually for the seas and oceans limited by the edges representing those coastlines. Obviously you can skip this step, if your OpenStreetMap data do not contain any coastline.
 
 **Import forests**<br>
 If checked import forests and woods as polygons.
 
 **Import other vegetation**<br>
-If checked import other vegetation (grass, meadow, scrub) as polygons
+If checked import other vegetation (grass, meadow, scrub) as polygons.
 
 **Import roads and paths**<br>
 If checked import roads and paths as edges.
@@ -79,13 +121,16 @@ If checked import railways as edges.
 ***
 
 **Default roof shape**<br>
-The setting defines a roof shape to use if the roof shape wasn't set in the OSM file. The default roof shape is _flat_. It makes sense to set the default roof shape to _gabled_ for a village, which is a reasonable assumption for many villages in the world. 
-
-**Default building height**<br>
-The setting defines the default building height in meters. It is assigned to an imported building if the building height (either in meters or in the number of levels) wasn't set for the building in the OSM file.
+The setting defines a roof shape to use if the roof shape is not set in the OSM file. The default roof shape is _flat_. It makes sense to set the default roof shape to _gabled_ for a village, which is a reasonable assumption for many villages in the world. 
 
 **Level height**<br>
 The setting defines the level height in meters. It is used by the addon if the building height is defined by the number of levels (i.e. not by the total height in meters).
+
+**Default number of levels**<br>
+The default number of levels is assigned to an imported building if the building height (either in meters or in the number of levels) is not set for the building in the OSM file.
+
+**Straight angle threshold**<br>
+The setting is responsible for eliminating straight angles in imported building outlines. The straight angle is formed by an excessive point in the building outline due to the nature of the OpenStreetMap project. By default the ridge of a gabled roof is assumed to be parallel to the longest side of the building outline. So it is important to eliminate straight angles in a building outline to get the correct direction of the roof ridge. The setting defines the minimum angle between the edges of a building outline to remove the point between the edges from the outline. Note that a small straight angle threshold may lead to the removal of all points of a round building outline.
 
 ***
 **Import as a single object**<br>
@@ -116,6 +161,8 @@ All OSM tags of each imported OSM element are set as Blender custom properties f
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_05.png)
 
+If a Blender object for the terrain is set, the setting _Import as a single object_ is assumed to be checked for the flat addon layers (water, forests, vegetation, roads, railways), but the actual value of that setting is still taken into account for buildings.
+
 _________________________________________________<br>
 &#9745; _Import as a single object_ checked<br>
 &#9744; _Arrange into layers_ unchecked
@@ -124,6 +171,8 @@ _________________________________________________<br>
 
 All OSM elements are imported as the single Blender object.
 
+If a Blender object for the terrain is set, the setting _Arrange into layers_ is assumed to be checked for the flat addon layers (water, forests, vegetation, roads, railways), but the actual value of that setting is still taken into account for buildings.
+
 _________________________________________________<br>
 &#9744; _Import as a single object_ unchecked<br>
 &#9744; _Arrange into layers_ unchecked
@@ -131,6 +180,19 @@ _________________________________________________<br>
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm_07.png)
 
 An OSM element is imported as a separate Blender object. All created Blender objects are parented to the same Blender EMPTY object. A complex building composed of several parts is imported as a single Blender object in the _3D_ mode. Only the building outline is imported for that complex building in the _2D_ mode. All OSM tags of each imported OSM element are set as Blender custom properties for the related Blender object.
+
+If a Blender object for the terrain is set, both settins are assumed to be checked for the flat addon layers (water, forests, vegetation, roads, railways), but the actual values of the settings are still taken into account for buildings.
+
+***
+
+**Ignore existing georeferencing**<br>
+If checked, existing georeferencing for the Blender scene is ignored. A Blender scene is called georeferenced if it has custom properties _lat_ and _lon_. The geographical coordinates _lat_ and _lon_ correspond to the the origin of the Blender global coordinate system. OpenStreetMap and terrain data are imported with respect to those geographical latitude and longitude if the setting is unchecked. **blender-osm** sets custom properties _lat_ and _lon_ for the Blender scene if the scene does not have them or if the setting is checked.
+
+***
+**Slice flat layers**<br>
+**Slice size**<br>
+The settings are available only if a Blender object for the terrain is set. If the setting _Slice flat layers_ is checked, the flat addon layers (water, forests, vegetation, roads, railways) are sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. The setting _Slice size_ defines the slice size along both axes X_ and _Y_.
+
 
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
@@ -147,11 +209,12 @@ You can edit the Blender materials _wall_ and _roof_ or replace them with your o
 * Hipped roofs are supported only for a quadrangle building outline
 * Only simple diffuse materials are applied to the imported objects at the moment.
 
-## Links
-* [Addon](https://gumroad.com/l/blender-osm)
+## Links and Contacts
+* [**blender-osm** addon](https://gumroad.com/l/blender-osm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [prokitektura](https://www.facebook.com/prokitektura)
 * twitter: [@prokitektura](https://twitter.com/prokitektura)
 * blenderartists.org: [thread](http://blenderartists.org/forum/showthread.php?334508-Addon-Import-OpenStreetMap-(-osm))
 <br>post questions, nice renderings created with the addon and your experience with the addon
 * bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
+
