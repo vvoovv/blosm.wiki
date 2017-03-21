@@ -33,57 +33,57 @@ The addon requires at least Blender 2.76, but it makes sense to use the latest v
 
 [Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! Install it via the usual Blender way:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/installation.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/installation.png)
 * Delete the previous version of the addon if you have one:
-    * _File → User Preferences... → Addons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/a.png)
-    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/b.png) in the top left corner of the _Addons_ tab to find the addon
-    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/c.png) button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
-* _File → User Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/a.png) → Install from File..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/d.png)
+    * _File → User Preferences... → Addons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
+    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) in the top left corner of the _Addons_ tab to find the addon
+    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png) button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
+* _File → User Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) → Install from File..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png)
 * Find the file _blender-osm.zip_ in your file system and press _Install from File..._ button
-* Enable the addon by checking the _Enable an addon_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/e.png)
-* Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/f.png). It makes sense to create a special directory for that.
-* Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/g.png) in the _Blender User Preferences_ window
-* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/h.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png). In a few seconds the Moscow Kremlin should appear in Blender. It is a good example of well mapped area in 3D.
+* Enable the addon by checking the _Enable an addon_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png)
+* Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that.
+* Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png) in the _Blender User Preferences_ window
+* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png). In a few seconds the Moscow Kremlin should appear in Blender. It is a good example of well mapped area in 3D.
 
 
 ## OpenStreetMap import from the server
-![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_osm_from_server.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server.png)
 
-* Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
-* Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/k.png) to paste the coordinates of your area of interest.
-* If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/m.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/m.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
+* Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
+* Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to paste the coordinates of your area of interest.
+* If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
 * **blender-osm** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
 * Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
-* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png) to start download and import of OpenStreetMap data.
-* The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png) to start download and import of OpenStreetMap data.
+* The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
 
 
 ## OpenStreetMap import from a local file
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
-* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/o.png) as shown on the image below:
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) as shown on the image below:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_osm_from_file.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file.png)
 
 * The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
 
 
 ## Terrain import
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/tool_shelf_terrain.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_terrain.png)
 * Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
 * Optional: toggle Blender System Console to track the progress of download and import of the terrain (_Window → Toggle System Console_).
-* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/i.png) to start download and import of the terrain.
-* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png) to start download and import of the terrain.
+* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/editors/3dview/object/editing/transform/control/proportional_edit.html#edit-mode).
-* Now you can set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/letters/l.png) to _OpenStreetMap_ and import OpenStreetMap from the server or from a local file.
+* Now you can set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _OpenStreetMap_ and import OpenStreetMap from the server or from a local file.
 
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/doc-tmp/images/settings.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/settings.png)
 
 **Import from**<br>
 The setting defines if OpenStreetMap data will be imported from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
