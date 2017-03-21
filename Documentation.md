@@ -1,4 +1,4 @@
-[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/import_osm.png)](https://gumroad.com/l/blender-osm)
+[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blender-osm.png)](https://gumroad.com/l/blender-osm)
 
 ## Contents
 * [Introduction](#introduction)
