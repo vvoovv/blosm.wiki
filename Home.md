@@ -1,4 +1,4 @@
-# blender-osm: one click download and import of OpenStreetMap and terrain with global coverage!
+# blender-osm: OpenStreetMap and terrain for Blender
 
 [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blender-osm.png)](https://gumroad.com/l/blender-osm)
 
