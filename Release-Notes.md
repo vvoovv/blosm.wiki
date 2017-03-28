@@ -1,3 +1,9 @@
+### 2.2.0
+* GUI was moved to the left panel of the Blender 3D View
+* One click download and import of OpenStreetMap and terrain
+* A special webpage to select a map extent
+* Terrain support. Buildings are placed on the terrain. Water, forests, vegetation, roads, paths, railways are sliced alogn the axis X and Y and projected on the terrain.
+
 ### 2.1.3
 * Threshold for a straight angle in the GUI
 * Default building height removed
