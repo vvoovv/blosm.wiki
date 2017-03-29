@@ -31,7 +31,9 @@ Polygons with holes are supported!
 ## Installation
 The addon requires at least Blender 2.76, but it makes sense to use the latest version of Blender.
 
-[Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! Install it via the usual Blender way:
+[Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
+
+Install the addon via the usual Blender way:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/installation.png)
 * Delete the previous version of the addon if you have one:
