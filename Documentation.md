@@ -62,6 +62,7 @@ Install the addon via the usual Blender way:
 
 
 ## OpenStreetMap import from a local file
+* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png) on the [image](#installation) above.
 * Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
 * Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) as shown on the image below:
 
