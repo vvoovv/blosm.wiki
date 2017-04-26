@@ -19,3 +19,12 @@ Image _Main_.
 
 For each point of the profile an instance of the `Slot` class is created as shown on the image _Main_. The `Slot` class is used to form faces for the profiled roof. Each instance of the `Slot` class has a Python list `parts`. A _part_ is sequence of vertices that start at a slot and ends at the same slot or at a neighboring one. Y-coordinate of the first vertex of the _part_ in the coordinate system of the profile is stored for each _part_.
 
+## Workflow
+* Create an instance of the _building/roof/profile/RoofProfile_ class giving it a structure like _gabledRoof_, _roundRoof_, _gambrelRoof_ or _saltboxRoof_ from _building/roof/profile/RoofProfile_. The class will be used to process all buildings or building parts with the given shape.
+
+For each building or building part with the given roof shape
+
+* Call RoofProfile.init(..):<br>
+It calls in turn Roof.init(..). The latter methods creates an instance of _util/polygon/Polygon_ for the outline. The constructor of _Polygon_ class removes straight angles to calculate the default roof direction correctly
+
+* Call RoofProfile.make(..):<br>
