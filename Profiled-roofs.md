@@ -29,4 +29,5 @@ It calls in turn Roof.init(..). The latter methods creates an instance of _util/
 
 * Call _RoofProfile.make(..)_:<br>
 Call _Roof.processDirection()_ to calculate the roof direction as a unit vector and projections of the outline vertices on the roof direction vector. Also find the index of outline vertices with the smallest projection and with the largest projection. The vertex with the smallest projection is the leftmost vertex along the roof direction vector. The vertex with the largest projection is the rightmost vertex along the roof direction vector. Also calculate the polygon width as the difference between the largest and the smallest projections.<br><br>
-Follow the detailed description in the code of _RoofProfile.make(..)_.
+
+For the rest of code follow the detailed description in _RoofProfile.make(..)_ and in the classes _building/roof/profile/Slot_ and _building/roof/profile/ProfiledVert_.
