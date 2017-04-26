@@ -24,8 +24,9 @@ For each point of the profile an instance of the `Slot` class is created as show
 
 For each building or building part with the given roof shape
 
-* Call RoofProfile.init(..):<br>
+* Call _RoofProfile.init(..)_:<br>
 It calls in turn Roof.init(..). The latter methods creates an instance of _util/polygon/Polygon_ for the outline. The constructor of _Polygon_ class removes straight angles to calculate the default roof direction correctly
 
-* Call RoofProfile.make(..):<br>
-** Call Roof.processDirection() to calculate the roof direction as a unit vector and projections of the outline vertices on the roof direction vector. Also find the index of outline vertices with the smallest projection and with the largest projection. The vertex with the smallest projection is the leftmost vertex along the roof direction vector. The vertex with the largest projection is the rightmost vertex along the roof direction vector. Also calculate the polygon width as the difference between the largest and the smallest projections.
+* Call _RoofProfile.make(..)_:<br>
+Call Roof.processDirection() to calculate the roof direction as a unit vector and projections of the outline vertices on the roof direction vector. Also find the index of outline vertices with the smallest projection and with the largest projection. The vertex with the smallest projection is the leftmost vertex along the roof direction vector. The vertex with the largest projection is the rightmost vertex along the roof direction vector. Also calculate the polygon width as the difference between the largest and the smallest projections.<br><br>
+Follow the detailed describtion in the code of _RoofProfile.make(..)_.
