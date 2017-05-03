@@ -1,3 +1,6 @@
+### 2.2.1
+* Fixed the problem [reported](https://blenderartists.org/forum/showthread.php?334508-Addon-blender-osm-OpenStreetMap-and-terrain-for-Blender&p=3182103&viewfull=1#post3182103) by matali
+
 ### 2.2.0
 * GUI was moved to the left panel of the Blender 3D View
 * One click download and import of OpenStreetMap and terrain
