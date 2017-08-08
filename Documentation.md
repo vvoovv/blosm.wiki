@@ -24,7 +24,7 @@ The following items can be imported by the addon:
 * **Water objects** (rivers and lakes). Imported as polygons. Coastlines for seas and oceans are importes as edges. If a terrain is provided, polygons for water objects are projected on the terrain.
 * **Vegetation areas** (forests, grass, scrubs). Imported as polygons. If a terrain is provided, polygons for vegetation areas are projected on the terrain.
 * Highways, paths and railways. Imported as edges.
-* **Terrain**. _blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [More information](#terrain-import).
+* **Terrain**. _blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [[More information|Terrain]].
 
 Polygons with holes are supported!
 
