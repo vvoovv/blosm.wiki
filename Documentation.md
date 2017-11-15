@@ -194,7 +194,7 @@ If checked, existing georeferencing for the Blender scene is ignored. A Blender 
 ***
 **Slice flat layers**<br>
 **Slice size**<br>
-The settings are available only if a Blender object for the terrain is set. If the setting _Slice flat layers_ is checked, the flat addon layers (water, forests, vegetation, roads, railways) are sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. The setting _Slice size_ defines the slice size along both axes X_ and _Y_.
+The settings are available only if a Blender object for the terrain is set. If the setting _Slice flat layers_ is checked, the flat addon layers (water, forests, vegetation, roads, railways) are sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. The setting _Slice size_ defines the slice size along both axes _X_ and _Y_.
 
 
 ## Tips and Tricks
