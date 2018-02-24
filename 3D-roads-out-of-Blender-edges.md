@@ -15,6 +15,6 @@ Keep the Blender object for the imported roads and paths selected. Go to the cur
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/bevel_object_for_roads.png)
 
-Change the shape of _road_profile_ in the _EDIT_ mode and the imported roads and paths will be updated accordingly when you return back to the _OBJECT_ mode.
+Change the shape of _road_profile_ in the _EDIT_ mode. The imported roads and paths will be updated accordingly when you return back to the _OBJECT_ mode.
 
 Convert the Blender curve for the imported roads and paths back to Blender mesh by pressing `ALT C`.
