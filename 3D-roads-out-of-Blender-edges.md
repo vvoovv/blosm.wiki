@@ -13,3 +13,4 @@ Select the Blender object for the imported roads and paths and convert it to a B
 
 Keep the Blender object for the imported roads and paths selected. Go to the curve settings in the properties window and set _road_profile_ as a bevel object as shown on the image below:
 
+Convert the Blender curve for the imported roads and paths back to Blender mesh by pressing `ALT C`.
