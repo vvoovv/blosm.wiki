@@ -9,5 +9,7 @@ Append the Blender curve _road_profile_ from the file _bevel_object_for_roads.bl
 
 The Blender curve _road_profile_ will be imported to the second Blender layer.
 
-Select the Blender object for the imported roads and paths and convert it to a Blender curve by pressing ALT C
+Select the Blender object for the imported roads and paths and convert it to a Blender curve by pressing `ALT C`.
+
+Keep the Blender object for the imported roads and paths selected. Go to the curve settings in the properties window and set _road_profile_ as a bevel object as shown on the image below:
 
