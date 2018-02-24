@@ -1,4 +1,4 @@
-Currently OpenStreetMap roads and paths are import as Blender edges. There is an easy method how to add some width to them. The **blender-osm** addon will do the job automatically in a next release.
+Currently OpenStreetMap roads and paths are import as Blender edges. There is an easy method to add some width to them. The **blender-osm** addon will do the job automatically in a next release.
 
 Download [bevel_object_for_roads.blend](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/assets/bevel_object_for_roads.blend).
 
