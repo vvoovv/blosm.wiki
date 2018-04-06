@@ -7,6 +7,7 @@
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Terrain import](#terrain-import)
 * [Import Settings](#import-settings)
+* [Roads and Paths](#roads-and-paths)
 * [Tips and Tricks](#tips-and-tricks)
 * [Limitations](#limitations)
 * [Links and Contacts](#links-and-contacts)
@@ -195,6 +196,19 @@ If checked, existing georeferencing for the Blender scene is ignored. A Blender 
 **Slice flat layers**<br>
 **Slice size**<br>
 The settings are available only if a Blender object for the terrain is set. If the setting _Slice flat layers_ is checked, the flat addon layers (water, forests, vegetation, roads, railways) are sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. The setting _Slice size_ defines the slice size along both axes _X_ and _Y_.
+
+
+## Roads and Paths
+Roads and paths are imported as Blender curves with a profile object set. The profile objects for the roads and paths are located in the second Blender layer. A specific profile object is set for each type of a road and path. The width of the specific road type can be adjusted by editing the related profile object in the following way:
+* Select the Blender curve representing the desired road type
+* Go to the curve settings in the properties window to see the name of the Blender object for the curve profile set in the GUI field _Bevel Object_:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/bevel_object_for_roads.png)
+
+* Press `Shift 2` to see both the import OpenStreetMap scene and the roads profiles. The latter are located in the close vicinity of the origin of the Blender coordinate system
+* Select the related road profile and press `Tab` to start editing it the _EDIT_ mode.
+* Perform scaling of the profle vertices or simply move them. The corresponding road or path will change interactively as you edit its profile
+* Press `Tab` again to finish editing the road profile
 
 
 ## Tips and Tricks
