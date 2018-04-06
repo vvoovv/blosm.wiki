@@ -24,7 +24,7 @@ The following items can be imported by the addon:
 * **Buildings**. Building height and number of floors are used to create the final scene. Composition into 3D parts for a building with the complex structure is also processed. A large number of roof shapes is supported: [[flat|Supported-Roof-Shapes#flat]], [[gabled|Supported-Roof-Shapes#gabled]], [[hipped|Supported-Roof-Shapes#hipped]] (for a quadrangle outline only), [[mono-pitched|Supported-Roof-Shapes#mono-pitched]], [[half-hipped|Supported-Roof-Shapes#half-hipped]], [[round|Supported-Roof-Shapes#round]], [[pyramidal|Supported-Roof-Shapes#pyramidal]], [[gambrel|Supported-Roof-Shapes#gambrel]], [[dome|Supported-Roof-Shapes#dome]], [[onion|Supported-Roof-Shapes#onion]] and [[saltbox|Supported-Roof-Shapes#saltbox]]. If a terrain is provided, buildings are placed on the terrain automatically.
 * **Water objects** (rivers and lakes). Imported as polygons. Coastlines for seas and oceans are importes as edges. If a terrain is provided, polygons for water objects are projected on the terrain.
 * **Vegetation areas** (forests, grass, scrubs). Imported as polygons. If a terrain is provided, polygons for vegetation areas are projected on the terrain.
-* Imported **roads, paths and railways** have width. They are imported as Blender curves with a profile object.
+* Imported **roads, paths and railways** have width. They are represented by Blender curves with a profile object.
 * **Terrain**. _blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [[More information|Terrain]].
 
 Polygons with holes are supported!
