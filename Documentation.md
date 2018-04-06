@@ -199,7 +199,9 @@ The settings are available only if a Blender object for the terrain is set. If t
 
 
 ## Roads and Paths
-Roads and paths are imported as Blender curves with a profile object set. The profile objects for the roads and paths are located in the second Blender layer. A specific profile object is set for each type of a road and path. The width of the specific road type can be adjusted by editing the related profile object in the following way:
+Roads and paths are imported as Blender curves with a profile object set.
+
+The profile objects for the roads and paths are located in the second Blender layer. A specific profile object is set for each type of a road and path. The width of the specific road type can be adjusted by editing the related profile object in the following way:
 * Select the Blender curve representing the desired road type
 * Go to the curve settings in the properties window to see the name of the Blender object for the curve profile set in the GUI field _Bevel Object_:
 
