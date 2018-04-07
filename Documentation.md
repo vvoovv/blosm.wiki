@@ -117,10 +117,10 @@ If checked import forests and woods as polygons.
 If checked import other vegetation (grass, meadow, scrub) as polygons.
 
 **Import roads and paths**<br>
-If checked import roads and paths as edges.
+If checked import roads and paths as Blender curves with a profile object. Please refer to the section [Roads and Paths](#roads-and-paths) how to edit the width of a specific road type.
 
 **Import railways**<br>
-If checked import railways as edges.
+If checked import railways as Blender curves with a profile object. Please refer to the section [Roads and Paths](#roads-and-paths) how to edit the railway width.
 
 ***
 
