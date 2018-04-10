@@ -212,6 +212,8 @@ The profile objects for the roads and paths are located in the second Blender la
 * Perform scaling of the profle vertices or simply move them. The corresponding road or path will change interactively as you edit its profile.
 * Press `Tab` again to finish editing the road profile.
 
+To convert Blender curves to mesh, select the desired curves press `Alt C` and select _Mesh from Curve/Meta/Surf/Text_ in the popup menu.
+
 
 ## Tips and Tricks
 Set far clipping distance of the 3D View and your render cameras at least to 10 thousand! The imported scene can be dozens of kilometers wide!
