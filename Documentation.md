@@ -227,7 +227,7 @@ Color and physical material for the walls and the roof aren't set for each build
 You can edit the Blender materials _wall_ and _roof_ or replace them with your own.
 
 ### Custom map projections
-To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/JeremyBYU/bpyproj/releases/download/v1.0.0/bpyproj.zip) addon.
+To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/JeremyBYU/bpyproj/releases/download/v1.0.0/bpyproj.zip) addon. Extra GUI fields will appear at the bottom part of the _blender-osm_ GUI. To return the default blender-osm projection simple deactivate the _bpyproj_ addon. See the _bpyproj_ [documentation](https://github.com/JeremyBYU/bpyproj/blob/master/README.md) for additional details.
 
 ## Limitations
 * Hipped roofs are supported only for a quadrangle building outline
