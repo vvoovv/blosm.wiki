@@ -9,6 +9,7 @@
 * [Import Settings](#import-settings)
 * [Roads and Paths](#roads-and-paths)
 * [Tips and Tricks](#tips-and-tricks)
+  * [Custom map projections](#custom-map-projections)
 * [Limitations](#limitations)
 * [Links and Contacts](#links-and-contacts)
 
