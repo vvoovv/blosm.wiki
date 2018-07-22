@@ -5,10 +5,10 @@
 * [Installation](#installation)
 
 ## Introduction
-This page contains documentation for the premium version of the blender-osm addon.
+This page contains documentation for the premium version of the blender-osm addon (**blender-osm (premium)**).
 
 In addition to the [[features | Documentation#introduction]] of base version the premium version provides:
-* Assignment of UV-coordinates and default materials with diffuse tileable building textures
+* Import of buildings from OpenStreetMap with default materials, tileable building textures and UV-mapping applied.
 * Default materials and textures to mimic lit windows for a late evening setting
 * Options to use custom tileable building textures (e.g. from textures.com)
 * Satellite imagery and web maps projected on a terrain
