@@ -49,6 +49,11 @@ Install the addon via the usual Blender way:
 ## OpenStreetMap import from the server
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
 
+Before proceeding to import, note that the addon has 3 modes of operation set by the toggle button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/p.png):
+* 3D realistic (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain
+* 3D simple: this mode turns the premium version into base version. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
+* 2D: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
+
 * Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to paste the coordinates of your area of interest.
 * If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
