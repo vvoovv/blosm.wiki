@@ -1,3 +1,7 @@
+The content below is no more relevant! Road and paths are now imported as Blender curves with a profile profile object set as the bevel object for the curve.
+
+***
+
 Currently OpenStreetMap roads and paths are import as Blender edges. There is an easy method to add some width to them. The **blender-osm** addon will do the job automatically in a next release.
 
 Download [bevel_object_for_roads.blend](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/assets/bevel_object_for_roads.blend).
