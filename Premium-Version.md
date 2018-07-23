@@ -50,9 +50,11 @@ Install the addon via the usual Blender way:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
 
 Before proceeding to import, note that the addon has 3 modes of operation set by the toggle button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/p.png):
-* 3D realistic (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain
-* 3D simple: this mode turns the premium version into base version. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
-* 2D: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
+* _3D realistic_ (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain
+* _3D simple_: this mode turns the premium version into base version. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
+* _2D_: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
+
+***
 
 * Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to paste the coordinates of your area of interest.
