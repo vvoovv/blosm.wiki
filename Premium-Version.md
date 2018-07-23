@@ -13,9 +13,9 @@ In addition to the [[features | Documentation#introduction]] of base version the
 * Options to use custom tileable building textures (e.g. from textures.com)
 * Satellite imagery and web maps projected on a terrain
 
-Subsequent releases will include import of forests, more details and variability for building and other features depending on user feedback.
+Subsequent releases will include import of forests, more details and variability for buildings and other features depending on user feedback.
 
-Import notice: the addon does not provide real textures for each imported building!
+Important notice: the addon does not provide real textures for each imported building!
 
 Get the addon for $!
 
@@ -58,9 +58,11 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 
 * Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/j.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to paste the coordinates of your area of interest.
+* Press the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) and select the Blender file _assets/materials.blend_ from the asset pack supplied with the addon. The file file contains materials with textures that will be applied to imported buildings.
 * If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
+* You can import satellite imagery or web maps any time before or after OpenStreetMap import. Please refer to the documentation section [Overlay Import](#overlay-import) for details.
 * **blender-osm (premium)** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
 * Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
-* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png) to start download and import of OpenStreetMap data.
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of OpenStreetMap data.
 * The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
