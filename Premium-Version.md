@@ -3,6 +3,10 @@
 ## Contents
 * [Introduction](#introduction)
 * [Installation](#installation)
+* [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
+* [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
+* [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
+* [Terrain import](#terrain-import)
 
 ## Introduction
 This page contains documentation for the premium version of the blender-osm addon (**blender-osm (premium)**).
@@ -44,7 +48,7 @@ Install the addon via the usual Blender way:
 * Set a directory to store downloaded OpenStreetMap, terrain, satellite imagery and web map files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png).
 * To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). If don't have it, press the button _Get it!_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png) to get one for free. See the instruction [[Getting Mapbox access token]] how to get it.
 * Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h.png) in the _Blender User Preferences_ window.
-* Perform a quick test of **blender-osm (premium)**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/r.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). In a few seconds the skyscraper district of Moscow should appear in Blender.
+* Perform a quick test of **blender-osm (premium)**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/r.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Press the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) and select the Blender file _assets/materials.blend_ from the asset pack supplied with the addon. Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). In a few seconds the skyscraper district of Moscow should appear in Blender.
 
 ## OpenStreetMap import from the server
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
@@ -60,9 +64,48 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 * Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to paste the coordinates of your area of interest.
 * Press the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) and select the Blender file _assets/materials.blend_ from the asset pack supplied with the addon. The file contains materials with textures that will be applied to imported buildings.
 * If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
-* You can import satellite imagery or web maps any time before or after OpenStreetMap import. Please refer to the documentation section [Overlay Import](#overlay-import) for details.
+* You can import satellite imagery or web maps any time before or after OpenStreetMap import. Please refer to the documentation section [Image Overlay Import](#image-overlay-import) for details.
+* To assign materials for a late evening setting to the imported buildings, set a value between 1 and 100 for the field _Percentage of lit windows_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png). As its name implies, it defines approximately, how many windows of the imported buildings will be lit. The value of 30 percent normally gives nice looking scene. It's also possible to change percentage of lit windows after the import of buildings and see the effect immediately. Keep the value of the field set to zero to assign the materials without light emission (i.e. for a day setting). Note, that if the percentage of lit windows was set to zero before the import, a value change of the field won't produce any effect after the import.
 * **blender-osm (premium)** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
 * Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
 * Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of OpenStreetMap data.
 * The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
+
+
+## Setup script and Blender file with materials
+
+
+## OpenStreetMap import from a local file
+* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) on the [image](#installation) above.
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/u.png) as shown on the image below:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file_premium.png)
+
+* The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
+
+
+##Image Overlay Import
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_image_overlay.png)
+
+The addon supports import of a number of overlay types:
+
+* _Mapbox Satellite_: satellite imagery provided by Mapbox company
+* _OSM Mapnik_: a web map from [openstreetmap.org](http://openstreetmap.org)
+* _Mapbox Streets_: a web map generated out of OpenStreetMap by Mapbox company. The web map can be seen [here]().
+* _Custom URL_: A URL template for the custom image overlay
+
+
+## Terrain import
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_terrain_premium.png)
+* Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
+* Optional: toggle Blender System Console to track the progress of download and import of the terrain (_Window → Toggle System Console_).
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of the terrain.
+* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/editors/3dview/object/editing/transform/control/proportional_edit.html#edit-mode).
+* You can import satellite imagery or web maps and project them automatically on the terrain. Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _image overlay_ and refer to the documentation section [Image Overlay Import](#image-overlay-import) for details.
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) back to _OpenStreetMap_ and import OpenStreetMap from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
