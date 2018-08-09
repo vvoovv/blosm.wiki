@@ -7,6 +7,7 @@
 * [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Image Overlay Import](#image-overlay-import)
+  * [Custom URL](#custom-url)
 * [Terrain import](#terrain-import)
 
 ## Introduction
