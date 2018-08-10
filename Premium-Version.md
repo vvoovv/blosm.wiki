@@ -77,7 +77,7 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 
 
 ## Setup script and Blender file with materials
-A setup script can be set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/t.png) on the [image](#openstreetmap-import-from-the-server) above. It defines how materials from the Blender file set in the field https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) on the same [image](#openstreetmap-import-from-the-server) above are applied to imported building based on attributes of each building.
+A setup script can be set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/t.png) on the [image](#openstreetmap-import-from-the-server) above. It defines how materials from the Blender file set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) on the same [image](#openstreetmap-import-from-the-server) above are applied to imported building based on attributes of each building.
 
 If no set script is set, the default one is used. A number of setup scripts is supplied in the asset pack in the directory _assets/setup_:
 
