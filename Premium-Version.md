@@ -87,7 +87,7 @@ If no setup script is set, the default one is used. A number of setup scripts ca
 
 If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
 
-Below is the simplified description, how materials from the Blender file from the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)(#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup scrip <i>premium_default.py</i>.
+Below is the simplified description, how materials from the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup scrip <i>premium_default.py</i>.
 
 If a building is a marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following sets of materials:
 * <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
