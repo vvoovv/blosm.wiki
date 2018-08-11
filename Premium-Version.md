@@ -87,7 +87,7 @@ If no setup script is set, the default one is used. A number of setup scripts ca
 
 If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
 
-Below is the simplified description, how materials from the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup script <i>premium_default.py</i>.
+Below is the simplified description, how materials in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup script <i>premium_default.py</i>.
 
 If a building is marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following sets of materials:
 * <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
@@ -105,7 +105,12 @@ Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N
 
 In the same way materials are assigned to buildings marked in OpenStreetMap as residential (e.g. a building with appartments or a private house). The names of the materials in that case are <i>residential_ground_level.N</i>, <i>residential.N</i>, <i>residential_ground_level_emission.N</i>, <i>residential_emission.N</i>.
 
-Color
+Default _commercial_, _residential_ and _neoclassical_ sets of materials in the Blender file _assets/material.blend_ are designed with two layers of textures:
+* the lower texture layer: a seamless texture representing wall cladding material (brick or plaster)
+* the upper texture layer: a trasparent texture with windows, balconies and some facade decoration placed above the lower texture representing wall cladding material
+
+The color of the  is defined by the correspoding
+
 
 ## Custom textures
 It's possible to use custom textures (e.g. from textures.com).
