@@ -93,7 +93,7 @@ If a building is a marked in OpenStreetMap as the commercial one (e.g. it contai
 * <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
 * <i>commercial.1</i>, <i>commercial.2</i> and up to <i>commercial.20</i>
 * <i>commercial_ground_level_emission.1</i>, <i>commercial_ground_level_emission.2</i> and up to <i>commercial_ground_level_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
-* <i>commercial_emission.1</i>, <i>commercial_emission.2</i> and up to <i>commercial_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![]](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)(#openstreetmap-import-from-the-server) isn't zero)
+* <i>commercial_emission.1</i>, <i>commercial_emission.2</i> and up to <i>commercial_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![]](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
 
 If a specific material isn't available in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server), a warning is printed by Blender in the Blender console.
 
@@ -101,7 +101,7 @@ A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and
 
 Materials <i>commercial_ground_level.1</i> and <i>commercial.1</i> will be assigned to the facades of the first imported commercial building. Materials <i>commercial_ground_level.2</i> and <i>commercial.2</i> will be assigned to the next imported commercial building and so on until the maximum number of available materials for the commercial buildings is reached. Then the count starts again from 1. That maximum number can take any value between 1 and 20.
 
-Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N</i> are assigned to the building facades instead of the materials <i>commercial_ground_level.N</i> and <i>commercial.N</i>, if the value of the field _Percentage of lit windows_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png) isn't zero.
+Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N</i> are assigned to the building facades instead of the materials <i>commercial_ground_level.N</i> and <i>commercial.N</i>, if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero.
 
 In the same way materials are assigned to buildings marked in OpenStreetMap as residential (e.g. a building with appartments or a private house). The names of the materials in that case are <i>residential_ground_level.N</i>, <i>residential.N</i>, <i>residential_ground_level_emission.N</i>, <i>residential_emission.N</i>.
 
@@ -113,8 +113,8 @@ It's possible to use custom textures (e.g. from textures.com).
 
 
 ## OpenStreetMap import from a local file
-* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) on the [image](#installation) above.
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png)](#installation) on the [image](#installation) above.
+* Set the value of the drop-down list [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png)](#installation) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
 * Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/u.png) as shown on the image below:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file_premium.png)
@@ -133,12 +133,12 @@ The addon supports import of a number of image overlay types:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_overlay.png)
 
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _image overlay_ (see the [image](#openstreetmap-import-from-the-server) above).
-* An image overlay can be projected either on the imported terrain or on a flat mesh created during the overlay import. To project the image overlay on the imported terrain, set the Blender object for the terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). Note that the addon sets the value of the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) to the Blender object for the terrain after the terrain import. To project the image overlay on the flat mesh, keep the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) unset and select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server).
+* Set the value of the drop-down list [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png)](#openstreetmap-import-from-the-server) to _image overlay_ (see the [image](#openstreetmap-import-from-the-server) above).
+* An image overlay can be projected either on the imported terrain or on a flat mesh created during the overlay import. To project the image overlay on the imported terrain, set the Blender object for the terrain in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png)](#openstreetmap-import-from-the-server). Note that the addon sets the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png)](#openstreetmap-import-from-the-server) to the Blender object for the terrain after the terrain import. To project the image overlay on the flat mesh, keep the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png)](#openstreetmap-import-from-the-server) unset and select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server).
 * Select an image overlay type in the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/v.png)
 * If you selected _Mapbox Satellite_ as the image overlay type, be sure to set _Mapbox access token_ in the addon settings as described in the [Installation](#installation).
-* If you selected _Custom URL_ as the image overlay type, enter the URL template in the field below the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/v.png). Examples of valid URL templates are given in the dedicated subsection.
-* By default the option _Set default material_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/w.png) is checked. It means that a default Cycles material from the asset pack supplied with the addon will be applied to the Blender MESH object serving as a terrain. The imported image overlay will be used by the _Image Texture_ Cycles node of the material. If that option is unchecked, the imported image overlay can be still found among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_. 
+* If you selected _Custom URL_ as the image overlay type, enter the URL template in the field below the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/v.png). Examples of valid URL templates are given in the dedicated [subsection](#custom-url).
+* By default the option _Set default material_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/w.png) is checked. It means that a default Cycles material from the asset pack supplied with the addon will be applied to the Blender MESH object serving as a terrain. The imported image overlay will be used by the _Image Texture_ Cycles node of the Blender material. If that option is unchecked, the imported image overlay can be still found among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_. 
 * Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of the image overlay.
 * The download progress will be displayed on the Blender _3D View_ area. If a specific image tile was download before and is available in the addon data directory set in the addon preferences, then the cached version of the image tile will be used instead of downloading it again.
 * Enjoy the imported image overlay! Normally it is projected on the Blender MESH object serving as a terrain. But tt can be found any time among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_.
@@ -152,7 +152,7 @@ http://tile.openstreetmap.org/{z}/{x}/{y}.png
 
 
 ## Terrain import
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Set the value of the drop-down list [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png)](#openstreetmap-import-from-the-server) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_terrain_premium.png)
 * Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
