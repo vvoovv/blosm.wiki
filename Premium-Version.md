@@ -79,12 +79,25 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 ## Setup script and Blender file with materials
 A setup script can be set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/t.png) on the [image](#openstreetmap-import-from-the-server) above. It defines how materials from the Blender file set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) on the same [image](#openstreetmap-import-from-the-server) above are applied to imported building based on attributes of each building.
 
-If no set script is set, the default one is used. A number of setup scripts is supplied in the asset pack in the directory _assets/setup_:
+If no setup script is set, the default one is used. A number of setup scripts can be found in the asset pack in the directory _assets/setup_:
 
-* <i>uv_only.py</i>:
-* _neoclassical.py_:
+* <i>uv_only.py</i>: assigns UV-coordinates to the imported buildings without setting materials
+* <i>neoclassical.py</i>: applies textures with neoclassical facades to all kinds of residential buildings
+* <i>premium_default.py</i>: the default setup script used, if no setup script is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/t.png)
 
 If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
+
+Below is the simplified description, how materials from the Blender file from the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) are assigned to each imported building in the default setup scrip <i>premium_default.py</i>.
+
+If a building is a marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following sets of materials:
+* <i>commercial.1</i>, <i>commercial.2</i> and up to <i>commercial.20</i>
+* <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
+
+If a specific material isn't available in the Blender file from the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png), a warning is printed by Blender in the Blender console.
+
+A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and 20) is assigned to a building facade that starts from the ground level. A material <i>commercial.N</i> is assigned to a building facade that starts one or more levels above the ground.
+
+Materials <i>commercial_ground_level.1</i> and <i>commercial.1</i> will be assigned to the facades of the first imported commercial building. Materials <i>commercial_ground_level.2</i> and <i>commercial.2</i> will be assigned to the next imported commercial building and so on until the maximum number of available materials for commercial building is reached. Then the count starts again from 1. That maximum number can take any value between 1 and 20. 
 
 It's possible to use custom textures.
 
