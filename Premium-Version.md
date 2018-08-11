@@ -11,7 +11,7 @@
 * [Terrain import](#terrain-import)
 
 ## Introduction
-This page contains documentation for the premium version of the blender-osm addon (**blender-osm (premium)**).
+This page contains documentation for the premium version of the blender-osm addon: **blender-osm (premium)**.
 
 In addition to the [[features | Documentation#introduction]] of base version the premium version provides:
 * Import of buildings from OpenStreetMap with default materials, tileable building textures and UV-mapping applied.
