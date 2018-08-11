@@ -58,7 +58,7 @@ Install the addon via the usual Blender way:
 
 Before proceeding to import, note that the addon has 3 modes of operation set by the toggle button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/p.png):
 * _3D realistic_ (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain
-* _3D simple_: this mode turns the premium version into base version. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
+* _3D simple_: this mode turns the premium version into base one. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
 * _2D_: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
 
 Follow the steps below to import textured buildings in the _3D realistic_ mode:
@@ -87,9 +87,9 @@ If no setup script is set, the default one is used. A number of setup scripts ca
 
 If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
 
-Below is the simplified description, how materials from the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup scrip <i>premium_default.py</i>.
+Below is the simplified description, how materials from the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup script <i>premium_default.py</i>.
 
-If a building is a marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following sets of materials:
+If a building is marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following sets of materials:
 * <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
 * <i>commercial.1</i>, <i>commercial.2</i> and up to <i>commercial.20</i>
 * <i>commercial_ground_level_emission.1</i>, <i>commercial_ground_level_emission.2</i> and up to <i>commercial_ground_level_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
