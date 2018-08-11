@@ -99,7 +99,7 @@ If a specific material isn't available in the Blender file from the field ![](ht
 
 A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and 20) is assigned to a building facade that starts from the ground level. A material <i>commercial.N</i> is assigned to a building facade that starts one or more levels above the ground.
 
-Materials <i>commercial_ground_level.1</i> and <i>commercial.1</i> will be assigned to the facades of the first imported commercial building. Materials <i>commercial_ground_level.2</i> and <i>commercial.2</i> will be assigned to the next imported commercial building and so on until the maximum number of available materials for commercial building is reached. Then the count starts again from 1. That maximum number can take any value between 1 and 20.
+Materials <i>commercial_ground_level.1</i> and <i>commercial.1</i> will be assigned to the facades of the first imported commercial building. Materials <i>commercial_ground_level.2</i> and <i>commercial.2</i> will be assigned to the next imported commercial building and so on until the maximum number of available materials for the commercial buildings is reached. Then the count starts again from 1. That maximum number can take any value between 1 and 20.
 
 Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N</i> are assigned to the building facades instead of the materials <i>commercial_ground_level.N</i> and <i>commercial.N</i>, if the value of the field _Percentage of lit windows_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png) isn't zero.
 
