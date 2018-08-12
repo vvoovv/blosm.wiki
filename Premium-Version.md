@@ -106,15 +106,13 @@ Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N
 In the same way materials are assigned to buildings marked in OpenStreetMap as residential (e.g. a building with appartments or a private house). The names of the materials in that case are <i>residential_ground_level.N</i>, <i>residential.N</i>, <i>residential_ground_level_emission.N</i>, <i>residential_emission.N</i>.
 
 Default _commercial_, _residential_ and _neoclassical_ sets of materials in the Blender file _assets/material.blend_ are designed with two layers of textures:
-* the lower texture layer: a seamless texture representing wall cladding material (brick or plaster)
-* the upper texture layer: a trasparent texture with windows, balconies and some facade decoration placed above the lower texture representing wall cladding material
-
-The color of the  is defined by the correspoding
+* the lower texture layer: a seamless texture representing wall cladding (brick or plaster)
+* the upper texture layer: a trasparent texture with windows, balconies and some facade decoration placed above the lower texture representing the wall cladding
+The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building.
 
 
 ## Custom textures
-It's possible to use custom textures (e.g. from textures.com).
-
+It's possible to use custom textures (e.g. from textures.com) instead of the default ones. Please refer to the dedicated page [[Using custom textures]]
 
 
 ## OpenStreetMap import from a local file
