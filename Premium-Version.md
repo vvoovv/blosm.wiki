@@ -4,9 +4,10 @@
 * [Introduction](#introduction)
 * [Installation](#installation)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
-* [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
-* [Image Overlay Import](#image-overlay-import)
+* [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
+* [Using custom textures](#using-custom-textures)
+* [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
 * [Terrain import](#terrain-import)
 
@@ -76,6 +77,16 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 * Enjoy the imported scene!
 
 
+## OpenStreetMap import from a local file
+* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png)](#installation) on the [image](#installation) above.
+* Set the value of the drop-down list [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png)](#installation) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
+* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/u.png) as shown on the image below:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file_premium.png)
+
+* The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
+
+
 ## Setup script and Blender file with materials
 A setup script can be set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/t.png)](#openstreetmap-import-from-the-server). It defines how materials from the Blender file set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are applied to imported buildings depending on attributes of each building.
 
@@ -111,21 +122,11 @@ Default _commercial_, _residential_ and _neoclassical_ sets of materials in the 
 The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building.
 
 
-## Custom textures
+## Using custom textures
 It's possible to use custom textures (e.g. from textures.com) instead of the default ones. Please refer to the dedicated page [[Using custom textures]]
 
 
-## OpenStreetMap import from a local file
-* Important! Do not forget to set a directory in the addon preferences to store downloaded OpenStreetMap and terrain files as described in the [installation instructions](#installation). The directory is set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png)](#installation) on the [image](#installation) above.
-* Set the value of the drop-down list [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png)](#installation) to _file_ (see the [image](#openstreetmap-import-from-the-server) above).
-* Select an OpenStreetMap file on your local disk by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/u.png) as shown on the image below:
-
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file_premium.png)
-
-* The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
-
-
-## Image Overlay Import
+## Image overlay import
 
 The addon supports import of a number of image overlay types:
 
