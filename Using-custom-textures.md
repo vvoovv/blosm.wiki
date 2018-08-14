@@ -7,9 +7,9 @@ The addon supports creation of 3 types of Blender materials out of provided text
 
 * _facades with window overlays_: A material contains two layers of textures. The lower texture layer is a seamless texture representing wall cladding (brick or plaster). The upper texture layer is a trasparent texture with windows, balconies and some facade decorations placed above the lower texture representing the wall cladding. The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building. The default groups of materials _commercial_, _residential_ and _neoclassical_ supplied in the Blender file _assets/material.blend_ belong to this type.
 
-* _seamless facades_: Seamless facade textures with windows, balconies and facade decorations. Such textures can be found at textures.com. The default group of materals _glass_ (for glassy buildings) belongs to this type.
+* _seamless facades_: Seamless facade textures with windows, balconies and facade decorations. Such textures can be found at textures.com. The default group of materals _glass_ (for glassy buildings) supplied in the Blender file _assets/material.blend_ belongs to this type.
 
-* _seamless cladding_:
+* _seamless cladding_: Seamless cladding textures for walls and roofs. Such textures can be found at textures.com. The default groups of materials _brick_, _plaster_, _concrete_, _metal_, _gravel_ and <i>roof_tiles</i> supplied in the Blender file _assets/material.blend_ belong to this type. Note, that for a Blender material with the name like <i>brick_color.N</i> (the word _color_ in the name), the final diffuse color of the wall or roof cladding is influenced by the color assigned by the addon to the vertices that constitute the face in question. For a Blender material with the name like _brick.N_ (no word _color_ in the name) the final diffuse color of the wall or roof cladding is determined by the corresponding texture only.
 
-
+## GUI to create materials
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_material_utilities.png)
