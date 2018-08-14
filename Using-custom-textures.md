@@ -26,4 +26,4 @@ All Blender materials are created out of material templates and provided texture
 Follow the example below to understand how materials of the type _seamless facades_ are created.
 
 * Open the Blender file _assets/material.blend_.
-* Set the value of the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) to _seamless facades_.
+* Set the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)](#gui-to-create-materials) to _seamless facades_.
