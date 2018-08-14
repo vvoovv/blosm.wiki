@@ -11,5 +11,16 @@ The addon supports creation of 3 types of Blender materials out of provided text
 
 * _seamless cladding_: Seamless cladding textures for walls and roofs. Such textures can be found at textures.com. The default groups of materials _brick_, _plaster_, _concrete_, _metal_, _gravel_ and <i>roof_tiles</i> supplied in the Blender file _assets/material.blend_ belong to this type. Note, that for a Blender material with the name like <i>brick_color.N</i> (the word _color_ in the name), the final diffuse color of the wall or roof cladding is influenced by the color assigned by the addon to the vertices that constitute the face in question. For a Blender material with the name like _brick.N_ (no word _color_ in the name) the final diffuse color of the wall or roof cladding is determined by the corresponding texture only.
 
+All Blender materials are created out of material templates and provided textures. The material templates can be found in the Blender file _assets/material.blend_. The templates have the ending _template_ in their names, e.g. <a>facade_seamless_template</a>, <a>facade_seamless_ground_level_template</a>, <a>facade_seamless_emission_template</a>, <a>facade_seamless_ground_level_emission_template</a>.
+
+
 ## GUI to create materials
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_material_utilities.png)
+
+* Open the Blender file _assets/material.blend_.
+* The GUI to create Blender materials is located in the Blender _Node Editor_. You can switch between different Blender editors through the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). In particular, the GUI is located on the `osm` tab of the left side panel of the _Node Editor_. The panel is also known as _Tool shelf_ and toggled with the `T` key.
+* The type of Blender materials to create is set in the field (https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
+
+
+## Seamless facades
+Follow the example below to understand how materials of the type _seamless facades_ are created.
