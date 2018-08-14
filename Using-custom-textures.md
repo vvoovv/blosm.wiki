@@ -19,11 +19,11 @@ All Blender materials are created out of material templates and provided texture
 
 * Open the Blender file _assets/material.blend_.
 * The GUI to create Blender materials is located in the Blender _Node Editor_. You can switch between different Blender editors through the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). In particular, the GUI is located on the `osm` tab of the left side panel of the _Node Editor_. The panel is also known as _Tool shelf_ and toggled with the `T` key.
-* The type of Blender materials to create is set in the field (https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
+* The type of Blender materials to create is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
 
 
 ## Seamless facades
 Follow the example below to understand how materials of the type _seamless facades_ are created.
 
 * Open the Blender file _assets/material.blend_.
-* Set the value of the field (https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) to _seamless facades_.
+* Set the value of the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) to _seamless facades_.
