@@ -3,6 +3,9 @@ This page describes how to use custom textures (e.g. from textures.com) with the
 
 It is assumed that you have installed the addon and read the [[documentation | Premium Version#installation]], in particular how the addon assigns Blender materials to imported buildings (see the section [[Setup script and Blender file with materials | Premium Version#setup-script-and-blender-file-with-materials]]).
 
-The
+The addon supports creation of 3 types of Blender materials out of provided textures.
+
+* _facades with window overlays_: A material contains two layers of textures. The lower texture layer is a seamless texture representing wall cladding (brick or plaster). The upper texture layer is a trasparent texture with windows, balconies and some facade decoration placed above the lower texture representing the wall cladding. The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building. The default groups of materials _commercial_, _residential_ and _neoclassical_ supplied in the Blender file _assets/material.blend_ belong to this type.
+
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_material_utilities.png)
