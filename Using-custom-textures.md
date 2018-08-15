@@ -25,5 +25,7 @@ All Blender materials are created out of material templates and provided texture
 ## Seamless facades
 Follow the example below to understand how materials of the type _seamless facades_ are created.
 
+* Create a separate directory on your hard drive for textures representing facades of _residential_ buildings. Download some or all textures listed [[here | Textures for residential buildings]]. Save the textures to that directory.
+* Create a separate directory on your hard drive for textures representing facades of _commercial_ buildings. Download some or all textures listed [[here | Textures for commercial buildings]]. Save the textures to that directory.
 * Open the Blender file _assets/material.blend_.
 * Set the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)](#gui-to-create-materials) to _seamless facades_.
