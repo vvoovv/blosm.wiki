@@ -1,4 +1,7 @@
 ## Introduction
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/custom_textures_rendering.png)
+
 This page describes how to use custom textures (e.g. from textures.com) with the **blender-osm (premium)** addon.
 
 It is assumed that you have installed the addon and read the [[documentation | Premium Version#installation]], in particular how the addon assigns Blender materials to imported buildings (see the section [[Setup script and Blender file with materials | Premium Version#setup-script-and-blender-file-with-materials]]).
@@ -50,6 +53,4 @@ Follow the example below to understand how materials of the type _seamless facad
 * Check, if the Blender Console (_Window → Toggle System Console_) has problem reports.
 * Use the button [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png)](#gui-to-create-materials) to find a specific Blender material and open it the Node Editor.
 * Save the currently opened Blender file and use it to import textured buildings from OpenStreetMap as decribed in the [[documentation | Premium Version#openstreetmap-import-from-the-server]].
-* Using the textures from the example and OpenStreetMap data for Manhattan (New York City), one could get a render like on the image below:
-
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/custom_textures_rendering.png)
+* Using the textures from the example and OpenStreetMap data for Manhattan (New York City), one could get a render like on the header [image](#introduction).
