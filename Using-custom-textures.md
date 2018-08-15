@@ -11,7 +11,7 @@ The addon supports creation of 3 types of Blender materials out of provided text
 
 * _seamless cladding_: Seamless cladding textures for walls and roofs. Such textures can be found at textures.com. The default groups of materials _brick_, _plaster_, _concrete_, _metal_, _gravel_ and <i>roof_tiles</i> supplied in the Blender file _assets/material.blend_ belong to this type. Note, that for a Blender material with the name like <i>brick_color.N</i> (the word _color_ in the name), the final diffuse color of the wall or roof cladding is influenced by the color assigned by the addon to the vertices that constitute the face in question. For a Blender material with the name like _brick.N_ (no word _color_ in the name) the final diffuse color of the wall or roof cladding is determined by the corresponding texture only.
 
-All Blender materials are created out of material templates and provided textures. The material templates can be found in the Blender file _assets/material.blend_. The templates have the ending _template_ in their names, e.g. <a>facade_seamless_template</a>, <a>facade_seamless_ground_level_template</a>, <a>facade_seamless_emission_template</a>, <a>facade_seamless_ground_level_emission_template</a>.
+All Blender materials are created out of material templates and provided textures. The material templates can be found in the Blender file _assets/material.blend_. The templates have the ending _template_ in their names, e.g. <a>facade_seamless_template</a>, <a>facade_seamless_ground_level_template</a>, <a>facade_seamless_emission_template</a>, <a>facade_seamless_ground_level_emission_template</a>. The addon creates a copy of the template material, sets paths to textures in the related Cycles nodes and sets some numerical parameters in some Cycles nodes. The parameters are needed to position textures correctly.
 
 
 ## GUI to create materials
@@ -30,4 +30,11 @@ Follow the example below to understand how materials of the type _seamless facad
 * Optional. If you need Blender materials with windows emitting light for a late evening setting, create emission masks for the downloaded textures similar to the ones in the directories _assets/textures/facades/residential_ and _assets/textures/facades/commercial_. The white color corresponds to a bright lamp in a window. Place the emission mask next to the corresponding diffuse texture. The file name of each emission mask is composed of the file name of the related diffuse texture and the ending _emissive_. The file extension must be _png_. For example, if the file name of the diffuse texture is <i>TexturesCom_BuildingsHighRise0522_1_seamless_S.jpg</i>, then the corresponding file name of the emission mask must be <i>TexturesCom_BuildingsHighRise0522_1_seamless_S_emissive.png</i>.
 * Open the Blender file _assets/material.blend_.
 * Set the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)](#gui-to-create-materials) to _seamless facades_.
-* 
+* Set the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png)](#gui-to-create-materials) to _residential_, since we are going to create Blender materials for residential building.
+* Press the button _Delete materials..._ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png)](#gui-to-create-materials) to delete existing Blender materials for residential buildings in the currently opened Blender file.
+* Select a Blender text block with texture attributes in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)](#gui-to-create-materials). In our example the Blender text block with the texture attributes already exists and has the name <i>custom_textures_com_residential</i>. Each line in the text block contains the attributes of a specific texture:
+    * file name of the diffuse texture
+    * number of tiles along the horizontal axis (U-axis)
+    * number of tiles along the vertical axis (V-axis)
+    * the default tile size in meters along horizontal axis (U-axis)
+The attributes are comma separated. There is no comma at the end of a line. You should create a similar Blender text block for textures not used the example.
