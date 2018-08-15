@@ -27,5 +27,7 @@ Follow the example below to understand how materials of the type _seamless facad
 
 * Create a separate directory on your hard drive for textures representing facades of _residential_ buildings. Download some or all textures listed [[here | Textures for residential buildings]]. Save the textures to that directory.
 * Create a separate directory on your hard drive for textures representing facades of _commercial_ buildings. Download some or all textures listed [[here | Textures for commercial buildings]]. Save the textures to that directory.
+* Optional. If you need Blender materials with windows emitting light for a late evening setting, create emission masks for the downloaded textures similar to the ones in the directories _assets/textures/facades/residential_ and _assets/textures/facades/commercial_. The white color corresponds to a bright lamp in a window. Place the emission mask next to the corresponding diffuse texture. The file name of each emission mask is composed of the file name of the related diffuse texture and the ending _emissive_. The file extension must be _png_. For example, if the file name of the diffuse texture is <i>TexturesCom_BuildingsHighRise0522_1_seamless_S.jpg</i>, then the corresponding file name of the emission mask must be <i>TexturesCom_BuildingsHighRise0522_1_seamless_S_emissive.png</i>.
 * Open the Blender file _assets/material.blend_.
 * Set the value of the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)](#gui-to-create-materials) to _seamless facades_.
+* 
