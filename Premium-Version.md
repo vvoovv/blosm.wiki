@@ -20,11 +20,13 @@ In addition to the [[features | Documentation#introduction]] of base version the
 * Options to use custom tileable building textures (e.g. from textures.com)
 * Satellite imagery and web maps projected on a terrain
 
-Subsequent releases will include import of forests, more details and variability for buildings and other features depending on user feedback.
+Subsequent releases will include more details and variability for buildings and other features depending on user feedback.
 
 Important notice: the addon does not provide real textures for each imported building!
 
-Get the addon for $!
+Important notice: materials with textures aren't exported to external formats since they are designed for Cycles rendering engine!
+
+Buy the addon at [gumroad.com](https://gumroad.com/l/blosm)!
 
 By buying the addon you support the addon development. All customers will get the addon source code under GPL license! All default textures and materials supplied with addon are released under the CC0 (public license)!
 
