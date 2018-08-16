@@ -122,7 +122,7 @@ Default _commercial_, _residential_ and _neoclassical_ groups of materials in th
 * the lower texture layer: a seamless texture representing wall cladding (brick or plaster)
 * the upper texture layer: a trasparent texture with windows, balconies and some facade decorations placed above the lower texture representing the wall cladding
 
-The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building.
+The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the list of predefined colors given in the setup script is assigned to the vertices of the building.
 
 
 ## Using custom textures
