@@ -10,6 +10,7 @@
 * [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
 * [Terrain import](#terrain-import)
+* [Links and Contacts](#links-and-contacts)
 
 ## Introduction
 This page contains documentation for the premium version of the blender-osm addon: **blender-osm (premium)**.
@@ -169,3 +170,12 @@ http://tile.openstreetmap.org/{z}/{x}/{y}.png
 * You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/editors/3dview/object/editing/transform/control/proportional_edit.html#edit-mode).
 * You can import satellite imagery or web maps and project them automatically on the terrain. Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) to _image overlay_ and refer to the documentation section [Image overlay import](#image-overlay-import) for details.
 * Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/l.png) back to _OpenStreetMap_ and import OpenStreetMap from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
+
+## Links and Contacts
+* [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
+* e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
+* facebook: [prokitektura](https://www.facebook.com/prokitektura)
+* twitter: [@prokitektura](https://twitter.com/prokitektura)
+* blenderartists.org: [thread](https://blenderartists.org/forum/showthread.php?334508-Addon-blender-osm-OpenStreetMap-and-terrain-for-Blender)
+<br>post questions, nice renderings created with the addon and your experience with the addon
+* bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
