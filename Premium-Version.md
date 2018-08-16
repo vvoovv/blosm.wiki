@@ -108,7 +108,7 @@ If a building is marked in OpenStreetMap as the commercial one (e.g. it contains
 * <i>commercial_ground_level_emission.1</i>, <i>commercial_ground_level_emission.2</i> and up to <i>commercial_ground_level_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
 * <i>commercial_emission.1</i>, <i>commercial_emission.2</i> and up to <i>commercial_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
 
-If a specific material isn't available in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server), a warning is printed in the Blender console.
+If a specific material isn't available in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server), a warning is printed in the Blender Csonsole.
 
 A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and 20) is assigned to a building facade that starts from the ground level. A material <i>commercial.N</i> is assigned to a building facade that starts one or more levels above the ground.
 
@@ -121,6 +121,7 @@ In the same way materials are assigned to buildings marked in OpenStreetMap as r
 Default _commercial_, _residential_ and _neoclassical_ groups of materials in the Blender file _assets/material.blend_ are designed with two layers of textures:
 * the lower texture layer: a seamless texture representing wall cladding (brick or plaster)
 * the upper texture layer: a trasparent texture with windows, balconies and some facade decorations placed above the lower texture representing the wall cladding
+
 The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the set of colors given in the setup script is assigned to the vertices of the building.
 
 
