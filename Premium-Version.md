@@ -148,7 +148,7 @@ The addon supports import of a number of image overlay types:
 * By default the option _Set default material_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/w.png) is checked. It means that a default Cycles material from the asset pack supplied with the addon will be applied to the Blender MESH object serving as a terrain. The imported image overlay will be used by the _Image Texture_ Cycles node of the Blender material. If that option is unchecked, the imported image overlay can be still found among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_. 
 * Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of the image overlay.
 * The download progress will be displayed on the Blender _3D View_ area. If a specific image tile was downloaded before and is available in the addon data directory set in the addon preferences, then the cached version of the image tile will be used instead of downloading it again.
-* Enjoy the imported image overlay! Normally it is projected on the Blender MESH object serving as a terrain. But tt can be found any time among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_.
+* Enjoy the imported image overlay! Normally it is projected on the Blender MESH object serving as a terrain. But it can be found any time among Blender images in the Blender's _UV/Image Editor_ under the name _overlay_.
 
 
 ### Custom URL
