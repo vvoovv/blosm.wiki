@@ -60,8 +60,8 @@ Install the addon via the usual Blender way:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
 
 Before proceeding to import, note that the addon has 3 modes of operation set by the toggle button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/p.png):
-* _3D realistic_ (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain
-* _3D simple_: this mode turns the premium version into base one. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object
+* _3D realistic_ (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain.
+* _3D simple_: this mode turns the premium version into base one. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object.
 * _2D_: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
 
 Follow the steps below to import textured buildings in the _3D realistic_ mode:
