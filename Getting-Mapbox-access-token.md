@@ -5,4 +5,4 @@ To use satellite imagery and web maps provided by Mapbox company, one needs a Ma
 * Press the button _Copy_ to copy the Mapbox access token to the clipboard. The button is marked with the red line on the screenshot below:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox_access_token.png)
-* Paste the Mapbox access toke to the corresponding field in the addon preferences as described in the addon [[Installation Instructions | Premium Version#installation]].
+* Paste the Mapbox access token to the corresponding field in the addon preferences as described in the addon [[Installation Instructions | Premium Version#installation]].
