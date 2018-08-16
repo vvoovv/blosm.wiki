@@ -20,7 +20,7 @@ In addition to the [[features | Documentation#introduction]] of base version the
 * Options to use custom tileable building textures (e.g. from textures.com)
 * Satellite imagery and web maps projected on a terrain
 
-Subsequent releases will include more details and variability for buildings and other features depending on user feedback.
+Subsequent releases will include more details and variability for imported buildings and other features depending on user feedback.
 
 Important notice: the addon does not provide real textures for each imported building!
 
