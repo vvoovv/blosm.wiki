@@ -29,7 +29,7 @@ Important notice: materials with textures aren't exported to external formats at
 
 Buy the addon at [gumroad.com](https://gumroad.com/l/blosm)!
 
-By buying the addon you support the addon development. All customers will get the addon source code under GPL license! All default textures and materials supplied with addon are released under the CC0 (public license)!
+By purchasing the addon you support the addon development. All customers will get the addon source code under GPL license! All default textures and materials supplied with addon are released under the CC0 (public license)!
 
 
 ## Installation
