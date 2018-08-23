@@ -1,4 +1,4 @@
-The documentation has been moved! Please update your bookmarks!
+The page has been moved! Please update your bookmarks!
 
 **blender-osm** provides one click download and import of OpenStreetMap and real world terrain data for Blender with global coverage. Two versions of the addon are available:
 * [blender-osm (premium)](https://gumroad.com/l/blosm)
