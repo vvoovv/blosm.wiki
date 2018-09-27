@@ -129,7 +129,7 @@ If checked import railways as Blender curves with a profile object. Please refer
 The setting defines a roof shape to use if the roof shape is not set in the OSM file. The default roof shape is _flat_. It makes sense to set the default roof shape to _gabled_ for a village, which is a reasonable assumption for many villages in the world. 
 
 **Level height**<br>
-The setting defines the level height in meters. It is used by the addon if the building height is defined by the number of levels (i.e. not by the total height in meters).
+The setting defines the average level height in meters. It is used by the addon if the building height is defined by the number of levels (i.e. not by the total height in meters). The addon randomizes the level height around the given average level height.
 
 **Default number of levels**<br>
 The default number of levels is assigned to an imported building if the building height (either in meters or in the number of levels) is not set for the building in the OSM file.
