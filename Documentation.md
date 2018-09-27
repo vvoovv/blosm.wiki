@@ -134,8 +134,6 @@ The setting defines the average level height in meters. It is used by the addon 
 **Default number of levels**<br>
 The default number of levels is assigned to an imported building if the building height (either in meters or in the number of levels) is not set for the building in the OSM file. To achieve realism you can add several default numbers of levels with their relative weights between 1 and 100. Use the buttons `+` and `-` to add or delete an entry for the default number of levels. On the [screenshot](#import-settings) above the default number of levels _5_ has the relative weight _40_, while the default number of levels _4_ has the relative weight _10_. It means that a building will get _5_ levels 4 times more often than _4_ levels.
 
-**Straight angle threshold**<br>
-The setting is responsible for eliminating straight angles in imported building outlines. The straight angle is formed by an excessive point in the building outline due to the nature of the OpenStreetMap project. By default the ridge of a gabled roof is assumed to be parallel to the longest side of the building outline. So it is important to eliminate straight angles in a building outline to get the correct direction of the roof ridge. The setting defines the minimum angle between the edges of a building outline to remove the point between the edges from the outline. Note that a small straight angle threshold may lead to the removal of all points of a round building outline.
 
 ***
 **Import as a single object**<br>
