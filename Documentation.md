@@ -138,7 +138,7 @@ The default number of levels is assigned to an imported building if the building
 ***
 **Import as a single object**<br>
 
-Layers (further referred to as _addon layers_) meant in the setting _Arrange into layers_ are not to be confused with Blender layers! The addon layers are defined by the settings mentioned above: buildings, roads and paths, railways, water, forests, vegetation.
+Imported objects are arranged into layers. Those layers (further referred to as _addon layers_) are not to be confused with Blender layers! The addon layers are defined by the settings mentioned above: buildings, roads and paths, railways, water, forests, vegetation.
 
 &#9745; _Import as a single object_ checked<br>
 
