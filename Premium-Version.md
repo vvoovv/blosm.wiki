@@ -155,9 +155,9 @@ The addon supports import of a number of image overlay types:
 
 ### Custom URL
 This image overlay type is based on a custom URL template, that defines a tiling scheme for the web map. The template should contain the symbols _{z}_ (zoom level), _{x}_ (horizontal tile coordinate), _{y}_ (vertical tile coordinate). For example:
-```
-http://tile.openstreetmap.org/{z}/{x}/{y}.png
-```
+* `http://tile.openstreetmap.org/{z}/{x}/{y}.png`
+* `http://mt.google.com/vt/lyrs=s&x={x}&y={y}&z={z}` for satellite imagery provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
+* `http://mt.google.com/vt/lyrs=m&x={x}&y={y}&z={z}` for the standard map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 
 
 ## Terrain import
