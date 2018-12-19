@@ -48,6 +48,7 @@ Install the addon via the usual Blender way:
 * Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png).
 * Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png) in the _Blender User Preferences_ window
 * Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png). In a few seconds the Moscow Kremlin should appear in Blender. It is a good example of well mapped area in 3D.
+* An important note for users of the Blender 2.80 Beta. The addon GUI is located on the `osm` tab of the _right_ side panel of the Blender _3D View_. The panel is toggled with the `N` key.
 
 
 ## OpenStreetMap import from the server
