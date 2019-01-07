@@ -48,7 +48,7 @@ Install the addon via the usual Blender way:
     * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
     * Press _Save User Settings_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/ia.png) in the _Blender User Preferences_ window.
     * Restart Blender
-* _File → User Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) → Install from File..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png)
+* _File → User Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png) → Install from File..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/ib.png)
 * Find the file _blender-osm.zip_ in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable an addon_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)
 * Set a directory to store downloaded OpenStreetMap, terrain, satellite imagery and web map files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png).
