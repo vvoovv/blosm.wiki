@@ -95,7 +95,7 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 
 
 ## Setup script and Blender file with materials
-A setup script can be set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/tb.png)](#openstreetmap-import-from-the-server). It defines how materials from the Blender file set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are applied to imported buildings depending on attributes of each building.
+A setup script can be set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/tb.png)](#openstreetmap-import-from-the-server). It defines how materials from the Blender file _building_materials.blend_ from the asset pack supplied with the addon are applied to imported buildings depending on attributes of each building.
 
 If no setup script is set, the default one is used. A number of setup scripts can be found in the asset pack in the directory _assets/setup_:
 
@@ -105,7 +105,7 @@ If no setup script is set, the default one is used. A number of setup scripts ca
 
 If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
 
-Below is the simplified description, how materials in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server) are assigned to each imported building in the default setup script <i>premium_default.py</i>.
+Below is the simplified description, how materials from the Blender file _building_materials.blend_ from the asset pack supplied with the addon are assigned to each imported building in the default setup script <i>premium_default.py</i>.
 
 If a building is marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following groups of materials:
 * <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
@@ -113,7 +113,7 @@ If a building is marked in OpenStreetMap as the commercial one (e.g. it contains
 * <i>commercial_ground_level_emission.1</i>, <i>commercial_ground_level_emission.2</i> and up to <i>commercial_ground_level_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
 * <i>commercial_emission.1</i>, <i>commercial_emission.2</i> and up to <i>commercial_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
 
-If a specific material isn't available in the Blender file from the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png)](#openstreetmap-import-from-the-server), a warning is printed in the Blender Csonsole.
+If a specific material isn't available in the Blender file _building_materials.blend_, a warning is printed in the Blender Csonsole.
 
 A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and 20) is assigned to a building facade that starts from the ground level. A material <i>commercial.N</i> is assigned to a building facade that starts one or more levels above the ground.
 
