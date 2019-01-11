@@ -5,6 +5,7 @@
 * [Installation](#installation)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
+* [Import of forests and single trees](#import-of-forests-and-single-trees)
 * [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
 * [Using custom textures](#using-custom-textures)
 * [Image overlay import](#image-overlay-import)
@@ -92,6 +93,10 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_file_premium.png)
 
 * The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
+
+
+## Import of forests and single trees
+Please refer to the dedicated page [[Import of Forests and Single Trees]]
 
 
 ## Setup script and Blender file with materials
