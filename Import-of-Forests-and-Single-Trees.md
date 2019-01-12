@@ -15,3 +15,7 @@ Please note that large forests typically contain millions of trees. So it makes 
 If the terrain is set in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png), forests and single trees will be planted on the terrain. If the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) is preserved empty, a flat terrain will be created by the addon and forests and single trees will be planted on the flat terrain.
 
 After pressing the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) and rendering the result of the import, you should get an image similar to the one at the top of this page.
+
+Please note that the total number of forest trees displayed in the Blender 3D View can't exceed 10 thousand for performance reasons. The number of trees displayed in the 3D View is defined by the integer percentage of trees to display rather than the exact number. That means that no tree is displayed for the total number of forest trees above one million. However all trees will be rendered by Blender. To change the percentage of forest trees displayed in the Blender 3D View, select the terrain, then activate the tab _Particles_ in the _Properties_ window, find the panel _Display_ and the field _Display_ (see the image below).
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_display.png)
