@@ -39,4 +39,4 @@ Finally add your own models to the Blender group _trees_ as described below:
 
 Your own models of trees will be used for subsequent imports of forest and single trees from OpenStreetMap.
 
-To prevent a model of the tree from using in the import of forests or single trees, remove the model from the Blender group _trees_: select the model in question, press `CTRL`+`ALT`+`G`and select _trees_ in the popup window.
+To prevent a model of the tree from participating in the import of forests or single trees, remove the model from the Blender group _trees_: select the model in question, press `CTRL`+`ALT`+`G`and select _trees_ in the popup window.
