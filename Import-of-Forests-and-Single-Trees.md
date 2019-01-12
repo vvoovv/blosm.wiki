@@ -24,7 +24,7 @@ To change the total number of forests trees (i.e. the forests trees to be render
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_number.png)
 
-At the moment only one model of the low-polygon tree is supplied with the _blender-osm_ addon. It's located in the file _vegetation.blend_ of the asset pack. To use your own models of trees for the imported forests and single trees, open the file _vegetaton.blend_ and create or import your own models of trees. Set the rotation angle along the Y-axis to 90 degrees for each of your own models of trees. Do the following actions for each of your models for that:
+At the moment only one model of the low-polygon tree is supplied with the _blender-osm_ addon. It's located in the file _vegetation.blend_ of the asset pack. To use your own tree models for the imported forests and single trees, open the file _vegetaton.blend_ and create or import your own tree models. Set the rotation angle along the Y-axis to 90 degrees for each of your own tree models. Do the following actions for each of your models for that:
 * Select the model
 * Activate the tab _Object_ in the _Properties_ window, find the panel _Transform_ and the field _Y_ under the column _Rotation_ (see the image below):
 
@@ -37,6 +37,6 @@ Finally add your own models to the Blender group _trees_ as described below:
 * Press `SHIFT`+`CTRL`+`G` and select _trees_ in the popup window
 * Save the file _vegetation.blend_
 
-Your own models of trees will be used for subsequent imports of forest and single trees from OpenStreetMap.
+Your own tree models will be used for subsequent imports of forest and single trees from OpenStreetMap.
 
 To prevent a model of the tree from participating in the import of forests or single trees, remove the model from the Blender group _trees_: select the model in question, press `CTRL`+`ALT`+`G`and select _trees_ in the popup window.
