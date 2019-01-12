@@ -40,3 +40,7 @@ Finally add your own models to the Blender group _trees_ as described below:
 Your own tree models will be used for subsequent imports of forest and single trees from OpenStreetMap.
 
 To prevent a tree model from participating in the import of forests and single trees, remove the model from the Blender group _trees_: select the model in question, press `CTRL`+`ALT`+`G`and select _trees_ in the popup window.
+
+It's possible to specify how often your tree models appear in the imported forests. Select the terrain after the OpenStreetMap import. Activate the tab _Particles_ in the _Properties_ window, find the panel _Render_ and the one-column table where all tree models from the Blender group _trees_ are list with their relative weights (see the image below). Select the desired entry with the name of the tree model in the table and enter its relative weight. A large weight of the tree model means that the tree model will be used more often in the forest.
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_dupli_group_count.png)
