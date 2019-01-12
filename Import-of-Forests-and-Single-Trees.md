@@ -16,6 +16,7 @@ If the terrain is set in the field ![](https://raw.githubusercontent.com/wiki/vv
 
 After pressing the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) and rendering the result of the import, you should get an image similar to the one at the top of this page.
 
+## Basic settings
 Please note that the total number of forest trees displayed in the Blender 3D View can't exceed 10 thousand for performance reasons. The number of trees displayed in the 3D View is defined by the integer percentage of trees to display rather than the exact number. That means that no tree is displayed for the total number of forest trees above one million. However all trees will be rendered by Blender. To change the percentage of forest trees displayed in the Blender 3D View, select the terrain, activate the tab _Particles_ in the _Properties_ window, find the panel _Display_ and the field _Display_ (see the image below).
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_display.png)
@@ -24,6 +25,7 @@ To change the total number of forests trees (i.e. the forests trees to be render
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_number.png)
 
+## Advanced settings
 At the moment only one model of the low-polygon tree is supplied with the _blender-osm_ addon. It's located in the file _vegetation.blend_ of the asset pack. To use your own tree models for the imported forests and single trees, open the file _vegetaton.blend_ and create or import your own tree models. Set the rotation angle along the Y-axis to 90 degrees for each of your own tree models. Do the following actions for each of your models for that:
 * Select the model
 * Activate the tab _Object_ in the _Properties_ window, find the panel _Transform_ and the field _Y_ under the column _Rotation_ (see the image below):
