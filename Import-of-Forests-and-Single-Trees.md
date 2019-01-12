@@ -23,3 +23,12 @@ Please note that the total number of forest trees displayed in the Blender 3D Vi
 To change the total number of forests trees (i.e. the forests trees to be rendered) select the terrain, activate the tab _Particles_ in the _Properties_ window, find the panel _Emission_ and the field _Number_ (see the image below).
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/particles_number.png)
+
+At the moment only one model of the low-polygon tree is supplied with the _blender-osm_ addon. It's located in the file _vegetation.blend_ of the asset pack. To use your own models of trees for the imported forests and single trees, open the file _vegetaton.blend_ and create or import your own models of trees. Set the rotation angle along the Y-axis equal to 90 degrees for each of your own trees. Do the following actions for each of your models:
+* Select the model
+* Activate the tab _Object_ in the _Properties_ window, find the panel _Transform_ and the field _Y_ under the column _Rotation_ (see the image below):
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/object_rotation_y.png)
+* Set the field value to 90 degress.
+
+Then add your own models to the Blender group _trees_ as described below"
