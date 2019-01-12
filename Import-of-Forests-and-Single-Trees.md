@@ -34,7 +34,9 @@ At the moment only one model of the low-polygon tree is supplied with the _blend
 Finally add your own models to the Blender group _trees_ as described below:
 * Select your models one after another holding the key `SHIFT`. At the end all your models should be in the selected state.
 * Select the the model _pine low poly_ still holding the key `SHIFT`. That action makes the model _pine low poly active_ and preserve the selected state for your own models
-* Press `SHIFT`+`CTRL`+`G` and select _trees_ in the popup window.
+* Press `SHIFT`+`CTRL`+`G` and select _trees_ in the popup window
 * Save the file _vegetation.blend_
 
-Your own models of trees will be used for subsequent imports of forest and single trees from OpenStreetMap
+Your own models of trees will be used for subsequent imports of forest and single trees from OpenStreetMap.
+
+To prevent a model of the tree from using in the import of forests or single trees, remove the model from the Blender group _trees_: select the model in question, press `CTRL`+`ALT`+`G`and select _trees_ in the popup window.
