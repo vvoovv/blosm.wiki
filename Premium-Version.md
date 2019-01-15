@@ -19,6 +19,7 @@ This page contains documentation for the premium version of the blender-osm addo
 In addition to the [[features | Documentation#introduction]] of base version the premium version provides:
 * Import of buildings from OpenStreetMap with default materials, tileable building textures and UV-mapping applied.
 * Default materials and textures to mimic lit windows for a late evening setting
+* Import of forests and single trees as 3D objects
 * Options to use custom tileable building textures (e.g. from textures.com)
 * Satellite imagery and web maps projected on a terrain
 
