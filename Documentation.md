@@ -1,3 +1,5 @@
+The documentation for the [premium version](https://gumroad.com/l/blosm) is located on the separate [[page | Premium Version]]. The [premium version](https://gumroad.com/l/blosm) provides the features of the base version listed below and more!
+
 [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blender-osm.png)](https://gumroad.com/l/blender-osm)
 
 ## Contents
