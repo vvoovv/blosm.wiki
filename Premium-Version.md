@@ -37,6 +37,8 @@ By purchasing the addon you support the addon development. All customers will ge
 ## Installation
 The addon requires at least Blender 2.76, but it makes sense to use the latest official stable version of Blender from https://www.blender.org/download/.
 
+If you are going to use the addon for Blender 2.80 Beta, please download and install the latest daily build from https://builder.blender.org/download/.
+
 [Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). You will get two zip archives which we recommend to download separately:
 * _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
 * _assets.zip_. Unpack it to some location at your hard drive. It contains default materials and textures, material templates, custom setup scripts. It will be referred to as _asset pack_. 
