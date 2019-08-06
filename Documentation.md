@@ -33,7 +33,7 @@ The following items can be imported by the addon:
 Polygons with holes are supported!
 
 ## Installation
-The addon requires at least Blender 2.76, but it makes sense to use the latest version of Blender.
+It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/. The _blender-osm_ addon works for both Blender 2.80 and Blender 2.79.
 
 [Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
 
