@@ -35,9 +35,7 @@ By purchasing the addon you support the addon development. All customers will ge
 
 
 ## Installation
-The addon requires at least Blender 2.76, but it makes sense to use the latest official stable version of Blender from https://www.blender.org/download/.
-
-If you are going to use the addon for Blender 2.80 Beta, please download and install the latest daily build from https://builder.blender.org/download/.
+It makes sense to use the latest official stable version of Blender from https://www.blender.org/download/. The blender-osm addon works for both Blender 2.80 and Blender 2.79.
 
 [Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). You will get two zip archives which we recommend to download separately:
 * _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
@@ -62,7 +60,7 @@ Install the addon via the usual Blender way:
 * Set the render engine to _Cycles_ in the header of the Blender window (see the [screenshot](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/render_engine.png)), since all default materials from the asset pack supplied with the addon were prepared for the _Cycles_ rendering engine.
 * Set the value of the drop-down list _Viewport Shading_ to _Material_ or _Rendered_ to see textured scene. The option is located at the bottom of the Blender 3D View as shown on the [screenshot](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/viewport_shading.png).
 * Perform a quick test of **blender-osm (premium)**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/r.png) of the left side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is also known as _Tool shelf_ and toggled with the `T` key. Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). In a few seconds the skyscraper district of Moscow should appear in Blender.
-* An important note for users of the Blender 2.80 Beta. The addon GUI is located on the `osm` tab of the _right_ side panel of the Blender _3D View_. The panel is toggled with the `N` key.
+* An important note for users of the Blender 2.80. The addon GUI is located on the `osm` tab of the _right_ side panel of the Blender _3D View_. The panel is toggled with the `N` key.
 
 ## OpenStreetMap import from the server
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
