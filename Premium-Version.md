@@ -35,7 +35,7 @@ By purchasing the addon you support the addon development. All customers will ge
 
 
 ## Installation
-It makes sense to use the latest official stable version of Blender from https://www.blender.org/download/. The blender-osm addon works for both Blender 2.80 and Blender 2.79.
+It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/. The blender-osm addon works for both Blender 2.80 and Blender 2.79.
 
 [Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). You will get two zip archives which we recommend to download separately:
 * _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
