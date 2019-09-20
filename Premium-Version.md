@@ -79,7 +79,7 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 * Optional. **blender-osm (premium)** comes with reasonable default settings. However you might want to tweak some of them as described in the [[documentation | Documentation#import-settings]] of the base version.
 * Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
 * Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) to start download and import of OpenStreetMap data.
-* The imported scene can be dozens of kilometers wide! It makes sense to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is also known as _Properties region_ and toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* The imported scene can be dozens of kilometers wide! It makes sense to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
 
 
