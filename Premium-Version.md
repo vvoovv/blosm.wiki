@@ -46,7 +46,7 @@ Install the addon via the usual Blender way:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/installation_premium.png)
 * Important! Delete the base version or the previous version of the addon if you have one:
     * _Edit → Preferences... → Addons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png)
-    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) in the top left corner of the _Addons_ tab to find the addon
+    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) to find the addon
     * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) button in the GUI box with the header _Import-Export: Import OpenStreetMap (.osm)_
     * Restart Blender
 * _Edit → Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
