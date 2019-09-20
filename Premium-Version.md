@@ -47,7 +47,7 @@ Install the addon via the usual Blender way:
 * Important! Delete the base version or the previous version of the addon if you have one:
     * _Edit → Preferences... → Addons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png)
     * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) to find the addon
-    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button_
+    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button
     * Restart Blender
 * _Edit → Preferences... → Addons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
 * Find the file _blender-osm.zip_ in your file system and press _Install Add-on from File..._ button
