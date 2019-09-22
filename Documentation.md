@@ -173,18 +173,18 @@ If checked, existing georeferencing for the Blender scene is ignored. A Blender 
 ## Roads and Paths
 Roads and paths are imported as Blender curves with a profile object.
 
-The profile objects for the roads and paths are located in the second Blender layer. A specific profile object is set for each type of a road or path. The width of the specific road type can be adjusted by editing the related profile object in the following way:
+The profile objects for the roads and paths are located in the Blender collection _way_profiles_ . A specific profile object is set for each type of a road or path. The width of the specific road type can be adjusted by editing the related profile object in the following way:
 * Select the Blender curve representing the desired road type.
-* Go to the curve settings in the properties window to see the name of the Blender object for the curve profile. It's set in the GUI field _Bevel Object_:
+* Go to the curve settings in the properties window to see the name of the Blender object for the curve profile. It's set in the GUI field _Object_ in the _Geometry_ panel and _Bevel_ sub-panel:
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/bevel_object_for_roads.png)
 
-* Press `Shift 2` to see both the imported OpenStreetMap scene and the roads profiles. The latter are located in the close vicinity of the origin of the Blender coordinate system.
+* Enable the Blender collection _way_profiles_ in the viewport. Enable the Blender curve object for the desired profile. The roads profiles are located in the close vicinity of the origin of the Blender coordinate system.
 * Select the related road profile and press `Tab` to start editing it the _EDIT_ mode.
 * Perform scaling of the profle vertices or simply move them. The corresponding road or path will change interactively as you edit its profile.
 * Press `Tab` again to finish editing the road profile.
 
-To convert Blender curves to mesh, select the desired curves press `Alt C` and select _Mesh from Curve/Meta/Surf/Text_ in the popup menu.
+To convert Blender curves to mesh, select the desired curves, press the right mouse button and select _Convert to Mesh_ in the context menu.
 
 
 ## Tips and Tricks
