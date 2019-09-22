@@ -169,11 +169,6 @@ If a Blender object for the terrain is set, the setting _Import as a single obje
 **Ignore existing georeferencing**<br>
 If checked, existing georeferencing for the Blender scene is ignored. A Blender scene is called georeferenced if it has custom properties _lat_ and _lon_. The geographical coordinates _lat_ and _lon_ correspond to the the origin of the Blender global coordinate system. OpenStreetMap and terrain data are imported with respect to those geographical latitude and longitude if the setting is unchecked. **blender-osm** sets custom properties _lat_ and _lon_ for the Blender scene if the scene does not have them or if the setting is checked.
 
-***
-**Slice flat layers**<br>
-**Slice size**<br>
-The settings are available only if a Blender object for the terrain is set. If the setting _Slice flat layers_ is checked, the flat addon layers (water, forests, vegetation, roads, railways) are sliced along the global axes _X_ and _Y_ to project them on the terrain correctly. The setting _Slice size_ defines the slice size along both axes _X_ and _Y_.
-
 
 ## Roads and Paths
 Roads and paths are imported as Blender curves with a profile object.
