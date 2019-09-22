@@ -179,7 +179,7 @@ The profile objects for the roads and paths are located in the Blender collectio
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/bevel_object_for_roads.png)
 
-* Enable the Blender collection _way_profiles_ in the viewport. Enable the Blender curve object for the desired profile. The roads profiles are located in the close vicinity of the origin of the Blender coordinate system.
+* Enable the Blender collection _way_profiles_ in the viewport. Enable the Blender object for the desired profile. The roads profiles are located in the close vicinity of the origin of the Blender coordinate system.
 * Select the related road profile and press `Tab` to start editing it the _EDIT_ mode.
 * Perform scaling of the profle vertices or simply move them. The corresponding road or path will change interactively as you edit its profile.
 * Press `Tab` again to finish editing the road profile.
