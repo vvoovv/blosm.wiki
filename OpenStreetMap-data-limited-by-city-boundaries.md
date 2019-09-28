@@ -7,7 +7,10 @@ Each of the above steps is explained below
 
 ### Get an OpenStreetMap _id_ for the city boundaries
 Type the name of the city in the search field at https://www.openstreetmap.org and press the _GO_ button.
-Click on a search result to see it on the map. Important: the search result should be represented as city boundaries rather than a point. If you see a point instead of the city boundaries, click the browser button "Back" and try the other searhc results. You should see the line _Relation: \<City name or description\> (\<id\>)_, for example _Relation: Montreal (8508277)_. The _id_ will be needed in the next step.
+
+Click on a search result to see it on the map. Important: the search result should be represented as city boundaries rather than a point. If you see a point instead of the city boundaries, click the browser button "Back" and try the other searhc results.
+
+You should see the line _Relation: \<City name or description\> (\<id\>)_, for example _Relation: Montreal (8508277)_. The _id_ will be needed in the next step.
 
 You may want to click the browser button "Back" and try the other search results to find the best fit for you.
 
@@ -35,6 +38,7 @@ out;
 
 ### Execute the resulting request
 Press _Export -> Data -> raw data directly from Overpass API -> done_
+
 Save the file with the extension _.osm_.
 
 Now you can import the file to Blender with the help of _blender-osm_ addon
