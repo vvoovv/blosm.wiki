@@ -1,4 +1,4 @@
-To get OpenStreetMap data limited by a city boundaries one needs to perform the following steps:
+To get OpenStreetMap data limited by city boundaries one needs to perform the following steps:
 * get an OpenStreetMap _id_ for the city boundaries
 * paste a text request to the OpenStreetMap server with the boundaries _id_ to the dedicated field
 * execute the resulting request
