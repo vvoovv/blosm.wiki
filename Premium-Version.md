@@ -2,6 +2,7 @@
 
 ## Contents
 * [Introduction](#introduction)
+# [Video tutorial](#video-tutorial)
 * [Installation](#installation)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
@@ -32,6 +33,10 @@ Important notice: materials with textures aren't exported to external formats at
 Buy the addon at [gumroad.com](https://gumroad.com/l/blosm)!
 
 By purchasing the addon you support the addon development. All customers will get the addon source code under GPL license! All default textures and materials supplied with addon are released under the CC0 (public license)!
+
+
+## Video tutorial
+There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Thx08Q4etVc
 
 
 ## Installation
