@@ -2,7 +2,7 @@
 
 ## Contents
 * [Introduction](#introduction)
-# [Video tutorial](#video-tutorial)
+* [Video tutorial](#video-tutorial)
 * [Installation](#installation)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
