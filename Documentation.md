@@ -19,7 +19,7 @@ The documentation for the [premium version](https://gumroad.com/l/blosm) is loca
 
 **blender-osm** is an addon for Blender. It provides one click download and import of OpenStreetMap and terrain data with global coverage.
 
-[Get the addon for just $5.90!](https://gumroad.com/l/blender-osm)
+[Get the addon for just $6!](https://gumroad.com/l/blender-osm)
 
 By [buying](https://gumroad.com/l/blender-osm) the addon you support the addon development. All customers will get the addon source code under GPL license!
 
@@ -35,7 +35,7 @@ Polygons with holes are supported!
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/. The _blender-osm_ addon works for both Blender 2.8x and Blender 2.79.
 
-[Buy](https://gumroad.com/l/blender-osm) the addon for just $5.90. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
+[Buy](https://gumroad.com/l/blender-osm) the addon for just $6. You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
 
 Install the addon via the usual Blender way:
 
