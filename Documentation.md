@@ -8,6 +8,7 @@ The documentation for the [premium version](https://gumroad.com/l/blosm) is loca
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Terrain import](#terrain-import)
+* [Image overlay import](#image-overlay-import)
 * [Import Settings](#import-settings)
 * [Roads and Paths](#roads-and-paths)
 * [Tips and Tricks](#tips-and-tricks)
