@@ -75,6 +75,18 @@ Install the addon via the usual Blender way:
 * The rest of the steps is the same as for the [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). Note that the GUI for selecting a map extent is not shown since the map extent is defined by your OpenStreetMap file.
 
 
+## Terrain import
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_terrain.png)
+* Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
+* Optional: toggle Blender System Console to track the progress of download and import of the terrain (_Window → Toggle System Console_).
+* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of the terrain.
+* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
+* You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/scene_layout/object/editing/transform/control/proportional_edit.html#edit-mode).
+* Now you can set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _OpenStreetMap_ and import OpenStreetMap from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
+
+
 ## Image overlay import
 
 The addon supports import of a number of image overlay types:
@@ -103,18 +115,6 @@ This image overlay type is based on a custom URL template, that defines a tiling
 * `http://mt.google.com/vt/lyrs=s&x={x}&y={y}&z={z}` for satellite imagery provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=m&x={x}&y={y}&z={z}` for the standard map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=t&x={x}&y={y}&z={z}` for the terrain map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
-
-
-## Terrain import
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _terrain_ (see the [image](#openstreetmap-import-from-the-server) above).
-
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_terrain.png)
-* Select a map extent for your area of interest as described at the beginning of [OpenStreetMap import from the server](#openstreetmap-import-from-the-server). If the map extent was set before, you can skip this step.
-* Optional: toggle Blender System Console to track the progress of download and import of the terrain (_Window → Toggle System Console_).
-* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of the terrain.
-* The imported terrain can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
-* You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/scene_layout/object/editing/transform/control/proportional_edit.html#edit-mode).
-* Now you can set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _OpenStreetMap_ and import OpenStreetMap from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
 
 
 ## Import Settings
