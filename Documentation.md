@@ -36,7 +36,7 @@ The following items can be imported by the addon:
 Polygons with holes are supported!
 
 ## Video tutorial
-There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Thx08Q4etVc. It was made for the premium version, however it's almost totally applicable for the base version.
+There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Thx08Q4etVc. It was made for the [premium version](https://gumroad.com/l/blosm), however it's almost totally applicable for the base one.
 
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/. The _blender-osm_ addon works for both Blender 2.8x and Blender 2.79.
