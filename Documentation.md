@@ -125,6 +125,15 @@ This image overlay type is based on a custom URL template, that defines a tiling
 * `http://mt.google.com/vt/lyrs=t&x={x}&y={y}&z={z}` for the terrain map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 
 
+### Export of terrain texture
+An additional action is required to export a terrain texture created as the result of image overlay import.
+* Change Blender's _Editor Type_ to _Image Editor_. 
+* In the drop-down list of images select _overlay.png_:
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_overlay_select_image.png)
+* Press the button _Unpack Item_:
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_overlay_unpack_item.png)
+* In the popup menu select the second option _Write file to current directory (overwrite existing file)_.
+
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
 
