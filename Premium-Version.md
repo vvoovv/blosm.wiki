@@ -11,6 +11,7 @@
 * [Using custom textures](#using-custom-textures)
 * [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
+  * [Export of terrain texture](#export-of-terrain-texture)
 * [Terrain import](#terrain-import)
 * [Links and Contacts](#links-and-contacts)
 
@@ -171,6 +172,16 @@ This image overlay type is based on a custom URL template, that defines a tiling
 * `http://mt.google.com/vt/lyrs=s&x={x}&y={y}&z={z}` for satellite imagery provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=m&x={x}&y={y}&z={z}` for the standard map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=t&x={x}&y={y}&z={z}` for the terrain map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
+
+
+### Export of terrain texture
+An additional action is required to export a terrain texture created as the result of image overlay import.
+* Change Blender's _Editor Type_ to _Image Editor_. 
+* In the drop-down list of images select _overlay.png_:
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_editor_select_image.png)
+* Press the button _Unpack Item_:
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_editor_unpack_item.png)
+* In the popup menu select the second option _Write file to current directory (overwrite existing file)_.
 
 
 ## Terrain import
