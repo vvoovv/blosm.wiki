@@ -11,6 +11,7 @@ The documentation for the [premium version](https://gumroad.com/l/blosm) is loca
 * [Terrain import](#terrain-import)
 * [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
+  * [Export of terrain texture](#export-of-terrain-texture)
 * [Import Settings](#import-settings)
 * [Roads and Paths](#roads-and-paths)
 * [Tips and Tricks](#tips-and-tricks)
