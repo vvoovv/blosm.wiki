@@ -176,12 +176,13 @@ This image overlay type is based on a custom URL template, that defines a tiling
 
 ### Export of terrain texture
 An additional action is required to export a terrain texture created as the result of image overlay import.
+* Save your Blender file.
 * Change Blender's _Editor Type_ to _Image Editor_. 
 * In the drop-down list of images select _overlay.png_:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_editor_select_image.png)
 * Press the button _Unpack Item_:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_editor_unpack_item.png)
-* In the popup menu select the second option _Write file to current directory (overwrite existing file)_.
+* In the popup menu select the second option _Write file to current directory (overwrite existing file)_. The texture will be written next to your Blender file.
 
 
 ## Terrain import
