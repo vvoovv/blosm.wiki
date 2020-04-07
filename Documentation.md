@@ -256,8 +256,8 @@ To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4
 ## Links and Contacts
 * [**blender-osm** addon](https://gumroad.com/l/blender-osm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
-* facebook: [prokitektura](https://www.facebook.com/prokitektura)
-* twitter: [@prokitektura](https://twitter.com/prokitektura)
+* facebook: [@prochitecture](https://www.facebook.com/prochitecture)
+* twitter: [@prochitecture](https://twitter.com/prochitecture)
 * blenderartists.org: [thread](https://blenderartists.org/forum/showthread.php?334508-Addon-blender-osm-OpenStreetMap-and-terrain-for-Blender)
 <br>post questions, nice renderings created with the addon and your experience with the addon
 * bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
