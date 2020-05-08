@@ -223,9 +223,9 @@ Elements of the type **Footprint** and **Facade** are also possible within two s
 
 ## Node-based visual editor
 
-An initial code for the editor has been already created. It can be found in the repository [blosm-nodes](https://github.com/vvoovv/blosm-nodes/src/master/). There is also a [list](https://github.com/vvoovv/blosm-nodes/issues) of some tasks and ideas.
+An initial code for the editor has been already created. It can be found in the repository [blosm-nodes](https://github.com/vvoovv/blosm-nodes/). There is also a [list](https://github.com/vvoovv/blosm-nodes/issues) of some tasks and ideas.
 
-Each node has its counterpart in the above domain specific language and in the [Python classes](https://bitbucket.org/vvoovv/blender-osm/src/dev/item/).
+Each node has its counterpart in the above domain specific language and in the [Python classes](https://bitbucket.org/vvoovv/blender-osm/tree/dev/item/).
 
 Each node has the output sockets:
 
@@ -238,7 +238,7 @@ The nodes connected to the _defs_ sockets correspond to the items located next t
 
 The task is to create the parser for the nodes that can produce a number of outputs:
 
-* The Python structures similar to [the ones](https://github.com/vvoovv/blender-osm/src/dev/style/default.py) from the source code. If both _blender-osm_ and _blosm-nodes_ are installed, a style created and saved in the node editor can be directly read by the _blender-osm_ addon.
+* The Python structures similar to [the ones](https://github.com/vvoovv/blender-osm/tree/dev/style/default.py) from the source code. If both _blender-osm_ and _blosm-nodes_ are installed, a style created and saved in the node editor can be directly read by the _blender-osm_ addon.
 * A text Python file that contains the same Python structures. In this way, a building style can be quickly designed with the node-based visual editor, then exported to a Python file and used by the _blender-osm_ addon without the need to have the _blosm-nodes_ installed.
 * A text file with the domain specific language used in this document (this option is less important at the moment). An importer is also required to create the nodes setup out of a text file with the domain specific language.
 
