@@ -17,8 +17,7 @@ A building volume is generated for the resulting **Footprint** definitions. The 
 The above **Div** is repeated 3 times for the example building.
 
 The look of a **Facade** is defined through the concept of _markup_. A **Facade** element can have a _markup_ which can contain a number of **Div**s or **Level**s. A **Level** is the special case of the **Div** element where its elements are arranged horizontally and the level's index should be taken into account.
-```
-#!css
+```css
 facade {
     cladding: brick brown;    
 }
@@ -156,8 +155,7 @@ The second style block defines the appearance of the front facade. A pair of squ
 Now we define how each **Level** and the **Basement** look like.
 
 Note, how the _Staircase_ is defined. Within the **Div** we have the style block next to the markup definition:
-```
-#!css
+```css
 level {
     offset: 0.5 level;
 }
@@ -168,8 +166,7 @@ Only one type of the elements **Div**s or **Level**s is allowed within a markup 
 
 ## Style block: further notes ##
 A style block can have a condition in the header of the style block. The condition must be surrounded be the square brackets:
-```
-#!css
+```css
 footprint[condition] {
     levels: 5;
     roof-shape: gabled;
@@ -226,9 +223,9 @@ Elements of the type **Footprint** and **Facade** are also possible within two s
 
 ## Node-based visual editor
 
-An initial code for the editor has been already created. It can be found in the private repository [blosm-nodes](https://bitbucket.org/vvoovv/blosm-nodes/src/master/). There is also a [list](https://bitbucket.org/vvoovv/blosm-nodes/issues) of some tasks and ideas.
+An initial code for the editor has been already created. It can be found in the repository [blosm-nodes](https://github.com/vvoovv/blosm-nodes/src/master/). There is also a [list](https://github.com/vvoovv/blosm-nodes/issues) of some tasks and ideas.
 
-Each node has its counterpart in the above domain specific language and in the [Python classes](https://bitbucket.org/vvoovv/blender-osm/src/bldg2/item/).
+Each node has its counterpart in the above domain specific language and in the [Python classes](https://bitbucket.org/vvoovv/blender-osm/src/dev/item/).
 
 Each node has the output sockets:
 
@@ -241,7 +238,7 @@ The nodes connected to the _defs_ sockets correspond to the items located next t
 
 The task is to create the parser for the nodes that can produce a number of outputs:
 
-* The Python structures similar to [the ones](https://bitbucket.org/vvoovv/blender-osm/src/bldg2/style/default.py) from the source code. If both _blender-osm_ and _blosm-nodes_ are installed, a style created and saved in the node editor can be directly read by the _blender-osm_ addon.
+* The Python structures similar to [the ones](https://github.com/vvoovv/blender-osm/src/dev/style/default.py) from the source code. If both _blender-osm_ and _blosm-nodes_ are installed, a style created and saved in the node editor can be directly read by the _blender-osm_ addon.
 * A text Python file that contains the same Python structures. In this way, a building style can be quickly designed with the node-based visual editor, then exported to a Python file and used by the _blender-osm_ addon without the need to have the _blosm-nodes_ installed.
 * A text file with the domain specific language used in this document (this option is less important at the moment). An importer is also required to create the nodes setup out of a text file with the domain specific language.
 
@@ -258,8 +255,7 @@ Also, explicit referencing of other style blocks by name should allow sharing an
 It is also to allow better handling resources for rendering (e.g. reusing the same material or 3D geometry).
 
 Style blocks to be referenced by name must be defined in the very top of style hierarchy. The following syntaxis is proposed to define style blocks that can be referenced by name:
-```
-#!css
+```css
 element_type@style_block_name {
 ...
 }
@@ -267,19 +263,16 @@ element_type@style_block_name {
 If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
 
 Here is how a style block can be referenced by name in another style block:
-```
-#!css
+```css
     use: style_block_name;
 ```
 Names of style blocks must be comma separated if several of them are to be used. The order of the names is important in that case. A style block referenced by name later, overrides the attributes of the style blocks referenced earlier
-```
-#!css
+```css
     use: style_block_name1, style_block_name2, style_block_name3;
 ```
 
 Below is the updated building style. A new syntaxis has been introduced:
-```
-#!css
+```css
     levels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
 ```
 
@@ -287,8 +280,7 @@ It means: if the attribute _building:levels_ is undefined, then the alternative 
 
 
 
-```
-#!css
+```css
 
 footprint[condition] {
     levels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
