@@ -225,7 +225,7 @@ Elements of the type **Footprint** and **Facade** are also possible within two s
 
 An initial code for the editor has been already created. It can be found in the repository [blosm-nodes](https://github.com/vvoovv/blosm-nodes/). There is also a [list](https://github.com/vvoovv/blosm-nodes/issues) of some tasks and ideas.
 
-Each node has its counterpart in the above domain specific language and in the [Python classes](https://bitbucket.org/vvoovv/blender-osm/tree/dev/item/).
+Each node has its counterpart in the above domain specific language and in the [Python classes](https://github.com/vvoovv/blender-osm/tree/dev/item/).
 
 Each node has the output sockets:
 
