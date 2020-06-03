@@ -12,6 +12,7 @@ The documentation for the [premium version](https://gumroad.com/l/blosm) is loca
 * [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
   * [Export of terrain texture](#export-of-terrain-texture)
+* [GPX import](#gpx-import)
 * [Import Settings](#import-settings)
 * [Roads and Paths](#roads-and-paths)
 * [Tips and Tricks](#tips-and-tricks)
@@ -134,6 +135,11 @@ An additional action is required to export a terrain texture created as the resu
 * Press the button _Unpack Item_:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/image_editor_unpack_item.png)
 * In the popup menu select the second option _Write file to current directory (overwrite existing file)_. The texture will be written next to your Blender file.
+
+
+## GPX import
+The documentation for this feature is under development.
+
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
