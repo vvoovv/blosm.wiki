@@ -13,6 +13,7 @@
   * [Custom URL](#custom-url)
   * [Export of terrain texture](#export-of-terrain-texture)
 * [Terrain import](#terrain-import)
+* [GPX import](#gpx-import)
 * [Links and Contacts](#links-and-contacts)
 
 ## Introduction
@@ -195,6 +196,11 @@ An additional action is required to export a terrain texture created as the resu
 * You may want to edit the mesh of the imported terrain in the Blender _EDIT_ or _SCULPT_ modes. In the _EDIT_ mode you may find useful [proportional editing](https://docs.blender.org/manual/en/dev/scene_layout/object/editing/transform/control/proportional_edit.html#edit-mode).
 * You can import satellite imagery or web maps and project them automatically on the terrain. Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _image overlay_ and refer to the documentation section [Image overlay import](#image-overlay-import) for details.
 * Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) back to _OpenStreetMap_ and import OpenStreetMap from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
+
+
+## GPX import
+The documentation for this feature is under development.
+
 
 ## Links and Contacts
 * [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
