@@ -34,7 +34,7 @@ The following items can be imported by the addon:
 * **Vegetation areas** (forests, grass, scrubs). Imported as polygons. If a terrain is provided, polygons for vegetation areas are projected on the terrain.
 * Imported **roads, paths and railways** have width. They are represented by Blender curves with a profile object.
 * **Terrain**. _blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [[More information|Terrain]].
-* **GPX-tracks**. _blender-osm_ can importer GPX-tracks and project them on the terrain.
+* **GPX-tracks**. _blender-osm_ can import GPX-tracks and project them on the terrain.
 
 Polygons with holes are supported!
 
