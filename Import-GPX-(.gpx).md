@@ -1,3 +1,1 @@
-The addon has been moved to the repo [blender-gpx](https://github.com/vvoovv/blender-gpx/wiki/Documentation)
-
-Please update your bookmarks!
+GPX import to Blender is now a part of the [blender-osm](https://github.com/vvoovv/blender-osm) addon!
