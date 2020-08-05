@@ -212,7 +212,7 @@ Open the addon preferences and check the option _Enable experimental features_ a
 
 Then check the option _Import for export_ in the addon panel:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/export_setting.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/export_option.png)
 
 ## Links and Contacts
 * [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
