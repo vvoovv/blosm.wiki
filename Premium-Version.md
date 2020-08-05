@@ -216,6 +216,8 @@ Then check the option _Import for export_ in the addon panel:
 
 Import OpenStreetMap data as described above. The imported scene can be exported to the popular 3D formats (FBX, Collada, OBJ, gltf) using the built-in Blender exporters (_File → Export_).
 
+If the option _Import for export_ isn't checked, the new addon core is used for the OpenStreetMap import. The result of the import in that case will differ from the one if the option _Enable experimental features_ is unchecked.
+
 ## Links and Contacts
 * [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
