@@ -14,6 +14,7 @@
   * [Export of terrain texture](#export-of-terrain-texture)
 * [Terrain import](#terrain-import)
 * [GPX import](#gpx-import)
+* [Export of the imported scene]
 * [Links and Contacts](#links-and-contacts)
 
 ## Introduction
@@ -201,6 +202,17 @@ An additional action is required to export a terrain texture created as the resu
 ## GPX import
 The documentation for this feature is under development.
 
+
+## Export of the imported scene
+Export of the imported OpenStreetMaps scene is available as and experimental feature.
+
+Open the addon preferences and check the option _Enable experimental features_ at the very bottom of the addon preferences:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/export_experimental.png)
+
+Then check the option _Import for export_ in the addon panel:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/export_setting.png)
 
 ## Links and Contacts
 * [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
