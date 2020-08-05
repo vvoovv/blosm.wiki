@@ -204,7 +204,7 @@ The documentation for this feature is under development.
 
 
 ## Export of the imported scene
-Export of the imported OpenStreetMaps scene is available as and experimental feature.
+Export of the imported OpenStreetMaps scene is available as an experimental feature.
 
 Open the addon preferences and check the option _Enable experimental features_ at the very bottom of the addon preferences:
 
