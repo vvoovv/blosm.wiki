@@ -25,7 +25,8 @@ footprint[condition] {
 }
 
 facade@brown_brick {
-    cladding: brick brown;    
+    claddingMaterial: brick;
+    claddingColor: brown;
 }
 
 level@staircase {
@@ -177,10 +178,19 @@ ridge {
        }
    ]
 }
-
 ```
 
 ## Reusing style block definitions
+The style block
+```css
+facade@brown_brick {
+    claddingMaterial: brick;
+    claddingColor: brown;
+}
+```
+is a reusable style definition under the name _brown_brick_. It can be referenced by its name in another style block via the attribute _use_.
+If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
+
 It is suggested to control explicitly which style blocks take part in overriding the attributes by specifying their names in the related style block. Then it should be easier to track which style blocks make contributions to the resulting style of an element, since those style blocks are referenced by name in the style definition.
 
 Also, explicit referencing of other style blocks by name should allow sharing and reusing the styles of building elements, i.e. creating libraries of styles.
@@ -193,7 +203,6 @@ element_type@style_block_name {
 ...
 }
 ```
-If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
 
 Here is how a style block can be referenced by name in another style block:
 ```css
