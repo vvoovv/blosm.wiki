@@ -31,7 +31,7 @@ facade[front] {
             label: Window and Balcony;
             markup: [
                 level{
-                    [
+                    markup: [
                         window{
                             width: 1.8;
                             height: 2.10;
