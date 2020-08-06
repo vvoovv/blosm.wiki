@@ -19,7 +19,8 @@ The above **Div** is repeated 3 times for the example building.
 The look of a **Facade** is defined through the concept of _markup_. A **Facade** element can have a _markup_ which can contain a number of **Div**s or **Level**s. A **Level** is the special case of the **Div** element where its elements are arranged horizontally and the level's index should be taken into account.
 ```css
 facade@brown_brick {
-    cladding: brick brown;    
+    claddingMaterial: brick
+    claddingColor: brown;    
 }
 facade[front] {
     use: brown_brick;
@@ -106,7 +107,7 @@ facade[back] {
 
 
 roof_side[front] {
-    [
+    markup: [
         div{
             width: from(main_section);
             symmetry: rightmost-of-last;
