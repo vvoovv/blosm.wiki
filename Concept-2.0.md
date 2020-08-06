@@ -4,13 +4,13 @@
 Everything starts from a building **Footprint**. A number of levels, roof shape and other attributes can be defined for the **Footprint**:
 ```css
 footprint[condition] {
-    levels: 5;
-    roof-shape: gabled;
+    numLevels: 5;
+    roofShape: gabled;
 }
 ```
-Here and below a domain specific language is used to describe the style of the building. The language is designed to be human-readable. A text file with the domain specific language can be used to share and exhange the building style. Other means are possible to describe the building style. For example XML, visual node-based editor (see below), etc. In each case the text, binary or visual representation of the building style must parsed and a Python structure similar to [the one](https://bitbucket.org/vvoovv/blender-osm/src/bldg2/style/default.py) used in the code must be created.
+Here and below a domain specific language is used to describe the style of the building. The language is designed to be human-readable. A text file with the domain specific language can be used to share and exhange the building style. Other means are possible to describe the building style. For example XML, visual node-based editor (see below), etc. In each case the text, binary or visual representation of the building style must parsed and a Python structure similar to [the one](https://github.com/vvoovv/blender-osm/blob/release/style/default.py) used in the code must be created.
 
-A building volume is generated for the resulting **Footprint** definitions. The building volume contains a number of **Facade**s, **RoofSide**s, **Ridge**s. A style can be defined for them. For example, the front **Facade** is divided into repeating sections or divisions (**Div**s):
+A building volume is generated for the **Footprint** definition. The building volume contains a number of **Facade**s, **RoofSide**s, **Ridge**s. A style can be defined for them. For example, the front **Facade** is divided into repeating sections or divisions (**Div**s):
 
 [Window and Balcony] [Staircase] [Balcony and Window symmemtrically and flipped]
 
@@ -18,17 +18,18 @@ The above **Div** is repeated 3 times for the example building.
 
 The look of a **Facade** is defined through the concept of _markup_. A **Facade** element can have a _markup_ which can contain a number of **Div**s or **Level**s. A **Level** is the special case of the **Div** element where its elements are arranged horizontally and the level's index should be taken into account.
 ```css
-facade {
+facade@brown_brick {
     cladding: brick brown;    
 }
 facade[front] {
+    use: brown_brick;
     symmetry: middle-of-last;
-    symmetry-flip: flip;
-    [
+    symmetryFlip: true;
+    markup: [
         div{
             id: main_section;
             label: Window and Balcony;
-            [
+            markup: [
                 level{
                     [
                         window{
@@ -43,7 +44,7 @@ facade[front] {
                     ]
                 }
                 basement{
-                    [
+                    markup: [
                         window{
                             width: 1;
                             height: 1;
@@ -59,9 +60,9 @@ facade[front] {
             level {
                 offset: 0.5 level;
             }
-            [
+            markup: [
                 level {
-                    [
+                    markup: [
                         window{
                             width: 0.8;
                             height: 0.8;
@@ -71,7 +72,7 @@ facade[front] {
                     ]
                 }
                 level[i=0] {
-                    [
+                    markup: [
                         door{
                             label: entrance door;
                         }
@@ -85,18 +86,20 @@ facade[front] {
 
 facade[back] {
     symmetry: rightmost-of-last;
-    [
+    markup: [
         level {
-            balcony{}
-            window{
-                id: back_facade_window;
-                width: 1.2;
-                height: 1.8;
-                panels: 1;
-            }
-            window{
-                use: back_facade_window;
-            }
+            markup: [
+                balcony{}
+                window{
+                    id: back_facade_window;
+                    width: 1.2;
+                    height: 1.8;
+                    panels: 1;
+                }
+                window{
+                    use: back_facade_window;
+                }
+            ]
         }
     ]
 }
@@ -107,7 +110,7 @@ roof_side[front] {
         div{
             width: from(main_section);
             symmetry: rightmost-of-last;
-            [
+            markup: [
                 window{
                     id: roof_window;
                     width: 0.8;
@@ -124,11 +127,11 @@ roof_side[front] {
 }
 
 roof_side[back] {
-    [
+    markup: [
         div {
             width: from(main_section);
             symmetry: rightmost-of-last;
-            [
+            markup: [
                 Dormer{}
             ]
         }
@@ -136,11 +139,11 @@ roof_side[back] {
 }
 
 ridge {
-   [
+   markup: [
        div {
            width: from(main_section);
            repeat: no;
-           [
+           markup: [
                chimney{}
            ]
        }
