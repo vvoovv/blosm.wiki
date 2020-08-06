@@ -47,9 +47,9 @@ window@roof_window{
 
 div@window_and_balcony{
     label: Window and Balcony;
-    [
+    markup: [
         level{
-            [
+            markup: [
                 window{
                     width: 1.8;
                     height: 2.10;
@@ -62,7 +62,7 @@ div@window_and_balcony{
             ]
         }
         basement{
-            [
+            markup: [
                 window{
                     width: 1;
                     height: 1;
@@ -77,9 +77,9 @@ div@window_and_balcony{
 div@staircase {
     use: staircase;
     label: Staircase;
-    [
+    markup: [
         level {
-            [
+            markup: [
                 window{
                     width: 0.8;
                     height: 0.8;
@@ -89,7 +89,7 @@ div@staircase {
             ]
         }
         level[i=0] {
-            [
+            markup: [
                 door{
                     label: entrance door;
                 }
@@ -109,7 +109,7 @@ facade[front] {
     use: brown_brick;
     symmetry: middle-of-last;
     symmetry-flip: flip;
-    [
+    markup: [
         div{
             use: window_and_balcony;
             id: main_section;
@@ -125,7 +125,7 @@ facade[front] {
 facade[back] {
     use: brown_brick;
     symmetry: rightmost-of-last;
-    [
+    markup: [
         level {
             balcony{}
             window{
@@ -140,10 +140,10 @@ facade[back] {
 
 
 roof_side[front] {
-    [
+    markup: [
         div{
             use: roof_side;
-            [
+            markup: [
                 window{
                     use: roof_window;
                 }
@@ -156,10 +156,10 @@ roof_side[front] {
 }
 
 roof_side[back] {
-    [
+    markupL [
         div {
             use: roof_side;
-            [
+            markup: [
                 Dormer{}
             ]
         }
@@ -167,11 +167,11 @@ roof_side[back] {
 }
 
 ridge {
-   [
+   markup: [
        div {
            width: from(main_section);
            repeat: no;
-           [
+           markup: [
                chimney{}
            ]
        }
