@@ -180,6 +180,32 @@ ridge {
 
 ```
 
+## Reusing style block definitions
+It is suggested to control explicitly which style blocks take part in overriding the attributes by specifying their names in the related style block. Then it should be easier to track which style blocks make contributions to the resulting style of an element, since those style blocks are referenced by name in the style definition.
+
+Also, explicit referencing of other style blocks by name should allow sharing and reusing the styles of building elements, i.e. creating libraries of styles.
+
+It is also to allow better handling resources for rendering (e.g. reusing the same material or 3D geometry).
+
+Style blocks to be referenced by name must be defined in the very top of style hierarchy. The following syntaxis is proposed to define style blocks that can be referenced by name:
+```css
+element_type@style_block_name {
+...
+}
+```
+If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
+
+Here is how a style block can be referenced by name in another style block:
+```css
+    use: style_block_name;
+```
+Names of style blocks must be comma separated if several of them are to be used. The order of the names is important in that case. A style block referenced by name later, overrides the attributes of the style blocks referenced earlier
+```css
+    use: style_block_name1, style_block_name2, style_block_name3;
+```
+
+
+
 The first style block defines the cladding (material and color) for all facades.
 
 The second style block defines the appearance of the front facade. A pair of square brackets is **[ ]** is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
@@ -256,31 +282,6 @@ The task is to create the parser for the nodes that can produce a number of outp
 ## Domain specific language: further notes
 The [ANTLR](https://www.antlr.org) framework can be used to parse a building style expressed in the domain specific language in Python and other programming languages. See also the [notes](https://github.com/vvoovv/notes/wiki/antlr) how to install and use the ANTLR and a [tutorial](https://tomassetti.me/antlr-mega-tutorial/).
 
-
-# Updated concept
-
-Instead of having the concept of implicitly overriden attributes, it is suggested to control explicitly which style blocks take part in overriding the attributes by specifying their names in the related style block. Then it should be easier to track which style blocks make contributions to the resulting style of an element, since those style blocks are referenced by name in the style definition.
-
-Also, explicit referencing of other style blocks by name should allow sharing and reusing the styles of building elements, i.e. creating libraries of styles.
-
-It is also to allow better handling resources for rendering (e.g. reusing the same material or 3D geometry).
-
-Style blocks to be referenced by name must be defined in the very top of style hierarchy. The following syntaxis is proposed to define style blocks that can be referenced by name:
-```css
-element_type@style_block_name {
-...
-}
-```
-If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
-
-Here is how a style block can be referenced by name in another style block:
-```css
-    use: style_block_name;
-```
-Names of style blocks must be comma separated if several of them are to be used. The order of the names is important in that case. A style block referenced by name later, overrides the attributes of the style blocks referenced earlier
-```css
-    use: style_block_name1, style_block_name2, style_block_name3;
-```
 
 Below is the updated building style. A new syntaxis has been introduced:
 ```css
