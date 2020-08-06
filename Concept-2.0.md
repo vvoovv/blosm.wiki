@@ -228,27 +228,6 @@ Next, a number of style blocks can be defined. They are used to calculate the re
 
 Finally, a markup can be defined within the square brackets **[ ] **.
 
-## Style calculation ##
-Two cases are to distinguish: the element is a part of the markup definiton and the element is not a part of the markup definition.
-
-### Element is NOT a part of the markup definition
-If two elements of the same type are located on the same level of hierarchy, the attributes of the element defined later in the hierarchy override the attributes of the elements defined earlier.
-
-If two element of the same type are located on different levels of hierarchy, the attributes of the element defined deeper in the hierarchy override the attributes of the elements defined closer to the top of the hierachy.
-
-If two elements of the same type are located on the same level of hierarchy, the markup of the element defined earlier in the hierarchy overrides _completely_ the markup of the elements defined earlier.
-
-If there are elements located next to the markup definition, the resulting attributes calculated as described above are applied to the elements of the same type in the markup definition.
-
-If there are nested markups and there are elements next to one of the markup definitions, the resulting attributes of the elements next to the markup definition are also applied to the elements of the same type lower in the hierarchy of markups.
-
-However existing attributes of an element in the markup definition stay intact.
-
-Special case: attributes for the cladding material and cladding color in the elements **Facade**, **Div**, **Level**.
-
-### Element is a part of the markup definition
-A markup elements defined within two square brackets **[ ]** do not affect each other. However, as described above, attributes of the elements located next to the markup definition are taken into account.
-
 Markup in the elements **Facade**, **Div**, **Level** define how the related element looks like.
 
 Elements of the type **Footprint** and **Facade** are also possible within two square brackets **[ ]** for the element **Footprint**. However, they do not define markup. If an element **Footprint** is located within two square brackets **[ ]**, it defines another **Footprint** to generate.
