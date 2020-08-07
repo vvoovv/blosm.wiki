@@ -251,13 +251,12 @@ The structure of a style block is shown below:
 ```
 element[condition] {
     <pairs: attribute: value;>
-    <style blocks used to calculated the the resulting style for the markup elements>
-    [
+    markup: [
         <markup definition>
     ]
 }
 ```
-There can 3 parts in each style block. All parts are optional, but at least one part is required. The order of the parts is important.
+There can 2 parts in each style block. All parts are optional. The order of the parts is not important.
 
 The first part is one or more pairs:
 ```
@@ -265,19 +264,23 @@ attribute: value;
 ```
 It resembles CSS. Each pair attribute-value must end with a semicolon.
 
-Next, a number of style blocks can be defined. They are used to calculate the resulting style for the markup elements.
-
-Finally, a markup can be defined within the square brackets **[ ] **.
+Finally, a markup can be defined within the square brackets **[ ] ** preceded by the attribute _markup_.
 
 Markup in the elements **Facade**, **Div**, **Level** define how the related element looks like.
 
 Elements of the type **Footprint** and **Facade** are also possible within two square brackets **[ ]** for the element **Footprint**. However, they do not define markup. If an element **Footprint** is located within two square brackets **[ ]**, it defines another **Footprint** to generate.
 
+The syntaxis
+```css
+    levels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
+```
+means: if the attribute _building:levels_ is undefined, then the alternative to the right is used.
+
 ## Node-based visual editor
 
 An initial code for the editor has been already created. It can be found in the repository [blosm-nodes](https://github.com/vvoovv/blosm-nodes/). There is also a [list](https://github.com/vvoovv/blosm-nodes/issues) of some tasks and ideas.
 
-Each node has its counterpart in the above domain specific language and in the [Python classes](https://github.com/vvoovv/blender-osm/tree/dev/item/).
+Each node has its counterpart in the above domain specific language and in the [Python classes](https://github.com/vvoovv/blender-osm/tree/release/item/).
 
 Each node has the output sockets:
 
@@ -296,11 +299,3 @@ The task is to create the parser for the nodes that can produce a number of outp
 
 ## Domain specific language: further notes
 The [ANTLR](https://www.antlr.org) framework can be used to parse a building style expressed in the domain specific language in Python and other programming languages. See also the [notes](https://github.com/vvoovv/notes/wiki/antlr) how to install and use the ANTLR and a [tutorial](https://tomassetti.me/antlr-mega-tutorial/).
-
-
-Below is the updated building style. A new syntaxis has been introduced:
-```css
-    levels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
-```
-
-It means: if the attribute _building:levels_ is undefined, then the alternative to the right is used.
