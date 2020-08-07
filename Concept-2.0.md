@@ -212,9 +212,6 @@ Names of style blocks must be comma separated if several of them are to be used.
 ```
 
 
-
-The first style block defines the cladding (material and color) for all facades.
-
 The second style block defines the appearance of the front facade. A pair of square brackets is **[ ]** is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
 
 Now we define how each **Level** and the **Basement** look like.
