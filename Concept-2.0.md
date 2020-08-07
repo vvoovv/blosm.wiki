@@ -20,8 +20,8 @@ The look of a **Facade** is defined through the concept of _markup_. A **Facade*
 ```css
 
 footprint[condition] {
-    levels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
-    roof-shape: gabled;
+    numLevels: attr("building:levels") | random_weighted((4, 10), (5, 40), (6, 10));
+    roofShape: gabled;
 }
 
 facade@brown_brick {
@@ -157,7 +157,7 @@ roof_side[front] {
 }
 
 roof_side[back] {
-    markupL [
+    markup: [
         div {
             use: roof_side;
             markup: [
@@ -211,17 +211,29 @@ Names of style blocks must be comma separated if several of them are to be used.
     use: style_block_name1, style_block_name2, style_block_name3;
 ```
 
-
-The second style block defines the appearance of the front facade. A pair of square brackets is **[ ]** is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
-
-Now we define how each **Level** and the **Basement** look like.
-
-Note, how the _Staircase_ is defined. Within the **Div** we have the style block next to the markup definition:
+## Further notes
+The style block
 ```css
-level {
-    offset: 0.5 level;
+facade[front] {
+    use: brown_brick;
+    symmetry: middle-of-last;
+    symmetry-flip: flip;
+    markup: [
+        div{
+            use: window_and_balcony;
+            id: main_section;
+            label: Window and Balcony;
+        }
+        div{
+            use: staircase;
+            label: Staircase;
+        }      
+    ]
 }
 ```
+defines the appearance of the front facade. A pair of square brackets is **[ ]** after the attributed _markup_ is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
+
+Next we define how each **Level** and the **Basement** look like.
 
 Only one type of the elements **Div**s or **Level**s is allowed within a markup definition. We define the markup for each level as **Window** and **Balcony**.
 
