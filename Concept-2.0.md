@@ -191,9 +191,7 @@ facade@brown_brick {
 is a reusable style definition under the name _brown_brick_. It can be referenced by its name in another style block via the attribute _use_.
 If a style block is defined using the syntaxis above, it is not used in style calculation in any way, unless it is referenced by name in another style block.
 
-It is suggested to control explicitly which style blocks take part in overriding the attributes by specifying their names in the related style block. Then it should be easier to track which style blocks make contributions to the resulting style of an element, since those style blocks are referenced by name in the style definition.
-
-Also, explicit referencing of other style blocks by name should allow sharing and reusing the styles of building elements, i.e. creating libraries of styles.
+Explicit referencing of other style blocks by name should allow sharing and reusing the styles of building elements, i.e. creating libraries of styles.
 
 It is also to allow better handling resources for rendering (e.g. reusing the same material or 3D geometry).
 
