@@ -231,13 +231,13 @@ facade[front] {
     ]
 }
 ```
-defines the appearance of the front facade. A pair of square brackets is **[ ]** after the attributed _markup_ is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
+defines the appearance of the front facade. A pair of square brackets **[ ]** after the attributed _markup_ is used to define a markup. Which facade is taken as the front, back, side one, is to be defined. The facade is divided into two **Div**s with the names _Window and Balcony_ and _Staircase_. They are totally symmetrical relative to the middle of the _Staircase_.
 
 Next we define how each **Level** and the **Basement** look like.
 
 Only one type of the elements **Div**s or **Level**s is allowed within a markup definition. We define the markup for each level as **Window** and **Balcony**.
 
-## Style block: further notes ##
+## Syntaxis of a style block
 A style block can have a condition in the header of the style block. The condition must be surrounded be the square brackets:
 ```css
 footprint[condition] {
