@@ -222,7 +222,6 @@ level {
     offset: 0.5 level;
 }
 ```
-The attributes of that style block are applied to all style blocks of the type **Level** within the markup definition.
 
 Only one type of the elements **Div**s or **Level**s is allowed within a markup definition. We define the markup for each level as **Window** and **Balcony**.
 
