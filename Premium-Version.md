@@ -43,7 +43,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 
 
 ## Installation
-It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/. The _blender-osm_ addon works for both Blender 2.8x and Blender 2.79.
+It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
 [Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
 * _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
@@ -65,7 +65,6 @@ Install the addon via the usual Blender way:
 * To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h.png). If don't have it, press the button _Get it!_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i.png) to get one for free. See the instruction [[Getting Mapbox access token]] how to get it.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/viewport_shading.png).
 * Perform a quick test of **blender-osm (premium)**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). In a few seconds the skyscraper district of Moscow should appear in Blender.
-* An important note for users of the Blender 2.79. The addon GUI is located on the `osm` tab of the _left_ side panel of the Blender _3D View_. The panel is toggled with the `T` key.
 
 ## OpenStreetMap import from the server
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
