@@ -121,11 +121,27 @@ The addon supports import of a number of image overlay types:
 
 
 ### Custom URL
-This image overlay type is based on a custom URL template, that defines a tiling scheme for the web map. Simply copy and paste the URL template as is. No edit of the URL template is necessary. The template should contain the symbols _{z}_ (zoom level), _{x}_ (horizontal tile coordinate), _{y}_ (vertical tile coordinate). For example:
+Two types of the custom URLs are supported:
+* A URL template with the symbols _{x}_, _{y}_, _{z}_.
+* Mapbox style URL of the form _mapbox://styles/..._
+
+#### A URL template with the symbols _{x}_, _{y}_, _{z}_
+This image overlay type is based on a custom URL template, that defines a tiling scheme for the web map. Simply copy and paste the URL template as is. No edit of the URL template is necessary. The template should contain the symbols {z} (zoom level), {x} (horizontal tile coordinate), {y} (vertical tile coordinate). For example:
 * `http://tile.openstreetmap.org/{z}/{x}/{y}.png` for the default OSM map at [osm.org](https://www.openstreetmap.org) (also known as Mapnik)
 * `http://mt.google.com/vt/lyrs=s&x={x}&y={y}&z={z}` for satellite imagery provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=m&x={x}&y={y}&z={z}` for the standard map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
 * `http://mt.google.com/vt/lyrs=t&x={x}&y={y}&z={z}` for the terrain map provided by Google. Important: use it on your own risk since this way of using contradicts the terms of use of Google Maps
+
+#### Mapbox style URL of the form _mapbox://styles/..._
+Design a map style at [studio.mapbox.com](https://studio.mapbox.com). Find your style in the list of styles at [studio.mapbox.com](https://studio.mapbox.com) and press the button _Share your style_:
+
+![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_1.png)
+
+In the pop-up window find the section _Developer resources_ and press the button _Copy_ near the label _Style URL_:
+
+![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_2.png)
+
+Paste that copied style URL to the field _Custom URL_ in the addon panel.
 
 
 ### Export of terrain texture
