@@ -187,9 +187,9 @@ Design a map style at [studio.mapbox.com](https://studio.mapbox.com). Find your 
 
 In the pop-up window find the section _Developer resources_ and press the button _Copy_ near the label _Style URL_:
 
-![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_1.png)
+![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_2.png)
 
-Paste that style URL to the field _Custom URL_ in the addon panel.
+Paste that copied style URL to the field _Custom URL_ in the addon panel.
 
 
 ### Export of terrain texture
