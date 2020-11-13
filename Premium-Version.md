@@ -189,7 +189,7 @@ In the pop-up window find the section _Developer resources_ and press the button
 
 ![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_2.png)
 
-Paste that copied style URL to the field _Custom URL_ in the addon panel.
+Paste that copied style URL to the field _Custom URL_ in the addon panel. Note that you need to set a Mapbox access token in the addon preferences to use a Mapbox style URL.
 
 
 ### Export of terrain texture
