@@ -158,6 +158,8 @@ An additional action is required to export a terrain texture created as the resu
 ## GPX import
 The documentation for this feature is under development.
 
+The addon can import only GPX tracks. GPX routes and way points aren't imported.
+
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
