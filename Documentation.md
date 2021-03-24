@@ -162,7 +162,9 @@ The addon can import only GPX tracks. GPX routes and way points aren't imported.
 
 A typical workflow is to import the [terrain](#terrain-import) first. Optionally you can import the [satellite imagery](#image-overlay-import) after the terrain import.
 
-* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _gpx_.
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _gpx_.
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_gpx.png)
 
 
 ## Import Settings
