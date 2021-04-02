@@ -166,6 +166,8 @@ A typical workflow is to import the [terrain](#terrain-import) first. Optionally
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_gpx.png)
 
+* Set the path to a GPX track in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/ga.png).
+
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
