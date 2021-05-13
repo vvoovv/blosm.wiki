@@ -44,7 +44,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
-Get the addon [here](https://gumroad.com/l/blender-osm). You will get a zip archive with the name _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
+Get the addon [here](https://gumroad.com/l/blender-osm). You will get a zip archive with the name _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 
 Install the addon via the usual Blender way:
 
@@ -54,7 +54,7 @@ Install the addon via the usual Blender way:
     * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) to find the addon
     * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button_
 * _File → User Preferences... → Add-ons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
-* Find the file _blender-osm.zip_ in your file system and press _Install from File..._ button
+* Find the file _blosm.zip_ in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable Add-on_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)
 * Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * Optional. To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_. If don't have it, press the button _Get it!_ to get one for free. See the instruction [[Getting Mapbox access token]] how to get it.
