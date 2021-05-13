@@ -46,7 +46,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
 [Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
-* _blender-osm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blender-osm.zip_.
+* _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 * _assets.zip_. Unpack it to some location at your hard drive. It contains default materials and textures, material templates, custom setup scripts. It will be referred to as _asset pack_. 
 
 Install the addon via the usual Blender way:
@@ -58,7 +58,7 @@ Install the addon via the usual Blender way:
     * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button
     * Restart Blender
 * _Edit → Preferences... → Add-ons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
-* Find the file _blender-osm.zip_ in your file system and press _Install Add-on from File..._ button
+* Find the file _blosm.zip_ in your file system and press _Install Add-on from File..._ button
 * Enable the addon by checking the _Enable Add-on_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)
 * Set a directory to store downloaded OpenStreetMap, terrain, satellite imagery and web map files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * It's recommended to set the directory with the content of the asset pack supplied with the addon. Set it by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png). Choose the top-level directory where the files _building_materials.blend_ and _vegetation.blend_ are located. It's possible to override that setting in the addon GUI.
