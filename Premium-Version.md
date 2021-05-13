@@ -141,7 +141,7 @@ The final diffuse color of the wall cladding of a building facade is influenced 
 
 
 ## Using custom textures
-It's possible to use custom textures (e.g. from textures.com) instead of the default ones. Please refer to the dedicated page [[Using custom textures]]
+It's possible to use custom textures (e.g. from textures.com) instead of the default ones. Please refer to the video [tutorial](https://www.youtube.com/watch?v=uWIMYs_MQOI).
 
 
 ## Image overlay import
