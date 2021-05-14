@@ -169,6 +169,8 @@ A typical workflow is to import the [terrain](#terrain-import) first. Optionally
 
 * Check the option ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/gb.png) to project the GPX track on the terrain and ignore vertical coordinates of the track points. A Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) after the terrain import. Uncheck the option ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/gb.png) to use vertical coordinates of the track points.
 
+* Press the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) to import the GPX track. The track will be imported as a Blender curve object.
+
 
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
