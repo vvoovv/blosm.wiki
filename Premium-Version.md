@@ -217,7 +217,19 @@ An additional action is required to export a terrain texture created as the resu
 
 
 ## GPX import
-The documentation for this feature is under development.
+The addon can import only GPX tracks. GPX routes and way points aren't imported.
+
+A typical workflow is to import the [terrain](#terrain-import) first. Optionally you can import the [satellite imagery](#image-overlay-import) after the terrain import.
+
+* Set the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/n.png) to _gpx_.
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_gpx.png)
+
+* Set the path to a GPX track in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/ga.png).
+
+* Check the option ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/gb.png) to project the GPX track on the terrain and ignore vertical coordinates of the track points. A Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/q.png) after the terrain import. Uncheck the option ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/gb.png) to use vertical coordinates of the track points.
+
+* Press the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png) to import the GPX track. The track will be imported as a Blender curve object.
 
 
 ## Export of the imported scene
