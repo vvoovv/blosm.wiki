@@ -31,7 +31,7 @@ Subsequent releases will include more details and variability for imported build
 
 Important notice: the addon does not provide real textures for each imported building!
 
-Important notice: materials with textures aren't exported to external formats at the moment since they are designed for Cycles rendering engine!
+Important notice: export of textures is available as an experimental feature.
 
 Buy the addon at [gumroad.com](https://gumroad.com/l/blosm)!
 
