@@ -7,7 +7,6 @@
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Import of forests and single trees](#import-of-forests-and-single-trees)
-* [Setup script and Blender file with materials](#setup-script-and-blender-file-with-materials)
 * [Using custom textures](#using-custom-textures)
 * [Image overlay import](#image-overlay-import)
   * [Custom URL](#custom-url)
@@ -102,43 +101,6 @@ Follow the steps below to import textured buildings in the _3D realistic_ mode:
 
 ## Import of forests and single trees
 Please refer to the dedicated page [[Import of Forests and Single Trees]]
-
-
-## Setup script and Blender file with materials
-A setup script can be set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/tb.png)](#openstreetmap-import-from-the-server). It defines how materials from the Blender file _building_materials.blend_ from the asset pack supplied with the addon are applied to imported buildings depending on attributes of each building.
-
-If no setup script is set, the default one is used. A number of setup scripts can be found in the asset pack in the directory _assets/setup_:
-
-* <i>uv_only.py</i>: assigns UV-coordinates to the imported buildings without setting materials
-* <i>neoclassical.py</i>: applies textures with neoclassical facades to all kinds of residential buildings
-* <i>premium_default.py</i>: the default setup script used, if no setup script is set in the field [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/tb.png)](#openstreetmap-import-from-the-server)
-
-If you are familiar with coding in Python and OpenStreetMap tagging, you can try to customize any of the supplied setup scripts to suit your needs.
-
-Below is the simplified description, how the materials from the Blender file _building_materials.blend_ are assigned to each imported building in the default setup script <i>premium_default.py</i>.
-
-If a building is marked in OpenStreetMap as the commercial one (e.g. it contains offices), the addon tries to import the following groups of materials:
-* <i>commercial_ground_level.1</i>, <i>commercial_ground_level.2</i> and up to <i>commercial_ground_level.20</i>
-* <i>commercial.1</i>, <i>commercial.2</i> and up to <i>commercial.20</i>
-* <i>commercial_ground_level_emission.1</i>, <i>commercial_ground_level_emission.2</i> and up to <i>commercial_ground_level_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
-* <i>commercial_emission.1</i>, <i>commercial_emission.2</i> and up to <i>commercial_emission.20</i> (imported if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero)
-
-If a specific material isn't available in the Blender file _building_materials.blend_, a warning is printed in the Blender Console.
-
-A material <i>commercial_ground_level.N</i> (where _N_ is a number between 1 and 20) is assigned to a building facade that starts from the ground level. A material <i>commercial.N</i> is assigned to a building facade that starts one or more levels above the ground.
-
-Materials <i>commercial_ground_level.1</i> and <i>commercial.1</i> will be assigned to the facades of the first imported commercial building. Materials <i>commercial_ground_level.2</i> and <i>commercial.2</i> will be assigned to the next imported commercial building and so on until the maximum number of available materials for the commercial buildings is reached. Then the count starts again from 1. That maximum number can take any value between 1 and 20.
-
-Materials <i>commercial_ground_level_emission.N</i> and <i>commercial_emission.N</i> are assigned to the building facades instead of the materials <i>commercial_ground_level.N</i> and <i>commercial.N</i>, if the value of the field _Percentage of lit windows_ [![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/s.png)](#openstreetmap-import-from-the-server) isn't zero.
-
-In the same way materials are assigned to buildings marked in OpenStreetMap as residential (e.g. a building with appartments or a private house). The names of the materials in that case are <i>residential_ground_level.N</i>, <i>residential.N</i>, <i>residential_ground_level_emission.N</i>, <i>residential_emission.N</i>.
-
-Default _commercial_, _residential_ and _neoclassical_ groups of materials in the Blender file _assets/material.blend_ are designed with two layers of textures:
-* the lower texture layer: a seamless texture representing wall cladding (brick or plaster)
-* the upper texture layer: a trasparent texture with windows, balconies and some facade decorations placed above the lower texture representing the wall cladding
-
-The final diffuse color of the wall cladding of a building facade is influenced by the color assigned by the addon to the vertices that constitute the facade in question. If the wall color is set for a building in OpenStreetMap, then it is assigned to the vertices of the building. Otherwise, a color from the list of predefined colors given in the setup script is assigned to the vertices of the building.
-
 
 ## Using custom textures
 It's possible to use custom textures (e.g. from textures.com) instead of the default ones. Please refer to the video [tutorial](https://www.youtube.com/watch?v=uWIMYs_MQOI).
