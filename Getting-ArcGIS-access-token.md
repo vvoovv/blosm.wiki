@@ -1,4 +1,4 @@
-To use satellite imagery from ArcGIS location service one needs ArcGIS access token.
+To use satellite imagery from ArcGIS location service one needs an ArcGIS access token.
 
 * Press the button _Get it!_ in the addon preferences as described in the addon [[Installation Instructions | Premium Version#installation]]. It will open the page https://developers.arcgis.com/sign-up/ in your web browser.
 * Create an account at arcgis.com, sign in and make sure that the address of the opened page in your web browser is https://developers.arcgis.com/api-keys
