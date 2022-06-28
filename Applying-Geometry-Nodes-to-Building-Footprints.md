@@ -12,7 +12,7 @@ Set the path to the Blender file with the Geometry Nodes setup in the field ![](
 
 Set the name of the Geometry Nodes setup to _building_ in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png). If you select another name in the list, it will not work.
 
-Some buildings in OpenStreetMap data have the attribute "number of levels". However the majority of the buildings does not have it. The addon will assing the number of levels randomly in the latter case. You can adjust the distribution of the numbers of levels for their random assignment in the setting ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). If you are unsure of what this setting is about, simply left it as is.
+Some buildings in OpenStreetMap data have the attribute "number of levels". However the majority of the buildings does not have it. The addon will assign the number of levels randomly in the latter case. You can adjust the distribution of the numbers of levels for their random assignment in the setting ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). If you are unsure of what this setting is about, simply left it as is.
 
 This demo doesn't work with a terrain. Please leave the field _Terrain_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) empty.
 
