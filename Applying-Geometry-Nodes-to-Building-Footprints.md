@@ -2,9 +2,11 @@ Geometry Nodes provide many interesting opportunities for the users of Blender. 
 
 The Geometry Nodes setup was designed by [Pavel Oliva](https://twitter.com/Pavel_Oliva). You can get it here. Enter 0 (zero) in the price field to get it for free. However the author of the Geometry Nodes setup would appreciate any donation.
 
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/gn_2d.png)
+
 Switch the mode to _2D_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png).
 
-Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-the-server]]. Your area should be a few hundreds meters wide to keep the Blender viewport responsive.
+Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-the-server]]. Your area should be only a few hundred meters wide to keep the Blender viewport responsive.
 
 Set the path to the Blender file with the Geometry Nodes setup in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png).
 
