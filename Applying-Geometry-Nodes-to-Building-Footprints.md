@@ -4,13 +4,13 @@ The Geometry Nodes setup was designed by [Pavel Oliva](https://twitter.com/Pavel
 
 Switch the mode to _2D_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png).
 
-Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-the-server]].
+Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-the-server]]. Your area should be a few hundreds meters wide to keep the Blender viewport responsive.
 
 Set the path to the Blender file with the Geometry Nodes setup in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png).
 
 Set the name of the Geometry Nodes setup to _building_ in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png). If you select another name in the list, it will not work.
 
-Some buildings in OpenStreetMap data have the attribute "number of levels". However the majority of the buildings does not have it. You can adjust the distribution of the numbers of levels for their random assignment in the setting ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png). If you are unsure of what this setting is about, simply left it as is.
+Some buildings in OpenStreetMap data have the attribute "number of levels". However the majority of the buildings does not have it. You can adjust the distribution of the numbers of levels for their random assignment in the setting ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). If you are unsure of what this setting is about, simply left it as is.
 
 This demo doesn't work with a terrain. Please leave the field _Terrain_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) empty.
 
