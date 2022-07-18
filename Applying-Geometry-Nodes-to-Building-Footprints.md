@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/gn_2d_promo.png)
+
 Important note. At least the version 2.6.0 of the Blender-OSM addon is required to use this feature.
 
 Geometry Nodes provide many interesting opportunities for the users of Blender. A big release of the Blender-OSM addon is under a heavy development. It will rely on Geometry Nodes to generate realistic scenes. You can test the result of applying Geometry Nodes to building footprints imported by the addon right now. It should be considered as a demo before the big release.
