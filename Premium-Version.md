@@ -44,7 +44,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
-[Buy](https://prochitecture.gumroad.com/l/blender-osm) the addon at [gumroad.com](https://prochitecture.gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
+[Buy](https://prochitecture.gumroad.com/l/blosm) the addon at [gumroad.com](https://prochitecture.gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
 * _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 * _assets.zip_. Unpack it to some location at your hard drive. It contains default materials and textures, material templates, custom setup scripts. It will be referred to as _asset pack_. 
 
