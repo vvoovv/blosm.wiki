@@ -1,3 +1,1 @@
-The addon has been moved to the repo [blender-terrain](https://github.com/vvoovv/blender-terrain/wiki/Documentation)
-
-Please update your bookmarks!
+SRTM import to Blender is now a part of the [Blender-OSM](https://github.com/vvoovv/blender-osm) addon!
