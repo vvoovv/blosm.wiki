@@ -1,4 +1,4 @@
-[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blosm.png)](https://gumroad.com/l/blosm)
+[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blosm.png)](https://prochitecture.gumroad.com/l/blosm)
 
 ## Contents
 * [Introduction](#introduction)
@@ -32,7 +32,7 @@ Important notice: the addon does not provide real textures for each imported bui
 
 Important notice: export of textures is available as an experimental feature.
 
-Buy the addon at [gumroad.com](https://gumroad.com/l/blosm)!
+Buy the addon at [gumroad.com](https://prochitecture.gumroad.com/l/blosm)!
 
 By purchasing the addon you support the addon development. All customers will get the addon source code under GPL license!
 
@@ -44,7 +44,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
-[Buy](https://gumroad.com/l/blender-osm) the addon at [gumroad.com](https://gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
+[Buy](https://prochitecture.gumroad.com/l/blender-osm) the addon at [gumroad.com](https://prochitecture.gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
 * _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 * _assets.zip_. Unpack it to some location at your hard drive. It contains default materials and textures, material templates, custom setup scripts. It will be referred to as _asset pack_. 
 
@@ -213,7 +213,7 @@ Import OpenStreetMap data as described above. The imported scene can be exported
 If the option _Import for export_ isn't checked, the new addon core is used for the OpenStreetMap import. The result of the import in that case will differ from the one if the option _Enable experimental features_ is unchecked.
 
 ## Links and Contacts
-* [**blender-osm (premium)** addon](https://gumroad.com/l/blosm)
+* [**blender-osm (premium)** addon](https://prochitecture.gumroad.com/l/blosm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [@prochitecture](https://www.facebook.com/prochitecture)
 * twitter: [@prochitecture](https://twitter.com/prochitecture)
