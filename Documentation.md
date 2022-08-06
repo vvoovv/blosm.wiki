@@ -1,6 +1,6 @@
-The documentation for the [premium version](https://gumroad.com/l/blosm) is located on the separate [[page | Premium Version]]. The [premium version](https://gumroad.com/l/blosm) provides the features of the base version listed below and more!
+The documentation for the [premium version](https://prochitecture.gumroad.com/l/blosm) is located on the separate [[page | Premium Version]]. The [premium version](https://prochitecture.gumroad.com/l/blosm) provides the features of the base version listed below and more!
 
-[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blender-osm.png)](https://gumroad.com/l/blender-osm)
+[![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/blender-osm.png)](https://prochitecture.gumroad.com/l/blender-osm)
 
 ## Contents
 * [Introduction](#introduction)
@@ -24,9 +24,9 @@ The documentation for the [premium version](https://gumroad.com/l/blosm) is loca
 
 **blender-osm** is an addon for Blender. It provides one click download and import of OpenStreetMap and terrain data with global coverage.
 
-[Get the addon here!](https://gumroad.com/l/blender-osm)
+[Get the addon here!](https://prochitecture.gumroad.com/l/blender-osm)
 
-You might prefer to [pay](https://gumroad.com/l/blender-osm) some price for the addon to support its development. However it is completely optional. The addon source code is available under GPL license!
+You might prefer to [pay](https://prochitecture.gumroad.com/l/blender-osm) some price for the addon to support its development. However it is completely optional. The addon source code is available under GPL license!
 
 The following items can be imported by the addon:
 * **Buildings**. Building height and number of floors are used to create the final scene. Composition into 3D parts for a building with the complex structure is also processed. A large number of roof shapes is supported: [[flat|Supported-Roof-Shapes#flat]], [[gabled|Supported-Roof-Shapes#gabled]], [[hipped|Supported-Roof-Shapes#hipped]] (for a quadrangle outline only), [[mono-pitched|Supported-Roof-Shapes#mono-pitched]], [[half-hipped|Supported-Roof-Shapes#half-hipped]], [[round|Supported-Roof-Shapes#round]], [[pyramidal|Supported-Roof-Shapes#pyramidal]], [[gambrel|Supported-Roof-Shapes#gambrel]], [[dome|Supported-Roof-Shapes#dome]], [[onion|Supported-Roof-Shapes#onion]] and [[saltbox|Supported-Roof-Shapes#saltbox]]. If a terrain is provided, buildings are placed on the terrain automatically.
@@ -39,12 +39,12 @@ The following items can be imported by the addon:
 Polygons with holes are supported!
 
 ## Video tutorial
-There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Thx08Q4etVc. It was made for the [premium version](https://gumroad.com/l/blosm), however it's almost totally applicable for the base one.
+There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Thx08Q4etVc. It was made for the [premium version](https://prochitecture.gumroad.com/l/blosm), however it's almost totally applicable for the base one.
 
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
-Get the addon [here](https://gumroad.com/l/blender-osm). You will get a zip archive with the name _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
+Get the addon [here](https://prochitecture.gumroad.com/l/blender-osm). You will get a zip archive with the name _blosm.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 
 Install the addon via the usual Blender way:
 
@@ -294,7 +294,7 @@ To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4
 * Only simple diffuse materials are applied to the imported objects at the moment.
 
 ## Links and Contacts
-* [**blender-osm** addon](https://gumroad.com/l/blender-osm)
+* [**blender-osm** addon](https://prochitecture.gumroad.com/l/blender-osm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [@prochitecture](https://www.facebook.com/prochitecture)
 * twitter: [@prochitecture](https://twitter.com/prochitecture)
