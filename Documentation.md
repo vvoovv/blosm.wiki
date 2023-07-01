@@ -254,8 +254,8 @@ If a Blender object for the terrain is set, the setting _Import as a single obje
 
 ***
 
-**Ignore existing georeferencing**<br>
-If checked, existing georeferencing for the Blender scene is ignored. A Blender scene is called georeferenced if it has custom properties _lat_ and _lon_. The geographical coordinates _lat_ and _lon_ correspond to the the origin of the Blender global coordinate system. OpenStreetMap and terrain data are imported with respect to those geographical latitude and longitude if the setting is unchecked. **blender-osm** sets custom properties _lat_ and _lon_ for the Blender scene if the scene does not have them or if the setting is checked.
+**Relative to initial import**<br>
+If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
 
 
 ## Roads and Paths
