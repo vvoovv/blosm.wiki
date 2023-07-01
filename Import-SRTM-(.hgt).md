@@ -1,1 +1,1 @@
-SRTM import to Blender is now a part of the [Blender-OSM](https://github.com/vvoovv/blender-osm) addon!
+SRTM import to Blender is now a part of the [Blosm](https://github.com/vvoovv/blosm) addon!
