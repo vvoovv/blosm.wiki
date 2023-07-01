@@ -33,3 +33,11 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
 * Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
 * Enjoy the imported photorealistic scene!
+
+## Import Settings
+
+**Join 3D Tiles objects** ![](images/letters/g.png)
+If checked, the imported 3D Tiles will be merged into a single Blender object, double vertices will be deleted. Otherwise each 3D Tile will be preserved as as a separate Blender object.
+
+**Relative to initial import** ![](images/letters/h.png)
+If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
