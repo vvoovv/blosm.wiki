@@ -22,7 +22,7 @@ The documentation for the [premium version](https://prochitecture.gumroad.com/l/
 
 ## Introduction
 
-**blender-osm** is an addon for Blender. It provides one click download and import of OpenStreetMap and terrain data with global coverage.
+**Blosm** is an addon for Blender, formerly known as Blender-OSM. It provides a few clicks import of Google 3D cities, OpenStreetMap and terrain data with global coverage.
 
 [Get the addon here!](https://prochitecture.gumroad.com/l/blender-osm)
 
@@ -33,8 +33,8 @@ The following items can be imported by the addon:
 * **Water objects** (rivers and lakes). Imported as polygons. Coastlines for seas and oceans are importes as edges. If a terrain is provided, polygons for water objects are projected on the terrain.
 * **Vegetation areas** (forests, grass, scrubs). Imported as polygons. If a terrain is provided, polygons for vegetation areas are projected on the terrain.
 * Imported **roads, paths and railways** have width. They are represented by Blender curves with a profile object.
-* **Terrain**. _Blender-osm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [[More information|Terrain]].
-* **GPX-tracks**. _Blender-osm_ can import GPX-tracks and project them on the terrain.
+* **Terrain**. _Blosm_ downloads and imports real world terrain data with global coverage and the resolution about 30 meter. [[More information|Terrain]].
+* **GPX-tracks**. _Blosm_ can import GPX-tracks and project them on the terrain.
 
 Polygons with holes are supported!
 
@@ -48,32 +48,32 @@ Get the addon [here](https://prochitecture.gumroad.com/l/blender-osm). You will 
 
 Install the addon via the usual Blender way:
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/installation.png)
+![](images/installation.png)
 * Delete the previous version of the addon if you have one:
-    * _Edit → Preferences... → Add-ons_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png)
-    * Type _osm_ in the search box ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/b.png) to find the addon
-    * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button_
-* _File → User Preferences... → Add-ons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
+    * _Edit → Preferences... → Add-ons_ ![](images/letters/d.png)
+    * Type _osm_ in the search box ![](images/letters/b.png) to find the addon
+    * Press _Remove_ ![](images/letters/e.png) button_
+* _File → User Preferences... → Add-ons ![](images/letters/d.png) → Install..._ ![](images/letters/a.png)
 * Find the file _blosm.zip_ in your file system and press _Install from File..._ button
-* Enable the addon by checking the _Enable Add-on_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)
-* Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
+* Enable the addon by checking the _Enable Add-on_ ![](images/letters/c.png)
+* Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * Optional.
 
-To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i1.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
+To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](images/letters/i1.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
 
-To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h2.png). If yout don't have it, press the button _Get it!_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
-* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
+To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](images/letters/h2.png). If yout don't have it, press the button _Get it!_ ![](images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
+* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
 
 
 ## OpenStreetMap import from the server
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server.png)
+![](images/tool_shelf_osm_from_server.png)
 
 * Press the button _select_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/h.png) to paste the coordinates of your area of interest.
 * If you want to place OpenStreetMap buildings and other objects on the terrain, download and import the terrain first by setting the value of the drop-down list ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/k.png) to _terrain_. Further details about terrain download and import can be found [here](#terrain-import). At the end of terrain import a Blender object for the terrain will be set automatically in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). You can also set a Blender object for the terrain imported before. Actually an arbitrary Blender MESH object can be set as a terrain in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/o.png). Leave that field blank to place all imported OpenStreetMap objects on the zero level.
-* **blender-osm** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
+* **Blosm** comes with reasonable default settings. However you might want to tweak some of them as described in [Import Settings](#import-settings)
 * Optional: toggle Blender System Console to track the progress of download and import of OpenStreetMap (_Window → Toggle System Console_).
-* Press the button _import_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/m.png) to start download and import of OpenStreetMap data.
+* Press the button _import_ ![](images/letters/m.png) to start download and import of OpenStreetMap data.
 * The imported scene can be dozens of kilometers wide! It makes sence to set the far clipping distance of the 3D View at least to 10 thousand! The setting is located on the right side panel of the Blender _3D View_ (see the [image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/far_clipping_distance.png)). The panel is toggled with the `N` key. You may also want to increase the far clipping distance of your render cameras.
 * Enjoy the imported scene!
 
@@ -138,11 +138,11 @@ This image overlay type is based on a custom URL template, that defines a tiling
 #### Mapbox style URL of the form _mapbox://styles/..._
 Design a map style at [studio.mapbox.com](https://studio.mapbox.com). Find your style in the list of styles at [studio.mapbox.com](https://studio.mapbox.com) and press the button _Share your style_:
 
-![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_1.png)
+![Share your style](images/mapbox/mapbox_style_1.png)
 
 In the pop-up window find the section _Developer resources_ and press the button _Copy_ near the label _Style URL_:
 
-![Share your style](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/mapbox/mapbox_style_2.png)
+![Share your style](images/mapbox/mapbox_style_2.png)
 
 Paste the copied style URL to the related field in the addon panel. Note that you need to set a Mapbox access token in the addon preferences to use a Mapbox style URL.
 
@@ -178,14 +178,14 @@ A typical workflow is to import the [terrain](#terrain-import) first. Optionally
 ## Import Settings
 The addon comes with reasonable default settings. However you might want to tweak some of them.
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/settings.png)
+![](images/settings.png)
 
 **Import from**<br>
 The setting defines if OpenStreetMap data will be imported from the [server](#openstreetmap-import-from-the-server) or from a [local file](#openstreetmap-import-from-a-local-file).
 ***
 
 **Terrain**<br>
-Set a Blender object serving as a terrain to place OpenStreetMap buildings and other objects on the terrain. **blender-osm** can download and import terrain data with global coverage and the resolution about 30 meter ([more information](#terrain-import)). An arbitrary Blender MESH object can serve as a terrain. Leave the field blank to place all imported OpenStreetMap objects on the zero level.
+Set a Blender object serving as a terrain to place OpenStreetMap buildings and other objects on the terrain. **Blosm** can download and import terrain data with global coverage and the resolution about 30 meter ([more information](#terrain-import)). An arbitrary Blender MESH object can serve as a terrain. Leave the field blank to place all imported OpenStreetMap objects on the zero level.
 ***
 
 The next setting sets the mode of operation: either _3D_ or _2D_. In the _2D_ mode buildings are imported as flat polygons.
@@ -289,18 +289,18 @@ You can edit the Blender materials _wall_ and _roof_ or replace them with your o
 ### Custom map projections
 Note. Unfortunately it works only in Blender 2.8x due to external dependencies introduced in the recent version of the binaries used by the _bpyproj_ addon. Some technical details can be found [here](https://github.com/JeremyBYU/bpyproj/issues/18#issuecomment-1099333797).
 
-To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/prochitecture/bpyproj/releases/download/v1.0.4/bpyproj.zip) addon. Extra GUI fields will appear at the bottom part of the _blender-osm_ GUI panel. To return the default _blender-osm_ projection simply deactivate the _bpyproj_ addon. See the _bpyproj_ [documentation](https://github.com/prochitecture/bpyproj/blob/master/README.md) for additional details.
+To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/prochitecture/bpyproj/releases/download/v1.0.4/bpyproj.zip) addon. Extra GUI fields will appear at the bottom part of the _Blosm_ GUI panel. To return the default _Blosm_ projection simply deactivate the _bpyproj_ addon. See the _bpyproj_ [documentation](https://github.com/prochitecture/bpyproj/blob/master/README.md) for additional details.
 
 ## Limitations
 * Hipped roofs are supported only for a quadrangle building outline
 * Only simple diffuse materials are applied to the imported objects at the moment.
 
 ## Links and Contacts
-* [**blender-osm** addon](https://prochitecture.gumroad.com/l/blender-osm)
+* [**Blosm** addon](https://prochitecture.gumroad.com/l/blender-osm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [@prochitecture](https://www.facebook.com/prochitecture)
 * twitter: [@prochitecture](https://twitter.com/prochitecture)
 * blenderartists.org: [thread](https://blenderartists.org/forum/showthread.php?334508-Addon-blender-osm-OpenStreetMap-and-terrain-for-Blender)
 <br>post questions, nice renderings created with the addon and your experience with the addon
-* bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
+* bugs and feature requests: [issues](https://github.com/vvoovv/blosm/issues)
 
