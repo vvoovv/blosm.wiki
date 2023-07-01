@@ -62,7 +62,7 @@ Install the addon via the usual Blender way:
 To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](images/letters/i1.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
 
 To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](images/letters/h2.png). If yout don't have it, press the button _Get it!_ ![](images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
-* Perform a quick test of **blender-osm**. The addon GUI is located on the `osm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
+* Perform a quick test of **Blosm**. The addon GUI is located on the `osm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
 
 
 ## OpenStreetMap import from the server
