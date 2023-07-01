@@ -13,7 +13,7 @@ By using Google 3D Tiles you are bound by
 For using Google 3D Tiles you need a 3D Tiles Key. A valid bank card number is needed to setup a billing account required to get the 3D Tiles Key. However your use of Google 3D Tiles in the Experimental stage will be free of charge bound by the [usage limits](https://developers.google.com/maps/documentation/tile/usage_limits). Google's detailed instruction on getting the 3D Tiles Key can be found [here](https://developers.google.com/maps/documentation/tile/get-api-key). Once you got the 3D Tiles Key, enter it in the field _3D Tiles Key_ in the addon preferences.
 
 ## Warning
-Please be extremely careful with importing large areas and using higher levels of details set in the option ![](images/letters/d.png) in the image below. That may lead to
+Please be extremely careful with importing large areas and using higher levels of details set in the option ![](images/letters/d.png) in the image [below](#basic-usage). That may lead to
 * A very long time to download and import Google 3D Tiles for your area of interest
 * Exceeding your quote at Google Cloud
 * A huge number of triangles in the resulting mesh. For example, the central part of Amsterdam with the size 2.3x1.5 km imported with the level of details _building with details_ contains more then 2.5 million triangles.
