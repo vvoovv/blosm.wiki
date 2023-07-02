@@ -6,6 +6,7 @@ The documentation for the [premium version](https://prochitecture.gumroad.com/l/
 * [Introduction](#introduction)
 * [Video tutorial](#video-tutorial)
 * [Installation](#installation)
+* [Import of Google 3D cities](#import-of-google-3d-cities)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Terrain import](#terrain-import)
