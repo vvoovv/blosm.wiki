@@ -16,7 +16,7 @@ For using Google 3D Tiles you need a 3D Tiles Key. A valid bank card number is n
 Please be extremely careful with importing large areas and using higher levels of details set in the drop-down list ![](images/letters/f.png) in the image [below](#basic-usage). That may lead to
 * A very long time to download and import Google 3D Tiles for your area of interest
 * Exceeding your quote at Google Cloud
-* A huge number of triangles in the resulting mesh. For example, the central part of Amsterdam with the size 2.3x1.5 km imported with the level of details _building with details_ contains more then 2.5 million triangles.
+* A huge number of triangles in the resulting mesh. For example, the central part of Amsterdam with the size 2.3x1.5 km imported with the level of details _building with details_ contains more then 2.5 million triangles. It is composed of more than 500 3D Tiles which takes a considerable time to download and import.
 
 Also note, that Google Cloud return a significant number of 3D Tiles beyond the requested area of interest.
 
