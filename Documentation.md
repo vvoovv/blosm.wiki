@@ -59,9 +59,9 @@ Install the addon via the usual Blender way:
 * Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * Optional.
 
-To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](images/letters/i1.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
+To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](images/letters/h2.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
 
-To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](images/letters/h2.png). If yout don't have it, press the button _Get it!_ ![](images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
+To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](images/letters/i1.png). If yout don't have it, press the button _Get it!_ ![](images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
 
 A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 3D Tiles Key in the field _Google 3D Tiles Key_ ![](images/letters/j1.png). If you don't have a Google 3D Tiles Key, press the button _Get it!_ ![](images/letters/j2.png) to get one. Note that a valid bank card number is needed to setup a billing account required to get the Google 3D Tiles Key. However your use of Google 3D Tiles in the Experimental stage will be free of charge bound by the [usage limits](https://developers.google.com/maps/documentation/tile/usage_limits).
 
