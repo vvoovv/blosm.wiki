@@ -4,6 +4,7 @@
 * [Introduction](#introduction)
 * [Video tutorial](#video-tutorial)
 * [Installation](#installation)
+* [Import of Google 3D cities](#import-of-google-3d-cities)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Import of forests and single trees](#import-of-forests-and-single-trees)
