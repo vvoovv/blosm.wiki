@@ -62,7 +62,10 @@ Install the addon via the usual Blender way:
 To use satellite imagery from ArcGIS location service, enter your ArcGIS access token in the field _ArcGIS access token_ ![](images/letters/h1.png). If you don't have it, press the button _Get it!_ ![](images/letters/i1.png) to get one for free. See the instruction [[Getting ArcGIS access token]] on how to get it.
 
 To use satellite imagery and web maps provided by Mapbox company, enter your Mapbox access token in the field _Mapbox access token_ ![](images/letters/h2.png). If yout don't have it, press the button _Get it!_ ![](images/letters/i2.png) to get one for free. See the instruction [[Getting Mapbox access token]] on how to get it.
-* Perform a quick test of **Blosm**. The addon GUI is located on the `osm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
+
+A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 3D Tiles Key in the field _Google 3D Tiles Key_ ![](images/letters/j1.png). If you don't have a Google 3D Tiles Key, press the button _Get it!_ ![](images/letters/j2.png) to get one. Note that a valid bank card number is needed to setup a billing account required to get the Google 3D Tiles Key. However your use of Google 3D Tiles in the Experimental stage will be free of charge bound by the [usage limits](https://developers.google.com/maps/documentation/tile/usage_limits).
+
+* Perform a quick test of **Blosm**. The addon GUI is located on the `Blosm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
 
 
 ## OpenStreetMap import from the server
