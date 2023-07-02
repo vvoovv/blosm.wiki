@@ -76,7 +76,7 @@ A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 
 * [GPX import](#gpx-import)
 
 ## Import of Google 3D cities
-Please read the dedicated [page | Import of Google 3D Cities].
+Please read the dedicated [[page | Import of Google 3D Cities]].
 
 ## OpenStreetMap import from the server
 ![](images/tool_shelf_osm_from_server.png)
