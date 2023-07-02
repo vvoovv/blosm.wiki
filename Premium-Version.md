@@ -72,6 +72,7 @@ A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
 * Perform a quick test of the **Blosm** addon. The addon GUI is located on the `osm` tab ![](images/letters/m.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Press the button _import_ ![](images/letters/o.png). In a few seconds a district in Manhattan should appear in Blender.
 
+
 ## Basic usage
 * [Import of Google 3D cities](#import-of-google-3d-cities)
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
@@ -79,6 +80,11 @@ A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 
 * [Terrain import](#terrain-import)
 * [Image overlay import](#image-overlay-import)
 * [GPX import](#gpx-import)
+
+
+## Import of Google 3D cities
+Please read the dedicated [[page | Import of Google 3D Cities]].
+
 
 ## OpenStreetMap import from the server
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/tool_shelf_osm_from_server_premium.png)
