@@ -213,10 +213,10 @@ Import OpenStreetMap data as described above. The imported scene can be exported
 If the option _Import for export_ isn't checked, the new addon core is used for the OpenStreetMap import. The result of the import in that case will differ from the one if the option _Enable experimental features_ is unchecked.
 
 ## Links and Contacts
-* [**blender-osm (premium)** addon](https://prochitecture.gumroad.com/l/blosm)
+* [**Blosm (premium)**](https://prochitecture.gumroad.com/l/blosm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [@prochitecture](https://www.facebook.com/prochitecture)
 * twitter: [@prochitecture](https://twitter.com/prochitecture)
 * blenderartists.org: [thread](https://blenderartists.org/forum/showthread.php?334508-Addon-blender-osm-OpenStreetMap-and-terrain-for-Blender)
 <br>post questions, nice renderings created with the addon and your experience with the addon
-* bugs and feature requests: [issues](https://github.com/vvoovv/blender-osm/issues)
+* bugs and feature requests: [issues](https://github.com/vvoovv/blosm/issues)
