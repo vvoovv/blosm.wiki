@@ -67,6 +67,16 @@ A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 
 
 * Perform a quick test of **Blosm**. The addon GUI is located on the `Blosm` tab ![](images/letters/j.png) of the right side panel of the Blender _3D View_ (see the [image](#openstreetmap-import-from-the-server) below). The panel is toggled with the `N` key. Simply press the button _import_ ![](images/letters/m.png). In a few seconds the old town of Leipzig in Germany should appear in Blender.
 
+## Basic usage
+* [Import of Google 3D cities]()
+* [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
+* [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
+* [Terrain import](#terrain-import)
+* [Image overlay import](#image-overlay-import)
+* [GPX import](#gpx-import)
+
+## Import of Google 3D cities
+Please read the dedicated [page | Import of Google 3D Cities].
 
 ## OpenStreetMap import from the server
 ![](images/tool_shelf_osm_from_server.png)
