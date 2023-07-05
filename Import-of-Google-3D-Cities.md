@@ -43,3 +43,7 @@ If checked, the imported 3D Tiles will be merged into a single Blender object, d
 
 **Relative to initial import** ![](images/letters/h.png)<br/>
 If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
+
+## FAQ
+**Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 403: Forbidden_. How to fix it?<br>
+**A**: Most likely you forgot to enable the Maps Tiles API as described [here](https://developers.google.com/maps/documentation/tile/cloud-setup#enabling-apis).
