@@ -2,7 +2,7 @@ A Blender scene is called georeferenced if it has custom properties _lat_ and _l
 
 The _lat_ and _lon_ correspond to the the origin of the Blender global coordinate system.
 
-Python module _transverse_mercator.py_ located in _blender-osm/util/transverse_mercator.py_ or [here](https://github.com/vvoovv/blender-terrain/blob/master/transverse_mercator.py) can be used to perform conversions between geographical coordinates and coordinates _x_ and _y_ in the Blender global coordinate system:
+Python module _transverse_mercator.py_ located in [blosm/util/transverse_mercator.py](https://github.com/vvoovv/blosm/blob/release/util/transverse_mercator.py) can be used to perform conversions between geographical coordinates and coordinates _x_ and _y_ in the Blender global coordinate system:
 
 	from transverse_mercator import TransverseMercator
 	
