@@ -62,6 +62,10 @@ It is also possible to replace materials in the selected objects with custom one
 
 ![](images/tools_replace_materials_custom.png)
 
+Your custom material should have an _Image Texture_ node with the label _BASE COLOR_ (case-sensitive!). In that case the image texture in that node will be set to the one of the original material.
+
+![](images/tools_replace_materials_base_color.png)
+
 
 ## FAQ
 **Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 403: Forbidden_. How to fix it?<br>
