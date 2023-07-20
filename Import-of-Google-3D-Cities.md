@@ -46,6 +46,12 @@ If checked, the imported 3D Tiles will be merged into a single Blender object, d
 **Relative to initial import** ![](images/letters/h.png)<br/>
 If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
 
+
+## Export and Custom Materials
+![](images/tools_replace_materials_export_ready.png)
+Materials applied to Google 3D Tiles after an import can't be export. You can automatically replace those materials with export-ready ones. Select Blender objects in question with Google 3D Tiles. The section _Tools_ appears at the bottom of the _Google 3D Tiles_ panel. Simply press the button _Replace Materials_ to get export-ready materials for the selected objects.
+
+
 ## FAQ
 **Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 403: Forbidden_. How to fix it?<br>
 **A**: Most likely you forgot to enable the Maps Tiles API as described [here](https://developers.google.com/maps/documentation/tile/cloud-setup#enabling-apis).
