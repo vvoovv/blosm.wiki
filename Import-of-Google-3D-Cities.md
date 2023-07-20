@@ -58,7 +58,7 @@ Two additional steps are required for an export. First, save you Blender file wi
 
 The texture images will be written to the folder _textures_ next to your Blender file. Finally, perform an export to a file next to your Blender file.
 
-It is also possible to replace materials in the selected objects with custom ones. Select the option _custom_ in the _Tools_ panel, your custom material in the _Material_ field and press the button _Replace Materials_.
+It is also possible to replace materials in the selected objects with custom ones. Select the option _custom_ in the _Tools_ panel, select your custom material in the _Material_ field and press the button _Replace Materials_.
 
 ![](images/tools_replace_materials_custom.png)
 
