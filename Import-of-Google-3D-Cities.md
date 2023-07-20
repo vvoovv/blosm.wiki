@@ -55,6 +55,7 @@ Materials applied to Google 3D Tiles after an import can't be exported. You can 
 Two additional steps are required for an export. First, save you Blender file with the imported Google 3D Tiles. Second, unpack all texture images: _Main menu_ -> _File_ -> _External Data_ -> _Unpack Resources_. In the popup-window select _Use files in current directory (create when necessary)_:
 
 ![](images/blender_unpack_all_options.png)
+
 The texture images will be written to the folder _textures_ next to your Blender file. Finally, perform an export to a file next to your Blender file.
 
 
