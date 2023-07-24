@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Import of Google's photorealistic 3D cities was made possible after the experimental release of Photorealistic 3D Tiles by Google via public 3D Tiles API. Photorealistic 3D Tiles are a seamless 3D mesh textured with high resolution imagery. The term _Google 3D Tiles_ will be used below in this documentation page. Google 3D Tiles can be used to visualize [over 2500 cities across 49 countries](https://developers.google.com/maps/coverage).
+Import of Google's photorealistic 3D cities was made possible after the experimental release of Photorealistic 3D Tiles by Google via public 3D Tiles API. Photorealistic 3D Tiles are a seamless 3D mesh textured with high resolution imagery. The term _Google 3D Tiles_ will be used below in this documentation page. Google 3D Tiles can be used to visualize [over 2500 cities across 49 countries](https://earth.google.com/web/@0.04318032,-0.21948713,-8.86749053a,22261460.54461666d,35y,0h,0t,0r/data=CjkSNxIgZDY1OGRjYWIzNjlhMTFlOGFjNmU2OWJjN2I2ZDI2Y2EiE2xheWVyXzNkY292ZXJfcGFuZWw).
 
 By using Google 3D Tiles you are bound by
 * [Google’s Terms of Service](http://www.google.com/intl/en/policies/terms)
