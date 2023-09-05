@@ -56,6 +56,9 @@ If checked, the current import will be made relative to the initial one instead 
 
 
 ## Export and Custom Materials
+
+Important note. It is strongly recommended to use the latest version of Blender (currently 3.6). There seemed to be a bug with the texture unpacking in the previous versions of Blender.
+
 ![](images/tools_replace_materials_export_ready.png)
 
 Materials applied to imported Google 3D Tiles can't be exported. You can automatically replace those materials with export-ready ones. Select Blender objects in question with Google 3D Tiles. The section _Tools_ appears at the bottom of the _Google 3D Tiles_ panel. Simply press the button _Replace Materials_ to get export-ready materials for the selected objects.
