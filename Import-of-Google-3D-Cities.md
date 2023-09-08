@@ -73,7 +73,7 @@ It is also possible to replace materials in the selected objects with custom one
 
 ![](images/tools_replace_materials_custom.png)
 
-Your custom material should have an _Image Texture_ node with the label _BASE COLOR_ (case-sensitive!). In that case the image texture in that node will be set to the one of the original material.
+Your custom material should have an _Image Texture_ node with the label _BASE COLOR_ (case-sensitive!). In that case the image texture from the original material will be set to that _Image Texture_ node in your custom material.
 
 ![](images/tools_replace_materials_base_color.png)
 
