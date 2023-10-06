@@ -81,3 +81,6 @@ Your custom material should have an _Image Texture_ node with the label _BASE CO
 ## FAQ
 **Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 403: Forbidden_. How to fix it?<br>
 **A**: Most likely you forgot to enable the Maps Tiles API as described [here](https://developers.google.com/maps/documentation/tile/cloud-setup#enabling-apis).
+
+**Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 404: Not Found_. How to fix it?<br>
+**A**: That kind of error occurs if something is wrong with your billing account at Google Cloud (e.g. invalid bank card). Please verify that everything was entered correctly in your billing account. See also [here](https://github.com/vvoovv/blosm/issues/363) and [here](https://github.com/vvoovv/blosm/issues/380).
