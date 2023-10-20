@@ -17,6 +17,10 @@ By using Google 3D Tiles you are bound by
 * [Google Maps Platform Terms of Service](https://cloud.google.com/maps-platform/terms)
 * [Google Privacy Policy](http://www.google.com/policies/privacy)
 
+Also review:
+* [Map Tiles API Policies](https://developers.google.com/maps/documentation/tile/policies)
+* Google Maps Platform: [Commonly asked questions about our recently launched Photorealistic 3D Tiles](https://cloud.google.com/blog/products/maps-platform/commonly-asked-questions-about-our-recently-launched-photorealistic-3d-tiles)
+
 ## Google 3D Tiles Key
 For using Google 3D Tiles you need a 3D Tiles Key. A valid bank card number is needed to setup a billing account required to get the 3D Tiles Key. However your use of Google 3D Tiles in the Experimental stage will be free of charge bound by the [usage limits](https://developers.google.com/maps/documentation/tile/usage_limits). Google's detailed instruction on getting the 3D Tiles Key can be found [here](https://developers.google.com/maps/documentation/tile/get-api-key).
 
