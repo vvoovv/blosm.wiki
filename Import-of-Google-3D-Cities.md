@@ -48,6 +48,7 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
+* Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
 * Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
 * Enjoy the imported photorealistic scene!
 
