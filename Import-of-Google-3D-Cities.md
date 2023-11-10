@@ -22,7 +22,7 @@ Also review:
 * Google Maps Platform: [Commonly asked questions about our recently launched Photorealistic 3D Tiles](https://cloud.google.com/blog/products/maps-platform/commonly-asked-questions-about-our-recently-launched-photorealistic-3d-tiles)
 
 ## Google 3D Tiles Key
-For using Google 3D Tiles you need a 3D Tiles Key. A valid bank card number is needed to setup a billing account required to get the 3D Tiles Key. However your use of Google 3D Tiles in the Preview stage will be free of charge bound by the [usage limits](https://developers.google.com/maps/documentation/tile/usage_limits). Google's detailed instruction on getting the 3D Tiles Key can be found [here](https://developers.google.com/maps/documentation/tile/get-api-key).
+For using Google 3D Tiles you need a 3D Tiles Key. A valid bank card number is needed to setup a billing account required to get the 3D Tiles Key. However each month you will get a free $200 credit from Google Maps Platform. Google's detailed instruction on getting the 3D Tiles Key can be found [here](https://developers.google.com/maps/documentation/tile/get-api-key).
 
 Don't forget to enable the Maps Tiles API as described [here](https://developers.google.com/maps/documentation/tile/cloud-setup#enabling-apis). Also, you shouldn't apply any restrictions to your 3D Tiles Key.
 
