@@ -34,7 +34,7 @@ Please be extremely careful with importing large areas and using higher levels o
 * Exceeding your quote at Google Cloud
 * A huge number of triangles in the resulting mesh. For example, the central part of Amsterdam with the size 2.3x1.5 km imported with the level of details _building with details_ contains more then 2.5 million triangles. It is composed of more than 500 3D Tiles which takes a considerable time to download and import.
 
-Also note, that Google Cloud return a significant number of 3D Tiles beyond the requested area of interest.
+Also note, that Google Cloud returns a significant number of 3D Tiles beyond the requested area of interest.
 
 That's why we recommend starting from a small area, say 1x1 km and the level of details set to _groups of buildings_ or _separate buildings_.
 
