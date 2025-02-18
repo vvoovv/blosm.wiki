@@ -63,7 +63,7 @@ If checked, the current import will be made relative to the initial one instead 
 
 ## Export and Custom Materials
 
-Important note. It is strongly recommended to use the latest version of Blender (currently 3.6). There seemed to be a bug with the texture unpacking in the previous versions of Blender.
+Important note. It is strongly recommended to use the latest version of Blender (currently 4.3.2). There seemed to be a bug with the texture unpacking in the previous versions of Blender.
 
 ![](images/tools_replace_materials_export_ready.png)
 
