@@ -2,10 +2,10 @@
 
 Two helper scripts for working with multipolygons in **JOSM**:
 
-- **`josm_complete_multipolygon_members.py`**  
+- [josm_complete_multipolygon_members.py](https://github.com/vvoovv/blosm/blob/release/script/josm_complete_multipolygon_members.py)  
   Downloads and adds missing members (inner/outer ways) of tagged multipolygon relations to the **current JOSM layer**.
 
-- **`josm_select_touching_polygons.py`**  
+- [josm_select_touching_polygons.py](https://github.com/vvoovv/blosm/blob/release/script/josm_select_touching_polygons.py)
   Detects and selects inner rings that **touch each other** or **touch the outer ring**.
 
 ---
