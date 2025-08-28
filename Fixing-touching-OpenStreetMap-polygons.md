@@ -68,9 +68,20 @@ JOSM will select the problematic inner ways (only objects present in the active 
 ---
 
 ### Step 4 — Fix in JOSM
-- **Detouch** polygons by moving vertices so inners no longer share nodes with other inners or the outer ring.  
-- **Merge** polygons if they actually represent one feature (select both ways → **Tools → Combine Way**).  
-- Run JOSM **Validation** (`Shift+V`) to confirm the geometry is clean.
+
+One way to resolve the problem of touching polygons is to **detouch** them:
+
+1. Select one of the affected polygons **together with the shared node**. Make sure nothing else is selected.
+<img width="185" height="218" alt="image" src="https://github.com/user-attachments/assets/cabfad07-1b7c-46f6-afd2-f74965974e0b" />
+
+2. Go to **Main menu → Tools → Disconnect node from way**.  
+3. The selected polygon will get a new edges instead of 2 edges that shared the node in question.
+<img width="152" height="187" alt="image" src="https://github.com/user-attachments/assets/4db8b986-bc7f-4e07-9678-0051f181e20c" />
+
+
+4. Grab the **middle of this new edge** and drag it slightly back toward the position of the former shared node.  
+
+→ This operation separates the polygons so they no longer share the same node.
 
 ---
 
@@ -85,4 +96,4 @@ JOSM will select the problematic inner ways (only objects present in the active 
    ```bash
    python josm_select_touching_polygons.py --tag natural=wood --osm-file myarea.osm
    ```
-4. Fix by detouching or merging; validate in JOSM.
+4. Fix by detouching
