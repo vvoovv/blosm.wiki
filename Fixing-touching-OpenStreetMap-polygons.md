@@ -32,7 +32,7 @@ You can use either source below:
    - **File → Download from OSM**, then **File → Save As…** (e.g., `myarea.osm`).
 
 2. **From the Blosm Blender addon**
-   - When importing with Blosm, an `.osm` file is written.  
+   - When importing with Blosm, an `.osm` file is written to the folder set in the option `Directory to store downloaded OpenStreetMap and terrain files` in the addon preferences.  
    - The file name corresponds to the **imported object’s name** in Blender.  
    - Locate that file and use it as the script input.
 
