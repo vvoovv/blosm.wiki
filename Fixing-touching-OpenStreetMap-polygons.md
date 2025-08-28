@@ -83,6 +83,10 @@ One way to resolve the problem of touching polygons is to **detouch** them:
 
 → This operation separates the polygons so they no longer share the same node.
 
+5. In JOSM, **save** the layer again (e.g., overwrite `myarea.osm`).
+
+6. Run the script `josm_select_touching_polygons.py`again to select remaining touching polygons.
+
 ### Step 5 — Upload fixes to OpenStreetMap
 
 1. After making and validating your changes, go to **File → Upload data**.  
