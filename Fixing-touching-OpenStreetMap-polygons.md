@@ -83,6 +83,14 @@ One way to resolve the problem of touching polygons is to **detouch** them:
 
 → This operation separates the polygons so they no longer share the same node.
 
+### Step 5 — Upload fixes to OpenStreetMap
+
+1. After making and validating your changes, go to **File → Upload data**.  
+2. Enter a clear changeset comment describing your fix (e.g., *“Detouched inner polygons in multipolygon forest relation”*).  
+3. Upload the changes to the OSM database.  
+
+⚠️ **Warning:** If someone else has edited the same area since you downloaded it, you may encounter **upload conflicts**. In that case, JOSM will prompt you to resolve the conflicts manually before the upload can proceed.
+
 ---
 
 ## Summary (Quick Reference)
@@ -97,3 +105,5 @@ One way to resolve the problem of touching polygons is to **detouch** them:
    python josm_select_touching_polygons.py --tag natural=wood --osm-file myarea.osm
    ```
 4. Fix by detouching
+
+5. Upload your fix back to the OSM database
