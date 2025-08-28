@@ -72,7 +72,7 @@ JOSM will select the problematic inner ways (only objects present in the active 
 One way to resolve the problem of touching polygons is to **detouch** them:
 
 1. Select one of the affected polygons **together with the shared node**. Make sure nothing else is selected.
-<img width="185" height="218" alt="image" src="https://github.com/user-attachments/assets/cabfad07-1b7c-46f6-afd2-f74965974e0b" />
+<img width="143" height="188" alt="image" src="https://github.com/user-attachments/assets/9938c277-b147-48b5-9fc7-cfff401a925f" />
 
 2. Go to **Main menu → Tools → Disconnect node from way**.  
 3. The selected polygon will get a new edges instead of 2 edges that shared the node in question.
