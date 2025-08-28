@@ -1,4 +1,3 @@
-# JOSM Multipolygon Validation Tools
 
 Two helper scripts for working with multipolygons in **JOSM**:
 
