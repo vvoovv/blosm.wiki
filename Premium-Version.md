@@ -4,7 +4,7 @@
 * [Introduction](#introduction)
 * [Video tutorial](#video-tutorial)
 * [Installation](#installation)
-* [Import of Google 3D cities](#import-of-google-3d-cities)
+* [Import of 3D Cities in 3D Tiles Format](#import-of-3d-cities-in-3d-tiles-format))
 * [OpenStreetMap import from the server](#openstreetmap-import-from-the-server)
 * [OpenStreetMap Import from a local file](#openstreetmap-import-from-a-local-file)
 * [Import of forests and single trees](#import-of-forests-and-single-trees)
@@ -83,8 +83,12 @@ A Google 3D Tiles Key is required to import Google 3D cities. Enter your Google 
 * [GPX import](#gpx-import)
 
 
-## Import of Google 3D cities
-Please read the dedicated [[page | Import of Google 3D Cities]].
+## Import of 3D Cities in 3D Tiles Format
+Blosm supports importing 3D city models in the open 3D Tiles format widely used for streaming large-scale 3D environments. Many cities are available in 3D Tiles format from Google, while some municipalities and regional authorities also publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found [here](https://github.com/vvoovv/blosm/wiki/Data-sets-with-OGC-3D-Tiles).
+
+For detailed instructions on importing 3D Tiles into Blender, refer to the following pages:
+* [Import of Google 3D Tiles](https://github.com/vvoovv/blosm/wiki/Import-of-Google-3D-Cities)
+* [Import of 3D Tiles from Other Providers](https://github.com/vvoovv/blosm/wiki/Import-of-3D-Tiles)
 
 
 ## OpenStreetMap import from the server
