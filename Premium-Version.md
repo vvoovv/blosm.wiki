@@ -18,9 +18,10 @@
 * [Links and Contacts](#links-and-contacts)
 
 ## Introduction
-This page contains documentation for the premium version of the **Blosm** addon for Blender, formerly known as Blender-OSM.
+This page contains documentation for the Pro version of the **Blosm** addon for Blender, formerly known as Blender-OSM.
 
-In addition to the [[features | Documentation#introduction]] of base version the premium version provides:
+In addition to the [[features | Documentation#introduction]] of base version the Pro version offers:
+* One-click baking of multiple textures into a single texture for 3D Tiles
 * Import of buildings from OpenStreetMap with default materials, tileable building textures and UV-mapping applied.
 * Default materials and textures to mimic lit windows for a late evening setting
 * Import of forests and single trees as 3D objects
@@ -46,7 +47,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
 [Buy](https://prochitecture.gumroad.com/l/blosm) the addon at [gumroad.com](https://prochitecture.gumroad.com/l/blosm). Please download the following two zip-archives **separately** to avoid problems with the addon installation:
-* _blosm_2.7.10_premium.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
+* _blosm_2.7.20_premium.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 * _assets.zip_. Unpack it to some location at your hard drive. It contains default materials and textures, material templates, custom setup scripts. It will be referred to as _asset pack_. 
 
 Install the addon via the usual Blender way:
@@ -58,7 +59,7 @@ Install the addon via the usual Blender way:
     * Press _Remove_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/e.png) button
     * Restart Blender
 * _Edit → Preferences... → Add-ons ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png) → Install..._ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/a.png)
-* Find the file _blosm_2.7.10_premium.zip_ in your file system and press _Install Add-on from File..._ button
+* Find the file _blosm_2.7.20_premium.zip_ in your file system and press _Install Add-on from File..._ button
 * Enable the addon by checking the _Enable Add-on_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png)
 * Set a directory to store downloaded OpenStreetMap, terrain, satellite imagery and web map files by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * It's recommended to set the directory with the content of the asset pack supplied with the addon. Set it by pressing the button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/g.png). Choose the top-level directory where the files _building_materials.blend_ and _vegetation.blend_ are located. It's possible to override that setting in the addon GUI.
@@ -98,7 +99,7 @@ For detailed instructions on importing 3D Tiles into Blender, refer to the follo
 
 Before proceeding to import, note that the addon has 3 modes of operation set by the toggle button ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/r.png):
 * _3D realistic_ (the default mode): buildings are imported with textures; satellite imagery and web maps can be projected on a terrain.
-* _3D simple_: this mode turns the premium version into base one. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object.
+* _3D simple_: this mode turns the Pro version into base one. Please refer to the [[documentation | Documentation]] of the base version of the addon. In particular, toggle this mode to import roads and paths as Blender curves with a profile object.
 * _2D_: this mode is also from the base version of the addon. Please refer to the [[documentation | Documentation]] of the base version of the addon.
 
 Follow the steps below to import textured buildings in the _3D realistic_ mode:
@@ -239,7 +240,7 @@ Import OpenStreetMap data as described above. The imported scene can be exported
 If the option _Import for export_ isn't checked, the new addon core is used for the OpenStreetMap import. The result of the import in that case will differ from the one if the option _Enable experimental features_ is unchecked.
 
 ## Links and Contacts
-* [**Blosm (premium)**](https://prochitecture.gumroad.com/l/blosm)
+* [**Blosm (Pro)**](https://prochitecture.gumroad.com/l/blosm)
 * e-mail: [prokitektura+support@gmail.com](mailto:prokitektura+support@gmail.com)
 * facebook: [@prochitecture](https://www.facebook.com/prochitecture)
 * twitter: [@prochitecture](https://twitter.com/prochitecture)
