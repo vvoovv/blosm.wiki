@@ -6,6 +6,7 @@
 * [Basic Usage](#basic-usage)
 * [Import Settings](#import-settings)
 * [Export and Custom Materials](#export-and-custom-materials)
+* [Baking into a Single Texture (available only in the Pro version)](#baking-into-a-single-texture-available-only-in-the-pro-version)
 * [FAQ](#faq)
 
 ## Introduction
