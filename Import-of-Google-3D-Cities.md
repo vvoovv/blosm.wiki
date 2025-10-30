@@ -86,6 +86,35 @@ Your custom material should have an _Image Texture_ node with the label _BASE CO
 ![](images/tools_replace_materials_base_color.png)
 
 
+## Baking into a Single Texture (available only in the Pro version)
+
+A typical 3D Tiles import creates many separate textures. Blosm provides a convenient one-click feature to bake all these textures into a single image. This functionality is available only in the [Pro version](https://prochitecture.gumroad.com/l/blosm)
+.
+Because baking can take some time, it’s recommended to perform it in a separate instance of Blender.
+
+Select one or more Blender objects created during the 3D Tiles import.
+The baking options will appear in the Tools section at the bottom of the 3D Tiles panel.
+
+Set the desired texture size.
+
+Keep the option “Replace active” disabled if you don’t want to replace the currently active Blender object with the baked result.
+
+Click the Bake button.
+Depending on your scene complexity and the chosen texture size, the process may take a while. A confirmation message will appear once baking is complete.
+
+The baked texture is stored directly in your Blender file.
+
+No additional steps are needed when exporting to glTF.
+
+However, for exports to FBX or OBJ formats, the baked texture image must be saved to disk:
+* Save your Blender file that contains the imported 3D Tiles.
+* Open the _Image Editor_ in Blender.
+* In the top bar, find the baked texture in the image list. Its name starts with the active object’s name and ends with either _Bake Emit_ or _Bake Diffuse_.
+* Press `Shift` + `Alt` + `S` to open the save dialog. Make sure _Relative Path_ is checked, then save the image next to your Blender file.
+
+After that, your Blender object with the baked texture can be safely exported.
+
+
 ## FAQ
 **Q**: I am getting the error _Unable to process the root URI of the 3D Tiles: HTTP Error 403: Forbidden_. How to fix it?<br>
 **A**: Most likely you forgot to enable the Maps Tiles API as described [here](https://developers.google.com/maps/documentation/tile/cloud-setup#enabling-apis).
