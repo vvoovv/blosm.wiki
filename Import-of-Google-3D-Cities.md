@@ -94,8 +94,7 @@ Because baking can take some time, it’s recommended to perform it in a separat
 
 <img alt="image" src="https://github.com/user-attachments/assets/4ed8edcd-9535-4158-b416-9793a2adf291" />
 
-Select one or more Blender objects created during the 3D Tiles import.
-The baking options will appear in the Tools section at the bottom of the 3D Tiles panel.
+Select one or more Blender objects created during the 3D Tiles import. The baking options will appear in the Tools section at the bottom of the 3D Tiles panel.
 
 Set the desired texture size.
 
