@@ -110,10 +110,10 @@ No additional steps are needed when exporting to glTF.
 However, for exports to FBX or OBJ formats, the baked texture image must be saved to disk:
 * Save your Blender file that contains the imported 3D Tiles.
 * Open the _Image Editor_ in Blender.
-* In the top bar, find the baked texture in the image list. Its name starts with the active object’s name and ends with either _Bake Emit_ or _Bake Diffuse_.
+* In the top bar, find the baked texture in the image list. Its name starts with the active object’s name and ends with either _Bake Emit_ or _Bake Diffuse_. For example, if the active object is named _3D Tiles_, the baked image will be named _3D Tiles Bake Emit_ or _3D Tiles Bake Diffuse_.
 * Press `Shift` + `Alt` + `S` to open the save dialog. Make sure _Relative Path_ is checked, then save the image next to your Blender file.
 
-After that, your Blender object with the baked texture can be safely exported.
+After that, your Blender object with the baked texture can be safely exported. It’s recommended to export it next to your Blender file and the baked texture file.
 
 
 ## FAQ
