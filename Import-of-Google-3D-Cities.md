@@ -6,7 +6,7 @@
 * [Basic Usage](#basic-usage)
 * [Import Settings](#import-settings)
 * [Export and Custom Materials](#export-and-custom-materials)
-* [Baking into a Single Texture (available only in the Pro version)](#baking-into-a-single-texture-available-only-in-the-pro-version)
+* [Baking into a Single Texture (only in the Pro version)](#baking-into-a-single-texture-only-in-the-pro-version)
 * [FAQ](#faq)
 
 ## Introduction
@@ -86,7 +86,7 @@ Your custom material should have an _Image Texture_ node with the label _BASE CO
 
 ![](images/tools_replace_materials_base_color.png)
 
-## Baking into a Single Texture (available only in the Pro version)
+## Baking into a Single Texture (only in the Pro version)
 
 A typical 3D Tiles import creates many separate textures. Blosm provides a convenient one-click feature to bake all these textures into a single image. This functionality is available only in the [Pro version](https://prochitecture.gumroad.com/l/blosm).
 
