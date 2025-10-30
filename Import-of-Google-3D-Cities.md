@@ -102,7 +102,7 @@ Set the desired texture size.
 
 Keep the option “Replace active” disabled if you don’t want to replace the currently active Blender object with the baked result.
 
-Click the `Bake` button.
+Click the _Bake_ button.
 Depending on your scene complexity and the chosen texture size, the process may take a while. A confirmation message will appear once baking is complete.
 
 The baked texture is stored directly in your Blender file.
