@@ -85,12 +85,13 @@ Your custom material should have an _Image Texture_ node with the label _BASE CO
 
 ![](images/tools_replace_materials_base_color.png)
 
-
 ## Baking into a Single Texture (available only in the Pro version)
 
-A typical 3D Tiles import creates many separate textures. Blosm provides a convenient one-click feature to bake all these textures into a single image. This functionality is available only in the [Pro version](https://prochitecture.gumroad.com/l/blosm)
-.
+A typical 3D Tiles import creates many separate textures. Blosm provides a convenient one-click feature to bake all these textures into a single image. This functionality is available only in the [Pro version](https://prochitecture.gumroad.com/l/blosm).
+
 Because baking can take some time, it’s recommended to perform it in a separate instance of Blender.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4ed8edcd-9535-4158-b416-9793a2adf291" />
 
 Select one or more Blender objects created during the 3D Tiles import.
 The baking options will appear in the Tools section at the bottom of the 3D Tiles panel.
