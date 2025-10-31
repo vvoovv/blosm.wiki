@@ -45,7 +45,7 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 <img alt="image" src="https://github.com/user-attachments/assets/cec9ee8d-8778-4934-8e92-5e0d672c53f1" />
 
 * The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
-* Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
+* Set the value of the drop-down list ![](images/letters/c.png) to _3D Tiles_.
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
 * Ensure that the property _Source_ is set to _Google_ [](images/letters/e.png) 
