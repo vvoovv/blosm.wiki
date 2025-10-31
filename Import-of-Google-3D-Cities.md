@@ -42,12 +42,13 @@ That's why we recommend starting from a small area, say 1x1 km and the level of 
 Note that the lowest level of details is _whole city_ and the highest one is _buildings with more details_.
 
 ## Basic Usage
-![](images/google_3d_tiles/tool_shelf.png)
+<img alt="image" src="https://github.com/user-attachments/assets/cec9ee8d-8778-4934-8e92-5e0d672c53f1" />
 
 * The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
 * Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
+* Ensure that the property _Source_ is set to _Google_ [](images/letters/e.png) 
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
 * Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
