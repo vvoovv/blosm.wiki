@@ -81,7 +81,7 @@ Blosm supports importing 3D city models in the open 3D Tiles format widely used 
 
 For detailed instructions on importing 3D Tiles into Blender, refer to the following pages:
 * [Import of Google 3D Tiles](https://github.com/vvoovv/blosm/wiki/Import-of-Google-3D-Cities)
-* [Import of 3D Tiles from Other Providers](https://github.com/vvoovv/blosm/wiki/Import-of-3D-Tiles)
+* [Import of 3D Tiles from other providers](https://github.com/vvoovv/blosm/wiki/Import-of-3D-Tiles)
 
 ## OpenStreetMap import from the server
 ![](images/tool_shelf_osm_from_server.png)
