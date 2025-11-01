@@ -51,7 +51,7 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 * Ensure that the property _Source_ is set to _Google_ ![](images/letters/e.png).
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
-* Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
+* Press the button _import_ ![](images/letters/d.png) to start download and import of Google 3D Tiles.
 * Enjoy the imported photorealistic scene!
 
 ## Import Settings
