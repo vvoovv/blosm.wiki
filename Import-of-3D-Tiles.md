@@ -20,7 +20,7 @@ That's why we recommend starting from a small area, say 1x1 km and the default v
 * Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
-* Paste a root URL to the field ![](images/letters/f.png)`
+* Paste a root URL to the field ![](images/letters/f.png).
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
 * Press the button _import_ ![](images/letters/d.png) to start download and import of 3D Tiles.
