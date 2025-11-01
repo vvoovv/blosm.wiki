@@ -23,7 +23,7 @@ That's why we recommend starting from a small area, say 1x1 km and the default v
 * Paste a root URL to the field ![](images/letters/b.png)`
 * Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
-* Press the button _import_ ![](images/letters/e.png) to start download and import of 3D Tiles.
+* Press the button _import_ ![](images/letters/d.png) to start download and import of 3D Tiles.
 * Enjoy the imported photorealistic scene!
 
 
