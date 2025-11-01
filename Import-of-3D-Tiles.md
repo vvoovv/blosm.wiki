@@ -18,6 +18,7 @@ That's why we recommend starting from a small area, say 1x1 km and the default v
 
 * The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
 * Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
+* Set the property _Source_ ![](images/letters/e.png) to _Custom_.
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
 * Paste a root URL to the field ![](images/letters/f.png).
