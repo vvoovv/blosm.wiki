@@ -1,5 +1,7 @@
 Propose a data set with OGC 3D Tiles [here](https://github.com/vvoovv/blosm/issues/498).
 
+Refer to the [documentation](Import-of-3D-Tiles) on how to import a 3D Tiles data set. 
+
 | Data set | Country | Data Provider | License | 3D Format | View | Root URL |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | Helsinki | Finland | City of Helsinki | | b3dm | [link](https://viewer.geofox.ai/?tileset=https://kartta.hel.fi/3d/b3dm_2017_2/tileset.json) | [link](https://kartta.hel.fi/3d/b3dm_2017_2/tileset.json)  |
