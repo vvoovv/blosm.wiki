@@ -28,3 +28,66 @@ That's why we recommend starting from a small area, say 1x1 km and the default v
 * Enjoy the imported photorealistic scene!
 
 
+## Import Settings
+
+**Join 3D Tiles objects** ![](images/letters/h.png)<br/>
+If checked, the imported 3D Tiles will be merged into a single Blender object, double vertices will be deleted. Otherwise each 3D Tile will be preserved as as a separate Blender object.
+
+**Relative to initial import** ![](images/letters/i.png)<br/>
+If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
+
+
+## Export and Custom Materials
+
+Important note. It is strongly recommended to use the latest version of Blender. There seemed to be a bug with the texture unpacking in the previous versions of Blender (before the version 4.3.2).
+
+![](images/tools_replace_materials_export_ready.png)
+
+Materials applied to imported Google 3D Tiles can't be exported. You can automatically replace those materials with export-ready ones. Select Blender objects in question with Google 3D Tiles. The section _Tools_ appears at the bottom of the _3D Tiles_ panel. Simply press the button _Replace Materials_ to get export-ready materials for the selected objects.
+
+Two additional steps are required for an export. First, save you Blender file with the imported Google 3D Tiles. Second, unpack all texture images: _Main menu_ -> _File_ -> _External Data_ -> _Unpack Resources_. In the popup-window select _Use files in current directory (create when necessary)_:
+
+![](images/blender_unpack_all_options.png)
+
+The texture images will be written to the folder _textures_ next to your Blender file. Finally, perform an export to a file next to your Blender file.
+
+It is also possible to replace materials in the selected objects with custom ones. Select the option _custom_ in the _Tools_ panel, select your custom material in the _Material_ field and press the button _Replace Materials_.
+
+![](images/tools_replace_materials_custom.png)
+
+Your custom material should have an _Image Texture_ node with the label _BASE COLOR_ (case-sensitive!). In that case the image texture from the original material will be set to that _Image Texture_ node in your custom material.
+
+![](images/tools_replace_materials_base_color.png)
+
+## Baking into a Single Texture (only in the Pro version)
+
+<img src="https://github.com/user-attachments/assets/df8ef52d-0670-4704-84ab-83ced48fe83a" />
+
+A typical 3D Tiles import creates many separate textures. Blosm provides a convenient one-click feature to bake all these textures into a single image. This functionality is available only in the [Pro version](https://prochitecture.gumroad.com/l/blosm).
+
+Because baking can take some time, it’s recommended to perform it in a separate instance of Blender.
+
+Select one or more Blender objects created during the 3D Tiles import. The baking options will appear in the Tools section at the bottom of the 3D Tiles panel.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4ed8edcd-9535-4158-b416-9793a2adf291" />
+
+Set the desired texture size.
+
+Keep the option “Replace active” disabled if you don’t want to replace the currently active Blender object with the baked result.
+
+Click the _Bake_ button.
+Depending on your scene complexity and the chosen texture size, the process may take a while. A confirmation message will appear once baking is complete.
+
+The baked texture is stored directly in your Blender file.
+
+No additional steps are needed when exporting to glTF.
+
+However, for exports to FBX or OBJ formats, the baked texture image must be saved to disk:
+* Save your Blender file that contains the imported 3D Tiles.
+* Open the _Image Editor_ in Blender.
+* In the top bar, find the baked texture in the image list. Its name starts with the active object’s name and ends with either _Bake Emit_ or _Bake Diffuse_. For example, if the active object is named _3D Tiles_, the baked image will be named _3D Tiles Bake Emit_ or _3D Tiles Bake Diffuse_.
+* Press `Shift` + `Alt` + `S` to open the save dialog. Make sure _Relative Path_ is checked, then save the image next to your Blender file.
+
+After that, your Blender object with the baked texture can be safely exported. It’s recommended to export it next to your Blender file and the baked texture file.
+
+
