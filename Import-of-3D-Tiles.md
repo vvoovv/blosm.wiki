@@ -72,7 +72,7 @@ It is also possible to replace materials with your own custom ones:
 * Choose your custom material in the _Material_ property.  
 * Press _Replace Materials_.
 
-![](images/tools_replace_materials_custom.png)
+    ![](images/tools_replace_materials_custom.png)
 
 Your custom material must include an _Image Texture_ node labeled _BASE COLOR_ (case-sensitive).  
 The texture from the original material will automatically be linked to this node.
