@@ -58,10 +58,10 @@ Materials applied to imported 3D Tiles cannot be exported directly. You can auto
 Before exporting, perform two additional steps:
 * Save your Blender file containing the imported 3D Tiles.  
 * Unpack all texture images via:  
-   _Main menu_ → _File_ → _External Data_ → _Unpack Resources_.  
-   In the popup window, choose _Use files in current directory (create when necessary)_:
+    _Main menu_ → _File_ → _External Data_ → _Unpack Resources_.  
+    In the popup window, choose _Use files in current directory (create when necessary)_:
 
-![](images/blender_unpack_all_options.png)
+    ![](images/blender_unpack_all_options.png)
 
 The textures will be saved to a _textures_ folder next to your Blender file.  
 Finally, export your scene to a file located next to your Blender file.
