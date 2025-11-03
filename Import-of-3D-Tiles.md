@@ -11,9 +11,6 @@ The import process for **Google 3D Cities** in the 3D Tiles format is described 
 * [Baking into a Single Texture (only in the Pro version)](#baking-into-a-single-texture-only-in-the-pro-version)
 
 ## Introduction
-
-Blosm supports importing 3D city models in the open 3D Tiles format widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). A URL from the last column _Root URL_ will be required for an import.
-
 Blosm supports importing 3D city models in the open 3D Tiles format, which is widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). You’ll need a URL from the last column _Root URL_ to perform an import.
 
 ## Warning
