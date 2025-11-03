@@ -25,7 +25,7 @@ For best results, start with a small area (for example, 1×1 km) and the default
 <img alt="image" src="https://github.com/user-attachments/assets/78f34e74-2e06-43c3-b381-d8d70a8cecbd" />
 
 * The addon panel is located under the _Blosm_ tab in the right-side panel of Blender’s _3D View_. You can toggle it using the `N` key.
-* Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
+* Set the value of the drop-down list ![](images/letters/c.png) to _3D Tiles_.
 * Set the _Source_ property ![](images/letters/e.png) to _Custom_.
 * Press the _select_ button ![](images/letters/a.png) to choose the map extent for your area of interest. A browser window will open with a special map page. Follow the on-screen instructions. Ensure that the selected area lies within the boundaries of the data set specified later via the root URL. At the end of this step, a string of coordinates will be copied to your clipboard. Return to Blender.
 * Press the _paste_ button ![](images/letters/b.png) to paste your selected area coordinates.
