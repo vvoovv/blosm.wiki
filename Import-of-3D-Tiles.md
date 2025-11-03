@@ -11,7 +11,7 @@ The import process for **Google 3D Cities** in the 3D Tiles format is described 
 * [Baking into a Single Texture (only in the Pro version)](#baking-into-a-single-texture-only-in-the-pro-version)
 
 ## Introduction
-Blosm supports importing 3D city models in the open 3D Tiles format, which is widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). You’ll need a URL from the last column _Root URL_ to perform an import.
+Blosm supports importing 3D city models in the open 3D Tiles format, which is widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). You’ll need a URL from the last column (_Root URL_) to perform an import.
 
 ## Warning
 Please be cautious when importing large areas or using a small value for the _Geometric error_ parameter (see below). Doing so may result in:
@@ -24,25 +24,25 @@ For best results, start with a small area (for example, 1×1 km) and the default
 ## Basic Usage
 <img alt="image" src="https://github.com/user-attachments/assets/78f34e74-2e06-43c3-b381-d8d70a8cecbd" />
 
-* The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
+* The addon panel is located under the _Blosm_ tab in the right-side panel of Blender’s _3D View_. You can toggle it using the `N` key.
 * Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
-* Set the property _Source_ ![](images/letters/e.png) to _Custom_.
-* Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. Note that the selected area must be within the border of the data set specified in the later step via the root URL. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
-* Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
-* Paste a root URL to the field ![](images/letters/f.png). The root URL is provided in the last column _Root URL_ of the [table](Data-sets-with-OGC-3D-Tiles) with publicly available 3D Tiles datasets.
-* Select a desired level of details by setting the parameter _Geometric error_ ![](images/letters/g.png) after reading the [warning](#warning) above. The smaller the geometric error, the more detailed the imported scene will be. Start with the default value (_30_) of this parameter, then try dividing the current value of the geometric error by two to get a more detailed scene. Unfortunately it isn't possible to simplify this setting since different 3D Tiles data sets use different scale of the geometric error.
-* Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
-* Press the button _import_ ![](images/letters/d.png) to start download and import of 3D Tiles.
-* Enjoy the imported photorealistic scene!
+* Set the _Source_ property ![](images/letters/e.png) to _Custom_.
+* Press the _select_ button ![](images/letters/a.png) to choose the map extent for your area of interest. A browser window will open with a special map page. Follow the on-screen instructions. Ensure that the selected area lies within the boundaries of the data set specified later via the root URL. At the end of this step, a string of coordinates will be copied to your clipboard. Return to Blender.
+* Press the _paste_ button ![](images/letters/b.png) to paste your selected area coordinates.
+* Paste the root URL into the field ![](images/letters/f.png). The root URL is listed in the last column (_Root URL_) of the dataset [table](Data-sets-with-OGC-3D-Tiles).
+* Adjust the desired level of detail using the _Geometric error_ parameter ![](images/letters/g.png). Read the [warning](#warning) above first. The smaller the geometric error, the more detailed the imported scene will be. Start with the default value (_30_), then try halving it for higher detail. Note that different 3D Tiles datasets use different geometric error scales, so some experimentation may be needed.
+* Set _Viewport Shading_ to _Material Preview_ or _Rendered_ to view textured scenes. This option is located at the top of Blender’s 3D View, as shown in the [screenshot](images/viewport_shading.png).
+* Press the _import_ button ![](images/letters/d.png) to start downloading and importing the 3D Tiles.
+* Enjoy your imported photorealistic scene!
 
 
 ## Import Settings
 
 **Join 3D Tiles objects** ![](images/letters/h.png)<br/>
-If checked, the imported 3D Tiles will be merged into a single Blender object, double vertices will be deleted. Otherwise each 3D Tile will be preserved as as a separate Blender object.
+If enabled, all imported 3D Tiles are merged into a single Blender object, and duplicate vertices are removed. If disabled, each 3D Tile remains a separate Blender object.
 
 **Relative to initial import** ![](images/letters/i.png)<br/>
-If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
+If enabled, the current import is positioned relative to the first import performed with Blosm (rather than Blender’s world origin). If disabled, previous imports are ignored, and the new import is positioned relative to Blender’s zero point.
 
 
 ## Export and Custom Materials
