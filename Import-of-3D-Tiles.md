@@ -47,23 +47,35 @@ If enabled, the current import is positioned relative to the first import perfor
 
 ## Export and Custom Materials
 
-Important note. It is strongly recommended to use the latest version of Blender. There seemed to be a bug with the texture unpacking in the previous versions of Blender (before the version 4.3.2).
+Important. It is strongly recommended to use the latest version of Blender. Older versions (before 4.3.2) contained a bug affecting texture unpacking.
 
 ![](images/tools_replace_materials_export_ready.png)
 
-Materials applied to imported Google 3D Tiles can't be exported. You can automatically replace those materials with export-ready ones. Select Blender objects in question with Google 3D Tiles. The section _Tools_ appears at the bottom of the _3D Tiles_ panel. Simply press the button _Replace Materials_ to get export-ready materials for the selected objects.
+Materials applied to imported 3D Tiles cannot be exported directly. You can automatically replace these materials with export-ready ones:
+* Select the Blender objects containing 3D Tiles. The _Tools_ section will appear at the bottom of the _3D Tiles_ panel.  
+* Click the _Replace Materials_ button to generate export-ready materials for the selected objects.
 
-Two additional steps are required for an export. First, save you Blender file with the imported Google 3D Tiles. Second, unpack all texture images: _Main menu_ -> _File_ -> _External Data_ -> _Unpack Resources_. In the popup-window select _Use files in current directory (create when necessary)_:
+Before exporting, perform two additional steps:
+* Save your Blender file containing the imported 3D Tiles.  
+* Unpack all texture images via:  
+   _Main menu_ → _File_ → _External Data_ → _Unpack Resources_.  
+   In the popup window, choose _Use files in current directory (create when necessary)_:
 
 ![](images/blender_unpack_all_options.png)
 
-The texture images will be written to the folder _textures_ next to your Blender file. Finally, perform an export to a file next to your Blender file.
+The textures will be saved to a _textures_ folder next to your Blender file.  
+Finally, export your scene to a file located next to your Blender file.
 
-It is also possible to replace materials in the selected objects with custom ones. Select the option _custom_ in the _Tools_ panel, select your custom material in the _Material_ field and press the button _Replace Materials_.
+It is also possible to replace materials with your own custom ones:
+
+* In the _Tools_ panel, select the _custom_ option.  
+* Choose your custom material in the _Material_ property.  
+* Press _Replace Materials_.
 
 ![](images/tools_replace_materials_custom.png)
 
-Your custom material should have an _Image Texture_ node with the label _BASE COLOR_ (case-sensitive!). In that case the image texture from the original material will be set to that _Image Texture_ node in your custom material.
+Your custom material must include an _Image Texture_ node labeled _BASE COLOR_ (case-sensitive).  
+The texture from the original material will automatically be linked to this node.
 
 ![](images/tools_replace_materials_base_color.png)
 
