@@ -1,7 +1,7 @@
 <img width="884" height="603" alt="image" src="https://github.com/user-attachments/assets/70dee68c-0273-43bc-bea0-27ad387fc9f3" />
 
 This section describes how to import 3D Tiles from providers other than Google.  
-The import process for **Google 3D Cities** in the 3D Tiles format is described [here](Import-of-Google-3D-Cities).
+The import process for Google 3D Cities in the 3D Tiles format is described [here](Import-of-Google-3D-Cities).
 
 * [Introduction](#introduction)
 * [Warning](#warning)
