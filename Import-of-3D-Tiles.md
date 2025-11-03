@@ -1,6 +1,7 @@
 <img width="884" height="603" alt="image" src="https://github.com/user-attachments/assets/70dee68c-0273-43bc-bea0-27ad387fc9f3" />
 
-This section describes import of 3D tiles from different provider besides Google. Import of Google 3D cities in the 3D Tiles format is described [here](Import-of-Google-3D-Cities).
+This section describes how to import 3D Tiles from providers other than Google.  
+The import process for **Google 3D Cities** in the 3D Tiles format is described [here](Import-of-Google-3D-Cities).
 
 * [Introduction](#introduction)
 * [Warning](#warning)
@@ -13,12 +14,15 @@ This section describes import of 3D tiles from different provider besides Google
 
 Blosm supports importing 3D city models in the open 3D Tiles format widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). A URL from the last column _Root URL_ will be required for an import.
 
-## Warning
-Please be extremely careful with importing large areas and using a smaller value of the parameter _Geometric error_ (see below). That may lead to
-* A very long time to download and import of 3D Tiles for your area of interest
-* A huge number of triangles in the resulting mesh.
+Blosm supports importing 3D city models in the open 3D Tiles format, which is widely used for streaming large-scale 3D environments. Some municipalities and regional authorities publish their own open 3D Tiles datasets. A curated list of publicly available 3D Tiles datasets can be found in the table [here](Data-sets-with-OGC-3D-Tiles). You’ll need a URL from the last column _Root URL_ to perform an import.
 
-That's why we recommend starting from a small area, say 1x1 km and the default value (_30_) of the parameter _Geometric error_.
+## Warning
+Please be cautious when importing large areas or using a small value for the _Geometric error_ parameter (see below). Doing so may result in:
+* Extremely long download and import times for your selected area.
+* An excessively large number of triangles in the resulting mesh.
+
+For best results, start with a small area (for example, 1×1 km) and the default value (_30_) of the parameter _Geometric error_.
+
 
 ## Basic Usage
 <img alt="image" src="https://github.com/user-attachments/assets/78f34e74-2e06-43c3-b381-d8d70a8cecbd" />
