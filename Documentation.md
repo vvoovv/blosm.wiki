@@ -45,7 +45,7 @@ There is a video tutorial created by Nicko16: https://www.youtube.com/watch?v=Th
 ## Installation
 It is recommended to use the latest official stable version of Blender from https://www.blender.org/download/.
 
-Get the addon [here](https://prochitecture.gumroad.com/l/blender-osm). You will get a zip archive with the name _blosm_2.7.21.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
+Get the addon [here](https://prochitecture.gumroad.com/l/blender-osm). You will get a zip archive with the name _blosm_2.7.22.zip_. Do not unpack it! If you are on Mac and it unpacked the file automatically, compress the folder back to _blosm.zip_.
 
 Install the addon via the usual Blender way:
 
@@ -55,7 +55,7 @@ Install the addon via the usual Blender way:
     * Type _osm_ in the search box ![](images/letters/b.png) to find the addon
     * Press _Remove_ ![](images/letters/e.png) button_
 * _File → User Preferences... → Add-ons ![](images/letters/d.png) → Install..._ ![](images/letters/a.png)
-* Find the file _blosm_2.7.21.zip_ in your file system and press _Install from File..._ button
+* Find the file _blosm_2.7.22.zip_ in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable Add-on_ ![](images/letters/c.png)
 * Set a directory to store downloaded OpenStreetMap and terrain files by pressing the button ![](images/letters/f.png). It makes sense to create a special directory for that. It's strongly recommended to uncheck the option _Relative Path_ in the file dialog when setting that directory as shown [here](images/relative_path.png). Press the key `N` to toggle the panel with the option _Relative Path_ in the file dialog.
 * Optional.
