@@ -4,7 +4,7 @@ Refer to the [documentation](Import-of-3D-Tiles) on how to import a 3D Tiles dat
 
 | Data set | Country | Data Provider | License | 3D Format | View | Root URL |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| Helsinki | Finland | City of Helsinki | | b3dm | [link](https://viewer.geofox.ai/?tileset=https://kartta.hel.fi/3d/b3dm_2017_2/tileset.json) | [link](https://kartta.hel.fi/3d/b3dm_2017_2/tileset.json)  |
+| Helsinki | Finland | City of Helsinki | | b3dm | [link](https://viewer.geofox.ai/?tileset=https://kartta.hel.fi/3d/mesh/Helsinki_2024/tileset.json) | [link](https://kartta.hel.fi/3d/mesh/Helsinki_2024/tileset.json)  |
 | Aarhus | Denmark | | | b3dm | [link](https://sdfe-hosting.virtualcitymap.de/Aarhus) | [link](https://sdfe-hosting.virtualcitymap.de/Aarhus/datasource-data/Aarhus_Mesh/tileset.json) |
 | Aurillac | France | [CRAIG](https://www.craig.fr) | [Open](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf) | b3dm | [link](https://viewer.geofox.ai/?tileset=https://3d.craig.fr/datasets/Aurillac/3dtiles/tileset.json) | [link](https://3d.craig.fr/datasets/Aurillac/3dtiles/tileset.json) |
 | Bourgoin-Jallieu | France | [CRAIG](https://www.craig.fr) | [Open](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf) | b3dm | [link](https://viewer.geofox.ai/?tileset=https://3d.craig.fr/datasets/Bourgoin/3dtiles/tileset.json) | [link](https://3d.craig.fr/datasets/Bourgoin/3dtiles/tileset.json) |
