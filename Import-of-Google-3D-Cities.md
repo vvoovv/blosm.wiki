@@ -34,7 +34,7 @@ Once you got the 3D Tiles Key, enter it in the field _3D Tiles Key_ in the addon
 
 ## Cesium ion Access Token
 
-Accessing Google 3D Tiles via Cesium ion is recommended only for EU/EEA users affected by the [Google restriction described above](#introduction). Other users can keep the `Access via` option set to the default value _Google_ and use a [Google 3D Tiles Key](#google-3d-tiles-key).
+Accessing Google 3D Tiles via Cesium ion is recommended only for EU/EEA users affected by the [Google restriction described above](#introduction). Other users can keep the `Access via` option set to the default value `Google` and use a [Google 3D Tiles Key](#google-3d-tiles-key).
 
 To access Google 3D Tiles via Cesium ion, you need a [Cesium ion account](https://ion.cesium.com/signup/) and an access token. The free Community plan includes 1,000 root tiles per month for Google Photorealistic 3D Tiles. Free use is subject to eligibility conditions and usage limits. Before using the free plan, carefully review Cesium's [pricing FAQ](https://cesium.com/platform/cesium-ion/pricing/), especially the question _When do I need a paid account with a commercial license?_, to check whether your project qualifies or requires a paid account.
 
