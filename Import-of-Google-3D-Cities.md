@@ -58,7 +58,7 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 <img alt="Blosm 3D Tiles import controls labelled a to j" src="images/google_3d_tiles/basic_usage.png" width="380" />
 
 * The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
-* Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
+* Set the value of the drop-down list ![](images/letters/d.png) to `3D Tiles`.
 * Press the button `select` ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button `paste` ![](images/letters/b.png) to paste the coordinates of your area of interest.
 * Keep `Progressive import` ![](images/letters/c.png) enabled to see the imported 3D Tiles appear progressively while continuing to navigate the viewport.
@@ -66,7 +66,7 @@ Note that the lowest level of details is _whole city_ and the highest one is _bu
 * Keep `Access via` ![](images/letters/g.png) set to `Google`. EU/EEA users affected by the [Google restriction](#introduction) can select `Cesium ion` after setting a [Cesium ion access token](#cesium-ion-access-token) in the Blosm preferences.
 * Select a desired level of details in the drop-down list ![](images/letters/h.png) after reading the [warning](#warning) above.
 * Set the option `Viewport Shading` to `Material Preview` or `Rendered` to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
-* Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
+* Press the button `import` ![](images/letters/e.png) to start download and import of Google 3D Tiles.
 * Enjoy the imported photorealistic scene!
 
 ## Import Settings
