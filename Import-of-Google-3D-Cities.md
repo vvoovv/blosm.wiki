@@ -42,7 +42,7 @@ _Google Photorealistic 3D Tiles_ is listed in [My Assets](https://ion.cesium.com
 
 Open the [Access Tokens](https://ion.cesium.com/tokens) page and create a token, keeping all default options unchanged. The required `assets:read` permission is enabled by default. Cesium's detailed instructions for creating and managing access tokens can be found [here](https://cesium.com/learn/ion/cesium-ion-access-tokens/).
 
-Copy the token into the field `Cesium ion access token` in the Blosm addon preferences. In the _3D Tiles_ panel, set `Source` to `Google` and `Access via` to `Cesium ion`.
+Copy the token into the field `Cesium ion access token` in the Blosm addon preferences. In the _3D Tiles_ panel, set `Source` to `Google` and `Access via` to `Cesium ion`. Refer to the [Basic Usage](#basic-usage) for more detailed usage instructions.
 
 ## Warning
 Please be extremely careful with importing large areas and using higher levels of details set in the drop-down list ![](images/letters/h.png) in the image [below](#basic-usage). That may lead to
