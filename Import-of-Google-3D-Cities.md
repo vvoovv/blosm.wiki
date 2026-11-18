@@ -2,6 +2,7 @@
 
 * [Introduction](#introduction)
 * [Google 3D Tiles Key](#google-3d-tiles-key)
+* [Cesium ion Access Token](#cesium-ion-access-token)
 * [Warning](#warning)
 * [Basic Usage](#basic-usage)
 * [Import Settings](#import-settings)
@@ -11,7 +12,7 @@
 
 ## Introduction
 
-**Note for EU/EEA users**: Google 3D Tiles are [unavailable](https://developers.google.com/maps/comms/eea/map-tiles) for new projects created after July 8, 2025 with an EU/EAA billing address. Consider using open‑license 3D Tiles [datasets](https://github.com/vvoovv/blosm/wiki/Data-sets-with-OGC-3D-Tiles) instead.
+**Note for EU/EEA users**: Google 3D Tiles are [unavailable](https://developers.google.com/maps/comms/eea/map-tiles) for new projects created after July 8, 2025 with an EU/EEA billing address. Affected users can access Google 3D Tiles via Cesium ion instead: set the _Access via_ option to _Cesium ion_ and enter a Cesium ion access token in the Blosm preferences.
 
 Import of Google's photorealistic 3D cities was made possible after the experimental [release](https://cloud.google.com/blog/products/maps-platform/create-immersive-3d-map-experiences-photorealistic-3d-tiles) of Photorealistic 3D Tiles by Google via public 3D Tiles API. Photorealistic 3D Tiles are a seamless 3D mesh textured with high resolution imagery. The term _Google 3D Tiles_ will be used below in this documentation page. Google 3D Tiles can be used to visualize over 2500 cities across 49 countries. The list of countries with 3D data (buildings, trees) can be found [here](https://developers.google.com/maps/coverage#countryregion-coverage-for-core-mapping-features). To see the exact borders of the areas with 3D data, open [Google Earth](https://earth.google.com) in your browser, toggle the list of layers by pressing the button _Layers_ and activate the layer _3D coverage_ in the list of layers.
 
@@ -31,8 +32,20 @@ Don't forget to enable the Maps Tiles API as described [here](https://developers
 
 Once you got the 3D Tiles Key, enter it in the field _3D Tiles Key_ in the addon preferences.
 
+## Cesium ion Access Token
+
+Accessing Google 3D Tiles via Cesium ion is recommended only for EU/EEA users affected by the [Google restriction described above](#introduction). Other users can keep the `Access via` option set to the default value _Google_ and use a [Google 3D Tiles Key](#google-3d-tiles-key).
+
+To access Google 3D Tiles via Cesium ion, you need a [Cesium ion account](https://ion.cesium.com/signup/) and an access token. The free Community plan includes 1,000 root tiles per month for Google Photorealistic 3D Tiles. Free use is subject to eligibility conditions and usage limits. Before using the free plan, carefully review Cesium's [pricing FAQ](https://cesium.com/platform/cesium-ion/pricing/), especially the question _When do I need a paid account with a commercial license?_, to check whether your project qualifies or requires a paid account.
+
+_Google Photorealistic 3D Tiles_ is listed in [My Assets](https://ion.cesium.com/assets) in your Cesium ion account by default.
+
+Open the [Access Tokens](https://ion.cesium.com/tokens) page and create a token, keeping all default options unchanged. The required `assets:read` permission is enabled by default. Cesium's detailed instructions for creating and managing access tokens can be found [here](https://cesium.com/learn/ion/cesium-ion-access-tokens/).
+
+Copy the token into the field `Cesium ion access token` in the Blosm addon preferences. In the _3D Tiles_ panel, set `Source` to `Google` and `Access via` to `Cesium ion`.
+
 ## Warning
-Please be extremely careful with importing large areas and using higher levels of details set in the drop-down list ![](images/letters/f.png) in the image [below](#basic-usage). That may lead to
+Please be extremely careful with importing large areas and using higher levels of details set in the drop-down list ![](images/letters/h.png) in the image [below](#basic-usage). That may lead to
 * A very long time to download and import Google 3D Tiles for your area of interest
 * Exceeding your quote at Google Cloud
 * A huge number of triangles in the resulting mesh. For example, the central part of Amsterdam with the size 2.3x1.5 km imported with the level of details _building with details_ contains more then 2.5 million triangles. It is composed of more than 500 3D Tiles which takes a considerable time to download and import.
@@ -42,24 +55,26 @@ That's why we recommend starting from a small area, say 1x1 km and the level of 
 Note that the lowest level of details is _whole city_ and the highest one is _buildings with more details_.
 
 ## Basic Usage
-<img alt="image" src="https://github.com/user-attachments/assets/cec9ee8d-8778-4934-8e92-5e0d672c53f1" />
+<img alt="Blosm 3D Tiles import controls labelled a to j" src="images/google_3d_tiles/basic_usage.png" width="380" />
 
 * The addon panel is located on the `Blosm` tab of the right side panel of the Blender _3D View_. The panel is toggled with the `N` key.
-* Set the value of the drop-down list ![](images/letters/c.png) to _3D Tiles_.
+* Set the value of the drop-down list ![](images/letters/d.png) to _3D Tiles_.
 * Press the button _select_ ![](images/letters/a.png) to select a map extent for your area of interest. A browser window pops up with the special page to select the map extent. Follow the instructions on the webpage. At the end of this step you will have a string with coordinates copied to the clipboard. Now return back to Blender.
 * Press the button _paste_ ![](images/letters/b.png) to paste the coordinates of your area of interest.
-* Ensure that the property _Source_ is set to _Google_ ![](images/letters/e.png).
-* Select a desired level of details in the drop-down list ![](images/letters/f.png) after reading the [warning](#warning) above.
+* Keep _Progressive import_ ![](images/letters/c.png) enabled to see the imported 3D Tiles appear progressively while continuing to navigate the viewport.
+* Ensure that the property _Source_ is set to _Google_ ![](images/letters/f.png).
+* Keep _Access via_ ![](images/letters/g.png) set to _Google_. EU/EEA users affected by the [Google restriction](#introduction) can select _Cesium ion_ after setting a [Cesium ion access token](#cesium-ion-access-token) in the Blosm preferences.
+* Select a desired level of details in the drop-down list ![](images/letters/h.png) after reading the [warning](#warning) above.
 * Set the option _Viewport Shading_ to _Material Preview_ or _Rendered_ to see a textured scene. The option is normally located at the top of the Blender 3D View as shown on the [screenshot](images/viewport_shading.png).
-* Press the button _import_ ![](images/letters/d.png) to start download and import of Google 3D Tiles.
+* Press the button _import_ ![](images/letters/e.png) to start download and import of Google 3D Tiles.
 * Enjoy the imported photorealistic scene!
 
 ## Import Settings
 
-**Join 3D Tiles objects** ![](images/letters/g.png)<br/>
+**Join 3D Tiles objects when finished** ![](images/letters/i.png)<br/>
 If checked, the imported 3D Tiles will be merged into a single Blender object, double vertices will be deleted. Otherwise each 3D Tile will be preserved as as a separate Blender object.
 
-**Relative to initial import** ![](images/letters/h.png)<br/>
+**Relative to initial import** ![](images/letters/j.png)<br/>
 If checked, the current import will be made relative to the initial one instead of Blender's zero point, provided that there were previous imports with the Blosm addon. If unchecked, the previous imports will be ignored and the current import will be made relative to Blender's zero point.
 
 
