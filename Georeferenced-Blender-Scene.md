@@ -4,7 +4,7 @@ The _lat_ and _lon_ correspond to the the origin of the Blender global coordinat
 
 Python module _transverse_mercator.py_ located in [blosm/util/transverse_mercator.py](https://github.com/vvoovv/blosm/blob/release/util/transverse_mercator.py) can be used to perform conversions between geographical coordinates and coordinates _x_ and _y_ in the Blender global coordinate system:
 
-	from transverse_mercator import TransverseMercator
+	from blosm.transverse_mercator import TransverseMercator
 	
 	scene = bpy.context.scene
 	projection = TransverseMercator(lat=scene["lat"], lon=scene["lon"])
