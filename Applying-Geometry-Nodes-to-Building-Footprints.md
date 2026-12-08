@@ -10,7 +10,7 @@ The Geometry Nodes setup was designed by 3D artist and game developer [Pavel Oli
 
 Switch the mode to _2D_ ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/c.png).
 
-Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-the-server]]. Your area should be only a few hundred meters wide to keep the Blender viewport responsive.
+Select the coordinates of area of your interest as described in the main [[documentation | Documentation#openstreetmap-import-from-a-database-server]]. Your area should be only a few hundred meters wide to keep the Blender viewport responsive.
 
 Set the path to the Blender file with the Geometry Nodes setup in the field ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/letters/d.png).
 
