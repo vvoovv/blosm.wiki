@@ -127,7 +127,7 @@ Large scenes may extend beyond the viewport's far clipping distance. Increase **
 
 ## OpenStreetMap import from regional extracts
 
-As an alternative to **Database server**, choose **Regional extracts** under **Import from** ![](images/letters/f.png). Blosm uses cached regional files or downloads missing files from Geofabrik, then imports the selected area. This can take longer than using the database server, even when the regional files are already cached.
+As an alternative to **Database server**, choose **Regional extracts** under **Import from** ![](images/letters/f.png). Blosm uses cached regional files or downloads missing files from geofabrik.de, then imports the selected area. This can take longer than using the database server, even when the regional files are already cached.
 
 The import options are the same as for [OpenStreetMap import from a database server](#openstreetmap-import-from-a-database-server).
 
@@ -139,8 +139,9 @@ The import options are the same as for [OpenStreetMap import from a database ser
 2. Set the data selector ![](images/letters/b.png) to **OpenStreetMap**, then choose **Local file** under **Import from** ![](images/letters/d.png).
 3. Use the folder button in the **File** field ![](images/letters/e.png) to select an OSM XML (`.osm`) or OSM PBF (`.osm.pbf`) file.
 4. To import the whole file, leave **Filter by coordinates** ![](images/letters/f.png) unchecked. To import only an area of the file, enable it, then use the extent controls that appear to select and paste the coordinates.
-5. Set **Terrain** ![](images/letters/g.png) if needed and choose the geometry mode ![](images/letters/h.png). Keep **Progressive import** ![](images/letters/a.png) enabled for progressive loading.
-6. Click **import** ![](images/letters/c.png).
+5. Keep **Progressive import** ![](images/letters/a.png) enabled for progressive loading and viewport navigation between import steps.
+6. Set **Terrain** ![](images/letters/g.png) if needed and choose the geometry mode ![](images/letters/h.png).
+7. Click **import** ![](images/letters/c.png).
 
 Coordinate filtering keeps the complete geometry of features that intersect the selected area, including polygons with holes. It can only use geometry present in the file. Filtering a large file can take time and use temporary disk space. For an area crossing the date line, make two imports and use **Relative to initial import** to align them.
 
